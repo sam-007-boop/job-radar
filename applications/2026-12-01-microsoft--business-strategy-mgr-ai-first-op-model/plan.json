@@ -1,0 +1,42 @@
+{
+ "company": "Microsoft",
+ "role": "Business Strategy Manager - AI-First Operating Model",
+ "variant": "finance-core",
+ "job_url": "https://apply.careers.microsoft.com/careers/job/1970393557050890",
+ "edits": [
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Created AI powered analytical dashboards and executive materials integrating predictive metrics and financial projections to support funding decisions",
+   "why": "Posting: AI-first workflows and executive-ready briefings."
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Benchmarked historical marketing-channel budget allocations against peers, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Posting: data-driven recommendations for leadership. Also the accuracy fix (marketing-channel budgets)."
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Accuracy fix: this was reconciliation, not diligence."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Microsoft MCAPS Strategy Team,",
+  "paragraphs": [
+   "I'm applying for the Business Strategy Manager role on the AI-First Operating Model team. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. I'm interested because the role is about changing how a large sales organization actually works with AI, not just adding a tool, and that kind of redesign needs people who can connect the workflow to the numbers.",
+   "At Lenovo I spent two years as a Senior Business Analyst. I built AI powered dashboards that brought predictive metrics and financial projections into one view for decision makers, and I built forecasts and scenario models that improved capital efficiency by 15%. At JPMorgan Asset Management I worked on marketing-channel budget allocation, benchmarked past allocations to find 30% in efficiency gains, and prepared executive briefs for senior leadership.",
+   "That maps to the roadmap, experiments and executive briefings this team runs with Finance, HR and the business. I'm used to translating between the people who run a process and the people who fund it, and to keeping an eye on whether a change shows up in the results. I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) candidate at Fordham Gabelli and I'm applying for the Business Strategy Manager, AI-First Operating Model role. At Lenovo I built AI powered dashboards and scenario models that improved capital efficiency by 15%, and at JPMorgan Asset Management I prepared executive briefs on budget allocation. I'd love to hear how the team is approaching the MCAPS redesign. Would you have 15 minutes for a quick chat?"
+}

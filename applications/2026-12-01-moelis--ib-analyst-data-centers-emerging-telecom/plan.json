@@ -1,0 +1,47 @@
+{
+ "company": "Moelis & Company",
+ "role": "Investment Banking Analyst, Data Centers & Emerging Telecom",
+ "variant": "finance-core",
+ "job_url": "https://www.linkedin.com/jobs/view/4480576220/",
+ "edits": [
+  {
+   "old": "Built an SJM DCF model incorporating WACC, terminal value work, and sensitivity analysis matched against a sell-side model",
+   "new": "Built an SJM DCF model with WACC, terminal value and sensitivity analysis, checked against a sell-side model",
+   "why": "Posting: DCF, comps and precedent-transaction models."
+  },
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts and scenario models to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting: capex and utilization analysis."
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Benchmarked historical marketing-channel budget allocations against peers, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy fix: marketing-channel budgets, not diligence."
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Accuracy fix: this was reconciliation, not diligence."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Moelis Data Centers & Emerging Telecom Team,",
+  "paragraphs": [
+   "I'm applying for the Investment Banking Analyst role on the Data Centers and Emerging Telecom team in New York. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. Data centers are the part of finance I most want to work in: the AI buildout turns power, capacity and capex into the questions that decide what an asset is worth.",
+   "My valuation work comes from my MBA coursework. For a project on J.M. Smucker I built a DCF with WACC, terminal value and sensitivity analysis checked against a sell-side model, plus comps and an LBO using Capital IQ. Before school I spent two years at Lenovo building forecasts and scenario models that improved capital efficiency by 15%, and a year at JPMorgan Asset Management on marketing-channel budget allocation, where I found 30% in efficiency gains.",
+   "I don't have deal experience yet. I do have the modeling basics, comfort working with large operating datasets, and the habit of checking my numbers before they go to senior people. I'd welcome the chance to talk about the team's work."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) candidate at Fordham Gabelli and I'm applying for the IB Analyst role on Moelis' Data Centers and Emerging Telecom team. I've built DCF, comps and LBO models in coursework, and at Lenovo I built scenario models that improved capital efficiency by 15%. Data center finance is where I want to build my career. Would you have 15 minutes for a quick chat about the team?"
+}

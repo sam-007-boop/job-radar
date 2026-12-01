@@ -1,0 +1,42 @@
+{
+ "company": "Goldman Sachs",
+ "role": "Investment Banking Associate | Secondaries/Sponsor M&A",
+ "variant": "finance-core",
+ "job_url": "https://higher.gs.com/roles/154469",
+ "edits": [
+  {
+   "old": "Constructed LBO model for SJM, analyzed packaged food M&A using Capital IQ assessing multiples, activity, returns metrics",
+   "new": "Built an SJM LBO model and used Capital IQ to analyze packaged food M&A multiples, activity and returns",
+   "why": "Posting: sponsor-focused modeling and returns analysis (coursework project)."
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Benchmarked historical marketing-channel budget allocations against peers, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy fix: the JPMorgan work was marketing-channel budget allocation, not diligence."
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Accuracy fix: this was reconciliation, not diligence."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Goldman Sachs Secondaries Team,",
+  "paragraphs": [
+   "I'm applying for the Investment Banking Associate role in Secondaries and Sponsor M&A in New York. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. Secondaries interest me because the work is about pricing what's already been built: valuing portfolios, understanding what LPs and GPs each need, and finding a structure that works for both.",
+   "My modeling comes from my MBA coursework and my work in corporate finance roles. For a valuation project on J.M. Smucker I built a DCF checked against a sell-side model, a comps analysis and an LBO with returns metrics using Capital IQ. Before school, I spent two years at Lenovo building forecasts and scenario models that improved capital efficiency by 15%, and a year at JPMorgan Asset Management on marketing-channel budget allocation, where I found 30% in efficiency gains.",
+   "I don't have live deal experience, and I won't pretend otherwise. What I bring is solid modeling, comfort with large datasets and a habit of checking the numbers before they go to senior people, which is a lot of what diligence materials and data rooms take. I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) candidate at Fordham Gabelli and I'm applying for the IB Associate role in Secondaries and Sponsor M&A. I've built DCF, comps and LBO models in my MBA coursework, and at Lenovo I built scenario models that improved capital efficiency by 15%. I'd love to hear how the team approaches LP and GP-led deals. Would you have 15 minutes for a quick chat?"
+}
