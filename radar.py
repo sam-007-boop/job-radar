@@ -30,7 +30,7 @@ BROWSER = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/
            "Accept-Language": "en-US,en;q=0.9"}
 TIMEOUT = 25
 
-# A title must name a finance area. Generic words ("Analyst", "Associate", "Consultant", "Intern") never pass on their own.
+# A title must name a finance area (or a business-operations area, Sam's fallback track). Generic words ("Analyst", "Associate", "Consultant", "Intern") never pass on their own.
 INCLUDE = re.compile(
     r"financ|fp&a|fp & a|capital markets|capital solutions|corporate development|corp dev|strateg|invest|"
     r"m&a|mergers|acquisitions|treasury|valuation|private equity|private credit|credit (analyst|research|risk)|"
@@ -38,7 +38,10 @@ INCLUDE = re.compile(
     r"infrastructure (invest|finance|equity|debt|fund|banking|group)|digital infrastructure|"
     r"project finance|tax equity|structured finance|sustainab|\besg\b|impact invest|climate (finance|invest)|"
     r"energy transition|power markets|budget|endowment|banking|summer associate|\bmba\b|"
-    r"analytics|data analyst|bizops|business operations|economist|pricing",
+    r"analytics|data analyst|bizops|business operations|economist|pricing|"
+    r"biz ops|business ops|strategy (&|and) operations|strategy & ops|operations strategy|"
+    r"operations (analyst|associate|manager)|business analyst|revenue operations|finance operations|"
+    r"order[- ]to[- ]cash|opportunity[- ]to[- ]cash|planning (&|and) operations|operations planning",
     re.I)
 EXCLUDE = re.compile(
     r"engineer|engineering|technician|software|developer|sales|account executive|account manager|"

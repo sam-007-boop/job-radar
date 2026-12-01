@@ -73,7 +73,7 @@ GUARDRAILS = [
     (r"\b(deal|transaction|buy-side|sell-side|M&A) (diligence|due diligence)\b", "diligence at JPM/TR was not deal diligence"),
     (r"capital allocation at JPMorgan|investing at JPMorgan|investment (role|team) at JPMorgan",
      "JPMorgan role was marketing-channel budget allocation"),
-    (r"\bfound(ed|er|ing)\b[^.]{0,40}\blabel\b", "negotiated and managed a sponsorship deal; did not found a record label"),
+    (r"\bfound(ed|er|ing)\b.{0,80}\blabel\b", "negotiated and managed a sponsorship deal; did not found a record label"),
     (r"1,?000\+", "research paper sample was about 466 (convenience sample)"),
     (r"\b(coded|programmed|built|developed) (the )?(bots?|automation|RPA)\b", "Lenovo automation: owned mapping and QA, not the build"),
     (r"de anda", "Sam did not work at De Anda"),
@@ -295,6 +295,11 @@ def main():
         strip_comments_xml(dd)
     resume = out / f"Sam_Dasgupta_Resume_{safe}.docx"
     redline = out / f"Sam_Dasgupta_Resume_{safe}_REDLINE.docx"
+    final_text = "\n".join(pp.text for pp in doc.paragraphs)
+    stale = [why for pat, why in GUARDRAILS if pat in (r"1,?000\+", r"\bfound(ed|er|ing)\b.{0,80}\blabel\b") and re.search(pat, final_text, re.I)]
+    if stale:
+        print("BASE-LINE CHECK FAILED. The resume still has inaccurate base lines; add edits for them:\n  - " + "\n  - ".join(stale))
+        sys.exit(2)
     doc.save(resume); red.save(redline)
     drop_comment_parts(resume); drop_comment_parts(redline)
 

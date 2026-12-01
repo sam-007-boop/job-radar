@@ -7,10 +7,14 @@ Used by the "Morning fresh roles" scheduled task and by Claude in chat. The engi
 |---|---|
 | **Default.** FP&A, senior financial analyst, IB, PE, corp dev, asset management, strategy / AI-adjacent finance, consulting | `finance-core` |
 | Project finance, sustainability / climate / impact finance, infra, energy, data-center finance | `project-finance-solar` |
-| Cross-functional ops or pure data / business analytics roles (fallback track) | `data-analytics` |
+| Business operations (BizOps, strategy & operations, operations analyst, revenue/finance ops, order-to-cash), cross-functional ops, or pure data / business analytics roles (fallback track) | `data-analytics` |
 | Marketing roles only | `finance-marketing` |
 
 (This follows Sam's own rule: the finance/valuation resume is his default.)
+
+**Business operations is a fallback track (added 2026-12-01).** Honest bridge: Thomson Reuters order-to-cash and cash-flow execution, Lenovo forecasting/dashboards and requirements work, JPMorgan KPI tracking and reporting. Score `track` = "y" only when the role leans on forecasting, analytics, budgeting, planning or capital allocation; generic ops (logistics, supply chain floor ops, program management, customer support) stays off-target.
+
+**Every draft must fix two base-resume lines** (all four base files still carry them): the paper line must not say "1000+" (use "~466 students" or drop the number), and the Interests line must say he negotiated and managed the sponsorship deal, not that he founded a record label. `tailor.py` refuses to build a resume that still contains either.
 
 Run `python3 tailor.py --list <variant>` and copy "old" lines exactly from that output.
 
