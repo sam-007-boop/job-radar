@@ -1,0 +1,82 @@
+Arcadia — Engagement Manager, Medicaid Analytics
+https://jobs.lever.co/arcadia/fc35593b-e3da-447c-a20f-9da7fc8cea8f
+
+Arcadia is the most trusted healthcare platform powering outcomes. We transform complex healthcare data into trusted intelligence, helping providers, payers, and life sciences organizations act with clarity, make confident decisions, and achieve measurable clinical, operational, and financial outcomes.
+Built on a comprehensive data foundation spanning tens of millions of patient lives, Arcadia combines advanced analytics and responsible AI to surface meaningful insights, coordinate action, and improve performance at scale. Our approach to AI and automation is governed and transparent — designed to strengthen human expertise, not replace judgment or obscure responsibility.
+Hundreds of organizations rely on Arcadia to improve cost, quality, and outcomes. Backed by Nordic Capital, we continue to invest in our platform, AI capabilities, and people as we pursue our purpose: helping healthcare deliver better outcomes for every person, every community, and every generation.
+Why this role is important to Arcadia
+State Medicaid agencies run some of the largest health programs in the country, and their decisions on policy, program strategy and day-to-day operations reach millions of people. Data and analytics allow these organizations to understand where their programs are effective at improving outcomes and target adjustments.
+Arcadia is at the center of that work for a large state Medicaid agency. We bring population health expertise to the agency's member, claims and provider data, from risk stratification and care management targeting to provider network, program integrity and spend analysis, and turn it into answers program leaders act on. That work shapes which members get reached and how care is delivered.
+The Engagement Manager runs that engagement. You'll be the agency's primary day-to-day contact. You'll make sure the questions it's asking turn into the right work, delivered when it's needed. And you'll give the analysts building that work clear priorities and the context to get it right.
+The questions are often ambiguous, program rules change while the work is under way, and timelines often follow the state budget and legislative calendar. You need to understand the data well enough to know what's feasible and to spot when a request and the data don't line up. As Arcadia's analytics work grows, you may also support other customer analytics engagements across payers, providers and public programs, bringing the same way of running the work to new teams and problems.
+What success looks like
+In 3 months
+Ramp on the program, its data and the deliverables already in production
+Be the primary day-to-day contact for agency program staff on priorities, timelines and open requests
+Own the engagement's commitment tracking: what's promised, to whom, by when, and what's in the way
+In 6 months
+Lead the monthly executive readout, working with the analysts on the story the data tells and what the agency should do about it
+Run the engagement's standing meetings and working sessions with the agency and partner organizations
+Work with the analytic team to set priorities, sequence requests and push back on asks that don't fit scope or capacity
+Spot delivery, data and relationship risk early, and bring a recommendation along with the escalation
+In 12 months
+Own the engagement end to end. The agency sees you as the person who keeps the work moving and keeps Arcadia accountable
+Turn new agency needs into scoped work the team can take on
+Build the operating model the team runs on (intake, prioritization, meeting cadence and documentation) so it holds up as scope and headcount grow
+Take on support for other Arcadia analytics engagements as needs arise, from scoping new work to standing up the operating model for a new team
+
+What You'll Be Doing: 
+ Engagement leadership 
+
+ Own the day-to-day relationship with agency program staff and leadership. Know what they're trying to accomplish, what's coming next, and where the pressure is 
+ Lead recurring meetings and working sessions, with clear updates on progress, risk and decisions needed 
+ Translate agency questions into scoped, prioritized work the analytic team can act on. Hold the line on scope when it matters 
+ Prepare client-ready materials: executive decks, meeting recaps, leadership updates and decision memos 
+
+ Coordination 
+
+ Coordinate with partner organizations and vendors serving the program, including data handoffs, dependencies and who owns what 
+ Support discussions with other program stakeholders, such as managed care plans, when Arcadia's work touches theirs 
+ Track dependencies across Arcadia teams (analytics, data operations, platform) so the customer sees one coordinated team 
+
+ Delivery 
+
+ Keep a clear view of every open deliverable, request and commitment in Jira 
+ Work with the analysts on deliverables. Shape the question up front, draft the narrative around an analysis, and build leadership summaries that explain what the findings mean for members, providers and the budget 
+ Run simple queries to explore the data and answer quick questions without pulling an analyst off their work 
+ When something goes sideways (unclear requirements, a data issue, a capacity gap), work through it with the team and fix the process behind it 
+
+What You'll Bring: 
+
+ 5+ years in healthcare analytics delivery, consulting or client-facing program leadership, including ownership of senior customer relationships 
+ Healthcare data experience: claims, eligibility and provider data, and how health programs and payers use them, including a practical sense of claim lag and why early numbers move 
+ A very good understanding of data architecture: how data moves from source systems into marts, dashboards and extracts, and where it tends to break 
+ Working SQL at the level of exploring data yourself. You understand how datasets relate to each other, can write basic joins, filters and aggregations, and can follow the logic of a more complex query an analyst wrote. Advanced SQL isn't required 
+ Comfort working in an AI-first environment. You use tools like Claude daily to draft materials, prep for meetings, summarize discussions and stay organized across many workstreams, and you check the output before it goes anywhere 
+ A track record of running complex engagements with many stakeholders, where priorities shift and not everyone reports to you 
+ Strong written and verbal communication, from technical data staff to agency and client executives 
+ Sound judgment with sensitive data and PHI 
+
+Would Love For You To Have: 
+
+ Medicaid experience, with a state agency, a Medicaid managed care plan, or a consultancy or vendor serving one. California Medi-Cal experience is a real plus 
+ Familiarity with population health concepts such as risk stratification, registries, care management and quality measurement 
+ Experience building your own AI-assisted workflows, e.g. status tracking, recap drafting or deck prep, and a real interest in shaping how the team works with AI 
+ Comfort with Jira and Confluence 
+
+What You'll Get: 
+
+ Become a member of the talented, energized, diverse and purpose-driven Arcadian Community 
+ Employee-driven programs and initiatives for personal and professional development 
+ A flexible, remote-friendly company with personality and heart 
+ Competitive compensation and benefits, including unlimited FTO 
+ Be on the front lines of AI adoption, on a team that works AI-first and is still figuring out what that looks like for engagement work 
+ Do work that shapes how a state Medicaid program serves its members 
+
+About Arcadia
+Arcadia.io helps innovative providers and payers across the country transform healthcare to reduce cost while improving patient health. We do this by aggregating large amounts of disparate data, applying algorithms to identify opportunities to provide better patient care, and making those opportunities actionable by physicians at the point of care in near-real time. We are passionate about helping our customers drive meaningful outcomes. We are growing fast and have emerged as a market leader in the highly competitive population health management software market and have been recognized by industry analysts KLAS, IDC, Forrester, and Chilmark for our leadership. For a better sense of our brand and products, please explore our website.
+
+Protect Yourself
+If you have concerns about the authenticity of a job offer or recruitment-related communication claiming to be from Arcadia, we encourage you to verify by contacting us directly at (781) 202-3600 and select option 3. For more information, visit our website.
+
+This position is responsible for following all Security policies and procedures in order to protect all PHI under Arcadia's custodianship as well as Arcadia Intellectual Properties.  For any security-specific roles, the responsibilities would be further defined by the hiring manager.

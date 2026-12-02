@@ -1,0 +1,37 @@
+Amazon (incl. AWS data-center finance) — Senior Financial Analyst, AWS WWSO Data & AI GTM Finance
+https://www.amazon.jobs/en/jobs/10617503/senior-financial-analyst-aws-wwso-data-ai-gtm-finance
+
+Join the Amazon Web Services (AWS) Finance team! Amazon seeks a Senior Financial Analyst to play a key role on our AWS Specialist and Partner (ASP) Finance team supporting the Worldwide Specialist Organization (WWSO). WWSO is responsible for providing deep technical expertise and hands-on support for customers on the AWS platform. As part of the Data & AI Go-to-Market (GTM) Finance team, you will own the finance coverage for Storage — a core service within the Data & AI umbrella — and drive investment decisions for our PoC partner credit programs, while gaining unparalleled exposure to Amazon's fastest-growing AI and Machine Learning services, including Amazon Bedrock, SageMaker, and Generative AI. This is a unique opportunity to sit at the intersection of finance and forefront cloud innovation, where your analytical work will directly influence investment decisions and go-to-market strategy across Storage and the broader Data & AI portfolio. We are looking for candidates with a high degree of intellectual curiosity, a passion for understanding how transformative technologies create business value, the ability to establish/enhance governance mechanisms, and drive planning, forecasting, and reporting rhythms.
+
+Key job responsibilities
+- Own finance coverage for the Storage business within the Data & AI GTM portfolio, partnering with service finance and specialist sellers to support the business from the sales finance side
+- Drive PoC partner credit investment decisions end to end, leading investment analysis on credit approvals (including the growing volume of large Quick deals) and continuously improving and automating supporting processes
+- Partner with WWSO leaders across Storage and Data & AI, providing financial support, business insights, and a deep understanding of how these services drive revenue growth and customer adoption
+- Deep dive monthly and quarterly revenue and expense variances across Storage, delivering insights that inform operating strategies
+- Maintain existing and develop new financial reports and analytical tools that support key decisions
+- Build GTM dashboards and insights tracking Storage and AI metrics and trends to support strategic decision-making
+- Lead process improvement and automation projects to scale reporting, including AI-powered tools and analytics, in collaboration with service finance and sales operations
+- Perform ad-hoc analysis, write financial documents, build comprehensive reports, and support cross-functional projects
+- Partner with service teams and specialist sellers to understand how Storage solutions create customer value, translating technical innovation into financial narratives
+
+- 3+ years of finance, accounting, or related analytical field experience
+- Bachelor's degree in finance, accounting or related field
+- 3+ years of building financial and operational reports/data sets that inform business decision-making experience
+- 3+ years of contributing to cross-functional initiatives that drive financial performance and strategy experience
+
+- Experience in financial modeling, P&L management or analysis
+- Experience in forecasting, budgeting, variance analysis, and interpreting financial results
+- Experience in identifying, leading, and executing opportunities to improve, automate, standardize or simplify finance or business tools and processes
+- Experience working with large-scale data mining and reporting tools (examples: SQL, MS Access, Essbase, Cognos) and other financial systems (examples: Oracle, SAP, Lawson, JD Edwards)
+- Interest in or familiarity with AI technologies and their business applications (no technical background required—curiosity and willingness to learn is what matters)
+- Experience supporting technology Go-to-Market organizations or desire to transition into the AI/cloud space
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
+
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+ The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . 
+
+USA, NY, New York - 73,600.00 - 128,800.00 USD annually
+USA, VA, Arlington - 66,900.00 - 117,100.00 USD annually
+USA, WA, Seattle - 82,700.00 - 117,100.00 USD annually

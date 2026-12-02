@@ -1,0 +1,74 @@
+Exa — FP&A Manager
+https://jobs.ashbyhq.com/exa/c2ca3881-15b8-43d1-a851-ca2996bbed68
+
+ABOUT EXA
+
+We raised a $250M Series C to build the search engine for AIs. Led by a16z, with existing investors Benchmark, Lightspeed, and YC doubling down, the round brings Exa's valuation to $2.2 billion.
+
+Exa is building a search engine for the AI era. Our Search API currently powers Agents, Fortune 500s, and AI labs as we transform an industry that hasn't been disrupted since the 90s. We're a largely SF-based team of ~100 from Harvard, MIT, Meta, Google Research, ex-founders, and dropouts alike. 
+
+We are rapidly building the most intelligent search engine in history. We're high agency, low-ego, and united by the feeling that this is one of the last problems worth getting right.
+
+About the role
+
+As Exa's first FP&A hire, and you will build the function from the ground up. This role is hands-on from the start: you'll build the model, run the annual and quarterly cycles, and help drive key investment decisions in the business. As Exa grows, you'll hire and lead the FP&A team. You'll work closely with the broader finance team and partners throughout the company and will initially report to the CFO.
+
+What you'll do
+
+Build the planning and forecasting engine
+
+ - Build and own Exa's driver-based operating model (P&L, balance sheet, cash flow) as the single source of truth for the company's plan.
+
+ - Run the annual and quarterly operating plans and budget processes end to end, from top-down targets to department-level budgets.
+
+ - Own the rolling forecast for revenue, headcount, operating expenses and cash, and flag risks and opportunities to leadership
+
+Own reporting and performance management
+
+ - Define company KPIs, design bBuild the monthly and quarterly management reporting package and the company KPI dashboards., and synthesize key financial information for board reporting
+
+ - Enrich monthly close reviews, providing budget vs. actuals variance analysis and a clear explanation of what changed and why.
+
+Partner with budget owners
+
+ - Drive consensus among department leaders on headcount and capital allocation decisions, and hold teams accountable to their budgets.
+
+ - Own infrastructure cost forecasting with Engineering, building flexible, driver-based models that predict spend with high precision and adapt as usage and priorities shift.
+
+ - Build the revenue forecast across usage-based API, self-serve and enterprise contracts with GTM and RevOps.
+
+Build for scale
+
+ - Select and implement best-in-class FP&A tooling
+
+ - Hire, develop, and retain a top tier FP&A team as Exa scales.
+
+What we're looking for
+
+ - 10+ years of progressive FP&A experience, including at least 3 years leading an FP&A team or function at a high-growth tech company.
+
+ - You've built FP&A from scratch, or close to it: the model, the planning cycle, the reporting and the team, not just maintaining what was already there.
+
+ - You've run full annual planning and budgeting cycles and owned the monthly forecast and variance reporting.
+
+ - Expert in driver-based financial modeling, forecasting and budget-vs-actuals analysis.
+
+ - Experience with usage- or consumption-based revenue, and with forecasting costs that depend on infrastructure.
+
+ - You've implemented an FP&A planning tool and built the processes around it.
+
+ - You've prepared board materials and worked closely with Accounting on close and audit.
+
+ - You can explain the numbers clearly to the CEO, department heads and the board.
+
+ - You enjoy doing the work yourself now, and want to build and lead a team later.
+
+Nice to have
+
+ - FP&A experience at an AI company, cloud or GPU provider, or API-first developer company.
+
+ - Experience preparing a company for a larger scale, such as a later-stage raise or IPO readiness.
+
+ - You can work with data yourself in SQL or Python.
+
+Exa is an equal opportunity employer. All qualified applicants will receive consideration for employment without regard to race, creed, color, religion, sex, sexual orientation, gender identity or expression, national origin, disability, age, veteran status, marital status, pregnancy or related conditions, criminal histories consistent with applicable law, or any other basis protected by applicable law.

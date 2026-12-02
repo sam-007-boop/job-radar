@@ -1,0 +1,58 @@
+Affirm — Analytics Manager, Full Stack
+https://job-boards.greenhouse.io/affirm/jobs/8039111003
+
+At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. 
+ At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. 
+
+ Affirm is reinventing credit to make it more honest and transparent, giving consumers flexible ways to pay without hidden fees or compounding interest. After building a market-leading BNPL network with 30M+ customers, $50B+ GMV and 500k merchants, we’re entering our next ambitious chapter: transforming DTC shopping. At the center of this vision is the Affirm Marketplace, a rapidly scaling, high-leverage platform that connects consumers with merchants in a dynamic, two-sided ecosystem. 
+ About the Team 
+ The Risk & Analytics team makes crucial decisions that direct Affirm’s business strategy. Our team designs and runs experiments to decide which product features to launch and which marketing campaigns to fund. We analyze performance not just to report on it, but to determine where to invest resources for maximum impact through building tools and analytical frameworks. We take ownership of the entire analytical lifecycle, from initial question to final business decision, ensuring Affirm grows efficiently and intelligently. After building a market-leading BNPL network, we’re entering our next ambitious chapter: transforming DTC shopping. At the center of this vision is the Affirm Marketplace, a rapidly scaling, high-leverage platform that connects consumers with merchants in a dynamic, two-sided ecosystem. 
+
+ What you’ll do   
+
+ Own the data foundations for Customer Servicing, building a trusted single source of truth that supports reporting, self-service analytics, and advanced modeling across the organization. 
+ Build and evolve core data models, reusable datasets, and shared metric definitions so teams use consistent data and business logic to understand servicing performance and customer outcomes. 
+ Partner with Engineering and Product to improve data instrumentation and pipelines. Establish standards for data quality, testing, documentation, and monitoring so servicing data remains reliable as products and workflows evolve. 
+ Lead the development of AI-powered self-service analytics solutions that help servicing teams answer business questions, explore performance drivers, and generate insights from trusted data without relying on recurring analyst support. 
+ Establish evaluation and governance standards for AI analytics, including answer accuracy, traceability to source data, appropriate access controls, and human review. Use adoption and user feedback to improve these tools over time. 
+ Serve as the team’s machine learning subject matter expert, providing hands-on technical leadership on problem framing, feature development, model selection, validation, and ongoing performance monitoring. 
+ Own customer lifetime value (LTV) modeling for servicing, partnering with Finance and Data Science to align assumptions, validate estimates, and inform decisions about customer experience, cost-to-serve, and long-term value. 
+ Own causal measurement and reporting frameworks to estimate the incremental impact of servicing initiatives. Use experimentation and appropriate quasi-experimental methods, clearly communicating assumptions, uncertainty, and limitations. 
+ Translate stakeholder needs into a prioritized roadmap for data foundations, AI analytics, and modeling, balancing business value, technical effort, and long-term maintainability. 
+ Manage and develop analysts, strengthening technical execution, analytical judgment, and stakeholder communication. Stay close to the work through hands-on problem-solving, technical reviews, and coaching.
+ What we look for 
+
+ 5+ years of experience in analytics, analytics engineering, data science, or a related quantitative field, with meaningful experience building data foundations and reusable analytical solutions. Experience in customer servicing or customer operations is a plus. 
+ Strong SQL and Python skills, with hands-on experience working with complex datasets, developing data transformations, and building reproducible analytical workflows. 
+ Experience owning foundational data models, shared datasets, and metric definitions used across teams, with a strong understanding of data quality, governance, and documentation. 
+ Hands-on experience building and evaluating AI-powered analytics solutions, including applications of large language models grounded in business data. You understand how to make these tools useful, reliable, and appropriate for nontechnical users. 
+ Deep applied machine learning expertise, including feature engineering, model evaluation, interpretability, and monitoring. You can assess when a model is appropriate and when a simpler analytical approach is sufficient. 
+ Experience developing customer lifetime value models or related models of customer behavior, retention, or long-term value, with the ability to explain their assumptions and limitations. 
+ Strong grounding in statistics, experimental design, and causal inference, including practical experience estimating business impact when randomized experiments are not feasible. 
+ Strong people leadership or team leadership experience, with a track record of developing others, raising technical standards, and maintaining enough hands-on depth to guide complex work. 
+ Experience partnering with Engineering, Product, Operations, Finance, and other stakeholders to turn ambiguous business questions into clear data requirements and analytical solutions. You communicate technical concepts and tradeoffs clearly to both technical and nontechnical audiences. 
+ A builder mindset and sound prioritization skills. You favor reusable solutions over repeated one-off work, balance speed with rigor, and take responsibility for whether the tools and datasets your team builds are trusted and used. 
+
+ Base Pay Grade - O 
+ Equity Grade -  USA 12 
+ Employees new to Affirm typically come in at the start of the pay range. Affirm focuses on providing a simple and transparent pay structure which is based on a variety of factors, including location, experience and job-related skills. 
+ Base pay is part of a total compensation package that may include equity rewards, monthly stipends for health, wellness and tech spending, and benefits (including 100% subsidized medical coverage, dental and vision for you and your dependents.) 
+ USA base pay range (CA, WA, NY, NJ, CT):   $220,000 - $280,000 
+ USA base pay range (all other U.S. states):   $195,000 - $255,000 
+
+ Please note that visa sponsorship is not available for this position. 
+
+ #LI-Remote 
+
+ Remote-first with flexibility built in Affirm is proud to be a remote-first company. Most roles can be done from almost anywhere within the country of employment. Some positions may occasionally require in-person work at an Affirm office, and a few are office-based due to the nature of the work. All new hires will be invited to attend an in-person onboarding experience. 
+ Benefits designed for you Our benefits reflect our commitment to care, transparency, and flexibility. Here are a few highlights: 
+
+ Health coverage at no cost: We cover 100% of premiums for employees and their dependents. 
+ Spending stipends: Monthly stipends support your tech setup, and the ability to choose health and wellness options that are right for you. 
+ Time off to recharge: Flexible time off and generous holiday calendars help you rest when you need to. 
+ Own a piece of what you build: Our employee stock purchase plan (ESPP) lets you buy Affirm stock at a discount. 
+
+ We’re committed to providing an inclusive interview process, including accommodations for candidates with disabilities. If you need support, we’re happy to help. 
+ For positions based in San Francisco or Los Angeles: Affirm considers qualified applicants with arrest and conviction records, as required by law. 
+
+ By clicking "Submit Application," you acknowledge that you have read Affirm's  Global Candidate Privacy Notice and consent to the use of your personal information as described.
