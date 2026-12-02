@@ -1,0 +1,51 @@
+{
+ "company": "Scale Microgrids",
+ "role": "Data Centre Financial Analyst",
+ "variant": "project-finance-solar",
+ "job_url": "https://www.builtinnyc.com/job/data-centre-financial-analyst/12619983",
+ "edits": [
+  {
+   "old": "Managed financial operations and cash flow analysis, overseeing 80%+ of total inflows and improving working capital efficiency",
+   "new": "Ran cash flow analysis and financial operations covering 80%+ of total inflows, improving working capital efficiency",
+   "why": "Posting centers on managing department cash flow, cash positioning and disbursement timing."
+  },
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting asks for cash forecasts and budgets at department and project level."
+  },
+  {
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment and strengthen budgeting and planning",
+   "why": "Posting asks to track budgets and analyze variances against actuals."
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Benchmarked historical marketing-channel budget allocations against peers, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy fix: says plainly this was marketing budget work, not investment diligence."
+  },
+  {
+   "old": "Technical: Excel, Tableau, Salesforce, Datorama, CRM Systems, SAP, PowerPoint, CRM",
+   "new": "Technical: Excel, SAP, Tableau, PowerPoint, Salesforce, Datorama, CRM Systems, CRM",
+   "why": "Posting asks for strong Excel and experience with ERP systems; SAP moves up."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: drops the 1000+ sample figure (the real sample was about 466)."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: Sam negotiated and managed a sponsorship deal; he did not found a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Scale Microgrids Data Center Team,",
+  "paragraphs": [
+   "I'm applying for the Data Centre Financial Analyst role at Scale Microgrids. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. What drew me to this role is where it sits: on the data center team, keeping cash, budgets and approvals visible while projects move from development to build. Power for data centers is the part of AI infrastructure I most want to work in, and this role is close to the money side of it.",
+   "At Thomson Reuters I handled cash flow analysis and financial operations covering more than 80% of total inflows, and streamlining the order-to-cash process cut the cash conversion cycle by 20%. I also supported monthly P&L forecasting, variance analysis and close for the ANZ region. At Lenovo I built forecasts and scenario analyses on capital allocation that improved capital efficiency by 15%, and ran variance and sensitivity analyses on budget reallocation.",
+   "That maps to the cash forecasts, project budgets and variance reporting you describe. In my MBA I also built project finance models for a 35.4 MW solar portfolio, so I know the language of capital structure and funding, though I haven't run draw processes on live projects. I like putting structure where there isn't much yet, and explaining the numbers plainly to people outside finance. I'd welcome the chance to talk about the role."
+  ]
+ }
+}

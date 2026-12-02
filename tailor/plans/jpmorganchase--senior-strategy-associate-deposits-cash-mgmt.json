@@ -1,0 +1,51 @@
+{
+ "company": "JPMorgan Chase",
+ "role": "Senior Strategy Associate, Business Banking Deposits & Cash Management",
+ "variant": "data-analytics",
+ "job_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811387",
+ "edits": [
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Ran performance analysis and peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment",
+   "why": "Posting asks for competitive and market analysis; also states plainly it was marketing budget."
+  },
+  {
+   "old": "Defined audience segmentation strategies and documented business requirements for campaign initiatives, translating stakeholder needs into dashboards that improved campaign ROI by 20%",
+   "new": "Defined segmentation strategies and documented business requirements, turning cross-functional stakeholder needs into dashboards that improved campaign ROI by 20%",
+   "why": "Posting asks for partnering with product, data, finance and sales to gather insights."
+  },
+  {
+   "old": "Conducted variance, sensitivity, and trend analyses on budget reallocation strategies, translating findings into clear stakeholder recommendations across cross-functional teams",
+   "new": "Ran variance, sensitivity and trend analyses on budget reallocation strategies, turning findings into clear recommendations for cross-functional teams",
+   "why": "Posting asks for structured analysis that leads to clear, data-informed recommendations."
+  },
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting asks for analytical inputs to financial and operational planning."
+  },
+  {
+   "old": "Technical: Excel, Tableau, Salesforce, Datorama, Python, SQL, CRM Systems, ETL Processes, SAP, PowerPoint, CRM, Financial Modeling, JIRA, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Financial Analysis & Research, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "new": "Technical: Excel, PowerPoint, Market Analysis, Data Presentation, Tableau, Python, SQL, Salesforce, Datorama, CRM Systems, ETL Processes, SAP, CRM, Financial Modeling, JIRA, Due Diligence, Investment Research, Understanding of Financial Products, Financial Analysis & Research, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "why": "Posting asks for PowerPoint, Excel and market research first."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: drops the 1000+ sample figure (the real sample was about 466)."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: Sam negotiated and managed a sponsorship deal; he did not found a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Deposits and Cash Management Strategy Team,",
+  "paragraphs": [
+   "I'm applying for the Senior Strategy Associate role in Business Banking Deposits and Cash Management. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. I liked my year at JPMorgan, and this role appeals to me because it sits close to the product roadmap: the strategy work decides which market opportunities the deposits business goes after next.",
+   "At JPMorgan Asset Management I worked on budget allocation across marketing channels. I benchmarked past allocations against peers to find 30% in efficiency gains, and turned large datasets into executive reporting and dashboards for senior leadership. At Lenovo I built forecasts and scenario analyses that improved capital efficiency by 15%, ran variance and trend analyses on budget changes, and documented business requirements for cross-functional teams, turning what they needed into dashboards that improved campaign ROI by 20%.",
+   "That maps to the strategic analysis, competitive research and metric tracking you describe. My background is analytics and planning rather than banking product strategy, so deposits and cash management would be new ground, but structuring a vague question and coming back with a clear recommendation is the part of the work I enjoy most. I'd welcome the chance to talk about the role."
+  ]
+ }
+}
