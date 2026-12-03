@@ -1,0 +1,36 @@
+JPMorgan Chase — Analytics Solutions Associate - Commercial Bank Analytics & Reporting team
+https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802085
+
+Turn data into decisions that help our Commercial Bank partners navigate changing market conditions. Join a collaborative analytics team where you’ll build practical solutions, strengthen your technical skills, and improve how teams access and use information. The role offers the opportunity to contribute to work that supports growth, efficiency, and informed decision-making. 
+
+ Job summary 
+ As an Analytics Solutions Associate on the Commercial Bank Analytics & Reporting team, you’ll develop analytics solutions, dashboards, and automated processes that help our partners understand performance and make informed decisions. You’ll work with business and technical teams to deliver useful insights, improve reporting, and support strategic initiatives. 
+
+ Job responsibilities 
+
+ - Design, develop, and optimize analytical solutions using SQL, Python, and Alteryx to support business intelligence and reporting. 
+- Build, validate, and maintain Alteryx data models and workflows to improve data quality and process efficiency. 
+- Develop and maintain Python scripts for data analysis, validation, and process automation. 
+- Partner with Business Management, Finance, and Front Office Sales to gather requirements, deliver insights, and support strategic initiatives. 
+- Collaborate with Data Engineering, Technology, and Finance teams to enhance data infrastructure and resolve data issues. 
+- Create wireframes, mock-ups, and prototypes for dashboards and analytical reports that align with business objectives. 
+- Present analytical findings and recommendations to stakeholders and leadership using clear visualizations and presentations. 
+- Document processes, workflows, and recurring reports to support knowledge sharing and onboarding. 
+
+ Required qualifications, capabilities, and skills 
+
+ - Two years of work experience in analytics, data engineering, or a related field. 
+- Two years of hands-on experience using SQL for data extraction, transformation, and analysis. 
+- Two years of experience developing data workflows and automations in Alteryx. 
+- Proficiency in Python for data analysis, automation, and reporting. 
+- Strong quantitative, analytical, and problem-solving skills, with the ability to manage multiple priorities in a fast-paced environment. 
+- Ability to communicate technical concepts clearly to non-technical audiences. 
+- Bachelor’s degree in a quantitative, business, or related field, such as data analytics, finance, or computer science. 
+
+ Preferred qualifications, capabilities, and skills 
+ - Experience with data visualization tools such as Tableau, Power BI, QlikSense, or QlikView. 
+- Familiarity with cloud data platforms such as AWS, Snowflake, Sigma, or GCP, and version control tools such as Git. 
+- Experience automating documentation and reporting processes. 
+
+ Work authorization 
+ You must be authorized to work in the United States. Employment-based immigration sponsorship is not available for this role. JPMorganChase will not provide assistance or sign documentation in support of any other form of immigration sponsorship or benefit, including Optional Practical Training (OPT) or Curricular Practical Training (CPT).

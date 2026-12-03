@@ -1,0 +1,34 @@
+Amazon (incl. AWS data-center finance) — Senior Financial Analyst, AWS Database Services Finance
+https://www.amazon.jobs/en/jobs/10619579/senior-financial-analyst-aws-database-services-finance
+
+AWS is seeking a Senior Financial Analyst to join the Database Finance team supporting our database services portfolio, including RDS Aurora, Open Source, and Commercial. This role owns the end-to-end P&L for RDS Commercial (RDS for Oracle, SQL Server, and Db2). You will partner with Sales, Business Development, and Product teams to track revenue performance, analyze pipeline, and explain what drives the business. You will be the finance lead on the business's growth, pricing, and investment decisions, and you will build the forecasts and analysis that leadership uses to run it.
+
+Key job responsibilities
+-Own the end-to-end P&L for RDS Commercial (RDS for Oracle, SQL Server, and Db2), including revenue, cost, and margin, across monthly close, quarterly guidance, and annual planning (OP1/OP2). Serve as the finance partner to Sales, Business Development, and Product on growth, pricing, and investment decisions.
+
+-Own the analysis of the RDS Commercial sales pipeline across stages, segments, and regions. Quantify pipeline coverage, conversion rates, deal velocity, and win/loss trends, and translate those movements into revenue implications.
+
+-Build and maintain revenue forecasts that incorporate pipeline signal, in-year actuals, and committed weekly growth rates. Explain variances to plan with clear drivers such as customer migrations, licensing mix, and pricing.
+
+-Deliver recurring reporting for weekly business reviews and monthly financial reviews, with clear narrative on pipeline health, revenue trajectory, and P&L performance.
+
+-Query large revenue and usage datasets to build repeatable, self-service analytics. Improve the accuracy and cadence of pipeline reporting by automating manual processes and strengthening data controls.
+
+- 3+ years of finance, accounting, or related analytical field experience
+- Bachelor's degree in Finance, Mathematics, or Economics
+- Experience with advanced use of SQL for data mining and business intelligence
+- 3+ years of contributing to cross-functional initiatives that drive financial performance and strategy experience
+- 3+ years of dissecting financial data and identifying patterns that support business strategy experience
+
+- MBA, or CPA
+- Experience working with large-scale data mining and reporting tools (examples: SQL, MS Access, Essbase, Cognos) and other financial systems (examples: Oracle, SAP, Lawson, JD Edwards)
+- 4+ years of applying key financial performance indicators (KPIs) to analyses experience
+- 4+ years of identifying, leading, and executing opportunities to improve, automate, standardize or simplify finance or business tools and processes experience
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
+
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+ The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . 
+
+USA, WA, Seattle - 82,700.00 - 117,100.00 USD annually
