@@ -1,0 +1,47 @@
+{
+ "company": "The Hired Guns",
+ "role": "Data Architecture & AI Intern (Investment Management)",
+ "variant": "data-analytics",
+ "job_url": "https://www.linkedin.com/jobs/view/4498233771/",
+ "edits": [
+  {
+   "old": "Synthesized large datasets into executive-level reporting and dashboards, translating complex data into actionable insights for senior leadership on capital allocation and strategic planning",
+   "new": "Organized large datasets into executive-level reporting and dashboards, turning complex data into clear insights for senior leadership on budget allocation and planning",
+   "why": "Posting: clean and organize complex investment data; also keeps JPMorgan framed as budget allocation"
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built models to evaluate $10M+ in marketing-channel budget scenarios, automating data extraction and quantifying ROI",
+   "why": "Posting: automate research and streamline workflows; accurate JPMorgan framing"
+  },
+  {
+   "old": "Defined audience segmentation strategies and documented business requirements for campaign initiatives, translating stakeholder needs into dashboards that improved campaign ROI by 20%",
+   "new": "Documented business requirements and translated stakeholder needs into analytical dashboards, improving campaign ROI by 20%",
+   "why": "Posting: connect systems and turn ideas into practical, scalable solutions"
+  },
+  {
+   "old": "Technical: Excel, Tableau, Salesforce, Datorama, Python, SQL, CRM Systems, ETL Processes, SAP, PowerPoint, CRM, Financial Modeling, JIRA, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Financial Analysis & Research, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "new": "Technical: Python, SQL, ETL Processes, Excel, Tableau, Datorama, Salesforce, SAP, CRM Systems, JIRA, PowerPoint, Financial Modeling, Data Presentation, Market Analysis, Investment Research, Financial Analysis & Research, Due Diligence, Understanding of Financial Products, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "why": "Posting: Excel a must; Python, SQL and data integration earn extra points (reordered only)"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Hiring Team,",
+  "paragraphs": [
+   "I'm applying for the Data Architecture & AI Intern role with the foundation's investments team. I'm an MBA Finance (STEM) candidate at Fordham Gabelli graduating in 2027, and I work as a graduate assistant at Fordham's AI Hub. Before the MBA I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. What draws me to this role is the chance to build the data foundation for an investment office from the ground up and see how a real portfolio is run up close.",
+   "Most of my work has sat where messy data meets business decisions. At Lenovo I designed AI-powered dashboards that pulled real-time metrics together and cut more than 4 hours a week of manual reporting. On the automation projects there, my part was mapping the process, testing and finding the problems to fix. In an earlier internship I improved data quality and automated extraction, which saved about 10 hours a week. At JPMorgan Asset Management I organized large datasets into executive reporting for senior leaders. I work in Excel every day and also use Python, SQL and Tableau.",
+   "That maps closely to cleaning and connecting the team's investment data and building tools that make research, diligence and portfolio analytics faster. The part-time Tuesday to Thursday schedule also fits my MBA calendar. I'd welcome the chance to talk about the role."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli, graduating 2027, and I'm applying for the Data Architecture & AI Intern role with the foundation's investments team. At Lenovo I built AI-powered dashboards that cut 4+ hours a week of manual reporting, and I work in Excel, Python, SQL and Tableau. Could we set up a 15-minute call? I'd also like to understand the team's current data setup. Thanks, Sam"
+}

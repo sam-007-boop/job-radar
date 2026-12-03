@@ -1,0 +1,52 @@
+{
+ "company": "Alvarez & Marsal",
+ "role": "Associate, Finance Modernization & Digital Transformation",
+ "variant": "data-analytics",
+ "job_url": "https://www.linkedin.com/jobs/view/4489903612/",
+ "edits": [
+  {
+   "old": "Synthesized large datasets into executive-level reporting and dashboards, translating complex data into actionable insights for senior leadership on capital allocation and strategic planning",
+   "new": "Turned large datasets into executive-level reporting and dashboards, giving senior leadership clear insights for budget allocation and planning",
+   "why": "Posting: financial data integration and dashboards for management insight"
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, automating data extraction and quantifying ROI",
+   "why": "Posting: modeling and automation; accurate JPMorgan framing"
+  },
+  {
+   "old": "Streamlined the OTC process with automation, reducing the cash conversion cycle by 20% and enhancing liquidity management",
+   "new": "Streamlined the order-to-cash process with automation, cutting the cash conversion cycle by 20% and improving liquidity",
+   "why": "Posting: process automation across accounts receivable and working capital"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Posting: reconciliations and controllership; drops 'due diligence'"
+  },
+  {
+   "old": "Technical: Excel, Tableau, Salesforce, Datorama, Python, SQL, CRM Systems, ETL Processes, SAP, PowerPoint, CRM, Financial Modeling, JIRA, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Financial Analysis & Research, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "new": "Technical: SAP, SQL, Python, Tableau, ETL Processes, Excel, Datorama, Salesforce, CRM Systems, JIRA, PowerPoint, Financial Modeling, Data Presentation, Financial Analysis & Research, Market Analysis, Corporate Finance, Understanding of Financial Products, Investment Research, Due Diligence, Bloomberg, S&P Capital IQ",
+   "why": "Posting: SQL, Python, Tableau and ERP systems (reordered only)"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Alvarez & Marsal Hiring Team,",
+  "paragraphs": [
+   "I'm applying for the Associate role in Finance Modernization & Digital Transformation. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. This practice appeals to me because it is hands-on: assessing how a finance function actually runs, then fixing the process, the data and the reporting rather than just recommending it.",
+   "I've worked on both the finance-process side and the data side. At Thomson Reuters I managed cash flow analysis covering over 80% of inflows, helped streamline the order-to-cash process with automation that cut the cash conversion cycle by 20%, and handled reconciliation with 85%+ accuracy. At Lenovo I designed AI-powered dashboards that saved more than 4 hours a week of reporting, and on the automation work there my part was mapping the process, testing and finding the problems to fix. I'm certified in SAP and Tableau and also use SQL and Python.",
+   "That maps to the work in this role: process assessments, finance automation, data integration and dashboards, and improvements to reporting and working capital. I'd welcome the chance to talk about it."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli and I'm applying for A&M's Associate role in Finance Modernization & Digital Transformation. At Thomson Reuters I helped automate the order-to-cash process, cutting the cash conversion cycle by 20%, and at Lenovo I built dashboards that saved 4+ hours a week of reporting. Would you have 15 minutes to share how the team approaches these projects? Thanks, Sam"
+}

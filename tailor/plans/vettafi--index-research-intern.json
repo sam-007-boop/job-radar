@@ -1,0 +1,52 @@
+{
+ "company": "VettaFi",
+ "role": "Index Research Intern",
+ "variant": "data-analytics",
+ "job_url": "https://www.linkedin.com/jobs/view/4497839591/",
+ "edits": [
+  {
+   "old": "Synthesized large datasets into executive-level reporting and dashboards, translating complex data into actionable insights for senior leadership on capital allocation and strategic planning",
+   "new": "Organized large datasets into executive-level reporting, translating complex data into clear findings for senior leadership on budget allocation",
+   "why": "Posting: maintain large datasets with precision and convey complex information clearly"
+  },
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Posting: research and source historical data; accurate JPMorgan framing"
+  },
+  {
+   "old": "Conducted variance, sensitivity, and trend analyses on budget reallocation strategies, translating findings into clear stakeholder recommendations across cross-functional teams",
+   "new": "Ran variance, sensitivity, and trend analyses on budget reallocation, explaining findings clearly to stakeholders across cross-functional teams",
+   "why": "Posting: statistical analysis and communicating findings to stakeholders"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Posting: corporate-action implementation must align with methodology; accuracy and detail"
+  },
+  {
+   "old": "Technical: Excel, Tableau, Salesforce, Datorama, Python, SQL, CRM Systems, ETL Processes, SAP, PowerPoint, CRM, Financial Modeling, JIRA, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Financial Analysis & Research, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "new": "Technical: Excel, Python, SQL, Bloomberg, S&P Capital IQ, Tableau, ETL Processes, Datorama, Salesforce, SAP, CRM Systems, JIRA, PowerPoint, Financial Modeling, Financial Analysis & Research, Market Analysis, Investment Research, Understanding of Financial Products, Data Presentation, Due Diligence, Corporate Finance",
+   "why": "Posting: advanced Excel and programming are nice-to-haves (reordered only)"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear VettaFi Index Team,",
+  "paragraphs": [
+   "I'm applying for the Index Research Intern role for the Spring 2027 session. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before the MBA I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. Index work appeals to me because it sits right where research and data discipline meet real products: a methodology only matters if every corporate action and rebalance is handled correctly.",
+   "Accuracy with large datasets has been a constant in my work. At Thomson Reuters I handled financial reconciliation with 85%+ accuracy in revenue recognition and reporting, and managed cash flow analysis covering over 80% of inflows. At Lenovo I ran variance, sensitivity and trend analyses and explained the findings to stakeholders across teams. At JPMorgan Asset Management I benchmarked historical marketing-channel budget allocations against peers and found 30% in efficiency gains. In my MBA coursework I analyze financial statements and disclosures across firms and peers.",
+   "That maps to corporate-action research, sourcing historical data for back-tests and answering client questions clearly. I work in Excel every day and also use Python and SQL. I'd welcome the chance to talk about the internship."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli and I'm applying for VettaFi's Index Research Intern role for spring 2027. I've done detail-heavy data work for years, including reconciliation with 85%+ accuracy at Thomson Reuters and trend and variance analysis at Lenovo. Would you have 15 minutes to tell me what the index operations team looks for in an intern? Thanks, Sam"
+}

@@ -1,0 +1,57 @@
+{
+ "company": "Moody's",
+ "role": "Associate, Corporate Development, Integration Management Office",
+ "variant": "finance-core",
+ "job_url": "https://www.linkedin.com/jobs/view/4481560224/",
+ "edits": [
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Accuracy: JPMorgan work was marketing-channel budget allocation"
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy, and drops 'due diligence' so it isn't read as deal diligence"
+  },
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis and performance data to support senior leadership in budget allocation and planning",
+   "why": "Posting: ELT-level special projects and reporting for leadership"
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Created AI-powered analytical dashboards integrating predictive metrics and financial projections to support planning and funding decisions",
+   "why": "Posting: develop and maintain reporting; planning, not investment decisions"
+  },
+  {
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Ran variance and sensitivity analyses on budget reallocation and turned findings into clear recommendations for cross-functional teams",
+   "why": "Posting: cross-team planning and stakeholder alignment"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal diligence"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Moody's Corporate Development Team,",
+  "paragraphs": [
+   "I'm applying for the Associate, Corporate Development role in the Integration Management Office. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. Integration work appeals to me because it is where a deal either delivers what it promised or doesn't, and that depends on milestones, owners and follow-through across many teams.",
+   "My experience is in exactly that kind of cross-functional execution. At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%, documented business requirements, built AI-powered dashboards to track metrics and projections, and turned variance and sensitivity analyses into recommendations for teams across the business. At Thomson Reuters I worked with finance teams on monthly P&L forecasting and close for the ANZ region and managed cash flow analysis for over 80% of inflows. At JPMorgan Asset Management I prepared executive-level briefs that supported senior leaders in budget allocation and planning.",
+   "That maps to owning integration milestones, mapping dependencies between teams, tracking risks and issues, and keeping reporting clear for leadership. I haven't run an integration, so I'd be learning the playbook, but the planning, coordination and tracking are work I've done for years. I'd welcome the chance to talk about the role."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli and I'm applying for the Corporate Development Associate role in Moody's Integration Management Office. At Lenovo I documented business requirements and built dashboards to track cross-functional plans, and at JPMorgan Asset Management I prepared executive briefs for senior leaders. Could I have 15 minutes to hear how the IMO runs its integrations? Thanks, Sam"
+}
