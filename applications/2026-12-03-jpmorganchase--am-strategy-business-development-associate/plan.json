@@ -1,0 +1,46 @@
+{
+ "company": "JPMorgan Chase",
+ "role": "Asset Management Strategy & Business Development Associate",
+ "variant": "finance-core",
+ "job_url": "https://www.linkedin.com/jobs/view/4496788183/",
+ "edits": [
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Posting asks for competitive analysis and benchmarking; also states plainly the JPMorgan work was marketing budget, not deal diligence."
+  },
+  {
+   "old": "Analyzed underperforming initiatives to reallocate funding toward higher-yield opportunities, improving overall capital productivity and driving a 1.5x increase in performance metrics",
+   "new": "Analyzed underperforming marketing initiatives to shift funding toward higher-yield channels, improving capital productivity and driving a 1.5x increase in performance metrics",
+   "why": "Posting asks for modeling business decisions and their financial impact; keeps the work tied to marketing channels."
+  },
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level investment briefs combining financial analysis, sector trends and performance data to support senior leadership in strategic planning",
+   "why": "Posting asks for leadership materials that support growth strategy."
+  },
+  {
+   "old": "Finance: Financial Modeling, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Financial Analysis & Research, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "new": "Finance: Market Analysis, Financial Modeling, Corporate Finance, Data Presentation, Financial Analysis & Research, Understanding of Financial Products, Investment Research, Due Diligence, Bloomberg, S&P Capital IQ",
+   "why": "Posting leads with market sizing, competitive analysis and modeling."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: drops the 1000+ sample figure (the real sample was about 466)."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: Sam negotiated and managed a sponsorship deal; he did not found a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Asset Management Strategy Team,",
+  "paragraphs": [
+   "I'm applying for the Asset Management Strategy & Business Development Associate role. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. My time at JPMorgan Asset Management is the main reason this role stands out to me: I saw from the inside how the business decides where to spend and grow, and this team is where those decisions get shaped.",
+   "At JPMorgan Asset Management I worked on budget allocation across marketing channels. I benchmarked past allocations against peers to find 30% in efficiency gains, moved funding away from underperforming initiatives toward higher-yield channels, which drove a 1.5x increase in performance metrics, and prepared briefs for senior leadership on planning. At Lenovo I built forecasts, models and scenario analyses that improved capital efficiency by 15%.",
+   "That lines up with the market analysis, growth strategy work and leadership materials you describe. My background is analytics and planning rather than a consulting firm, so I would be learning the strategy toolkit on the job in some areas, but turning a loose question into a clear, numbers-backed recommendation is the work I like most. I'd welcome the chance to talk about the role."
+  ]
+ }
+}
