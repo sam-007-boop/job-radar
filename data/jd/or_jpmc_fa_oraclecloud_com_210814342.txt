@@ -1,0 +1,58 @@
+JPMorgan Chase — Party Reference Data Analyst
+https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210814342
+
+If you like to support every line of business by managing the core information about the entities the firm does business with in a highly regulated environment where data accuracy, consistency, and traceability are critical to day-to-day execution, then you have found the right team.
+
+ As a Party Reference Data Analyst at JPMorganChase within the Corporate & Investment Bank (CIB), you will help ensure client and counterparty reference data is accurate, consistent, and traceable across core business processes. You will execute client data requests with high attention to detail and within defined service-level agreements, while operating in a strong control environment. You will support stakeholders by triaging inquiries, resolving issues, and helping identify root causes to reduce repeat defects. You will also contribute to performance reporting and continuous improvement initiatives that enhance service quality and user experience.
+
+ Job responsibilities 
+
+ - Execute business-as-usual party and client reference data requests with high accuracy and within defined service-level agreements.
+
+ - Provide front-line support for inquiries, including intake, triage, status updates, and closure through a helpdesk/service desk model.
+
+ - Perform data investigation and issue triage, including handling exceptions and edge cases, to ensure timely resolution.
+
+ - Partner with technology, operations, product owners, and change/release teams to resolve recurring issues and drive root-cause fixes.
+
+ - Maintain a strong control environment by following governance requirements, completing required checks, and documenting actions taken.
+
+ - Produce recurring performance reporting for stakeholders, including metrics, trend analysis, and actionable observations.
+
+ - Identify opportunities to improve processes, reduce rework, and enhance user experience through standardization and simplification.
+
+ - Maintain and enhance knowledge bases, frequently asked questions, and self-service guidance to reduce repeat inquiries.
+
+ - Support broader reference data governance and analytics initiatives as needed.
+
+ Required qualifications, capabilities, and skills 
+
+ - Bachelor’s degree and  3–5 years  of relevant experience in financial services operations, data operations, or a related function.
+
+ - Demonstrated experience processing operational requests with a high degree of accuracy and adherence to defined timelines.
+
+ - Strong analytical and problem-solving skills, including the ability to investigate issues, identify patterns, and recommend actions.
+
+ - Strong written and verbal communication skills, including the ability to provide clear, concise updates to stakeholders.
+
+ - Ability to manage multiple priorities in a fast-paced environment while maintaining attention to detail.
+
+ - Proven ability to work independently and apply sound judgment within established procedures and controls.
+
+ - Strong collaboration and relationship-building skills across cross-functional partners.
+
+ Preferred qualifications, capabilities, and skills 
+
+ - Experience with reference data, client onboarding data, or party/counterparty data concepts.
+
+ - Experience using Jira (or similar work management tools) to track requests and issues.
+
+ - Proficiency in Microsoft Excel and SharePoint (or similar collaboration tools).
+
+ - Experience producing performance reporting and trend analysis (for example, using Business Objects or similar tools).
+
+ - Working knowledge of SQL for data analysis and investigation.
+
+ This role is 5 days a week full time in office. 
+
+ This role is not eligible for visa sponsorship now or in the future.

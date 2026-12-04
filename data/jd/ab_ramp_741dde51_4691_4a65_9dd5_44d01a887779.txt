@@ -1,0 +1,122 @@
+Ramp — Technical Consultant, NetSuite | Strategic
+https://jobs.ashbyhq.com/ramp/741dde51-4691-4a65-9dd5-44d01a887779
+
+ABOUT RAMP
+
+Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books.
+
+The problems are high-stakes, data-dense, and unforgiving.
+
+We hire people with high agency and high urgency. We look for slope over intercept. We care less about where you trained and more about what you’ve built. At Ramp, everyone is a builder who owns problems end to end and makes consequential decisions that shape the outcome.
+
+The median Ramp customer saves 7.5% and grows revenue 16% in their first year – far in excess of businesses operating without Ramp. We believe every ambitious company deserves the same.
+
+If you want to build systems that directly shape how companies move and manage billions, Ramp is the place to do it.
+
+Technical Consultants are on the frontlines establishing partnerships with Ramp customers and act as liaisons between customers and our internal technical teams. You’ll partner with Customer Activation and Account Management to identify, prioritize, and design financial solutions for new and existing customers so that Ramp continues to scale with their needs.
+
+As a Technical Consultant with deep NetSuite expertise, you’ll serve as a primary technical and financial advisor to Ramp’s Strategic customers. You’ll support large, complex organizations with multi-subsidiary environments, customized accounting processes, and integration dependencies across their broader financial systems. While NetSuite will be a core area of focus, you’ll also have opportunities to contribute to implementations and integration projects involving other ERP platforms, expanding your expertise across the enterprise financial systems landscape.
+
+You’ll help define financial and technical success criteria from onboarding through activation and expansion, align senior stakeholders on scalable solution designs, and partner with Product and Engineering on the needs of Ramp’s largest customers.
+
+WHAT YOU’LL DO
+
+ - Serve as the primary Technical Consultant for Strategic customers, bringing deep NetSuite expertise to integration strategy and solution design across complex, multi-entity environments, while also supporting implementations and integrations involving other ERP platforms.
+
+ - Partner with Customer Activation and Account Management to understand customer priorities, establish technical success criteria, and identify dependencies affecting activation and expansion.
+
+ - Lead technical discovery across NetSuite OneWorld subsidiary structures, accounting classifications, custom segments, permissions, and integration-relevant customizations.
+
+ - Advise customer financial systems teams and implementation partners on scalable financial data flows, mapping approaches, and integration architecture within supported Ramp capabilities.
+
+ - Evaluate non-standard requirements and explain the tradeoffs between available product functionality, partner solutions, and API-based approaches.
+
+ - Navigate complex integration blockers and align finance leaders, IT stakeholders, customer administrators, and internal technical teams on a path forward.
+
+ - Support implementation leads on technical workstreams, testing, and readiness decisions without owning the overall implementation project or writing production code.
+
+ - Partner closely with Product and Engineering on strategic customer gaps and turn complex customer learnings into reusable architecture guidance and playbooks.
+
+WHAT YOU NEED
+
+ - Bachelor’s degree in computer science, engineering, finance, business, or a related field.
+
+ - 4+ years in technical consulting, solutions engineering, implementation, or a similar customer-facing technical role, ideally in SaaS or fintech.
+
+ - 3+ years of hands-on experience with NetSuite implementations, configuration, administration, integrations, or SuiteScript development, including experience supporting complex NetSuite OneWorld environments.
+
+ - Strong understanding of multi-subsidiary accounting, General Ledger, Accounts Payable, custom segments, permissions, and the impact of custom workflows and scripts on integrations.
+
+ - Strong foundation in APIs, integration logic, data mapping, and enterprise system architecture.
+
+ - Demonstrated ability to advise senior finance and IT stakeholders, manage competing requirements, and make sound recommendations when no standard solution exists.
+
+ - Ability to balance customer-specific needs with long-term platform scalability and supportability and influence cross-functional teams without formal authority.
+
+ - Exceptional communication, organization, problem-solving skills, and ownership in complex, ambiguous customer engagements. 
+
+BENEFITS AVAILABLE TO ALL FULL-TIME RAMP EMPLOYEES (GLOBAL)
+
+ - Flexible PTO
+
+ - Centralized home-office equipment ordering
+
+ - Health and wellness stipend
+
+ - Budget for intra-office travel
+
+ - Weekly coffee stipend
+
+UNITED STATES
+
+ - 100% medical, dental & vision insurance coverage for you, with partial coverage for dependents
+
+ - One Medical annual membership
+
+ - 401(k), including employer match on contributions made while employed by Ramp
+
+ - Fertility HRA (up to $10,000 per year)
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay
+
+ - Pet insurance
+
+ - In-office perks: lunch, snacks, drinks, and more
+
+ - Relocation expense coverage to NYC or SF (if needed)
+
+CANADA
+
+ - Group medical, dental, and vision coverage through Sun Life
+
+ - Life, AD&D, and disability coverage
+
+ - Fertility drug coverage (up to $4,000 lifetime)
+
+ - Group Retirement Plan with employer match (RRSP + DPSP)
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay, with additional time available at reduced pay
+
+ - Employee Assistance Program and virtual care through Lumino Health
+
+UNITED KINGDOM
+
+ - Private medical insurance through Freedom Elite
+
+ - Virtual GP and at-home care via eMed x Livi
+
+ - Workplace pension through Penfold, with salary sacrifice option
+
+ - Parental leave: up to 16 weeks (birthing + bonding) or 8 weeks (bonding only) at 100% pay with additional time available at reduced pay
+
+REFERRAL INSTRUCTIONS
+
+If you are being referred for the role, please contact that person to apply on your behalf.
+
+OTHER NOTICES
+
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+
+Beware of recruiting scams: Ramp will only contact you through official @Ramp.com http://Ramp.com email addresses and will never ask for payment or sensitive personal information during the hiring process.
+
+Ramp Applicant Privacy Notice https://ramp.com/legal/applicant-privacy-notice

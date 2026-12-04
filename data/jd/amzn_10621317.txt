@@ -1,0 +1,39 @@
+Amazon (incl. AWS data-center finance) — Financial Analyst II, Ops Finance North America-COGS
+https://www.amazon.jobs/en/jobs/10621317/financial-analyst-ii-ops-finance-north-america-cogs
+
+Are you excited about turning complex data into clear, actionable insights that shape how Amazon operates? We're looking for a Financial Analyst to join our Finance team and play a key role in building financial models, delivering reporting, and partnering with business leaders to drive smart, data-informed decisions.
+
+In this role, you'll work with large datasets to uncover trends, build and automate reports, and provide recommendations that directly influence business outcomes. You'll collaborate with cross-functional partners to ensure financial accuracy, strengthen internal controls, and contribute to continuous improvement initiatives. If you're a curious, detail-oriented problem solver who thrives in a fast-paced environment, this is your opportunity to grow your finance career while making a meaningful impact at scale.
+
+Key job responsibilities
+- Build and maintain financial models and reports to address complex business questions, leveraging tools such as Excel and SQL to extract, clean, and analyze large datasets with accuracy and precision.
+- Conduct financial analysis and root cause investigations to identify trends, variances, and opportunities that inform strategic and tactical business decisions, sharing clear recommendations with leadership.
+- Audit financial data and reporting regularly to ensure accuracy, identify discrepancies, and implement corrective actions that strengthen controllership and compliance across your business area.
+- Partner with cross-functional teams across Finance and business operations to support planning processes, drive process improvements, and deliver automation solutions that increase efficiency and scalability.
+- Create and maintain team documentation including standard operating procedures and process guides, actively sharing knowledge and collaborating with peers to enable consistent, high-quality financial operations.
+
+A day in the life
+Your day starts with a review of overnight actuals and labor plans by key process path and site. You spot gaps at each site and find ways to improve performance to the financial plan. By midday, you dig into the weekly labor planning assumptions. You test how changes to those inputs affect site plans and forecast accuracy. In the afternoon, you meet with business partners to agree on forecast inputs and talk through new cost trends. Later, you refine automated SQL queries and dashboards in Amazon Redshift, so leaders get timely insights and can decide with confidence. Throughout the week, you find manual work to automate, which gives your team and your partners more time for higher value analysis.
+
+About the team
+Our Finance team is dedicated to providing trusted financial guidance that helps Amazon make better decisions every day. We combine rigorous analysis with a collaborative approach, partnering closely with business leaders to ensure financial clarity and accountability across the organization.
+
+We're building an inclusive team environment where curiosity is encouraged and every team member has the opportunity to grow. Whether you're interested in deepening your technical skills, exploring new areas of finance, or mentoring others, you'll find meaningful opportunities to develop your career here.
+
+- 4+ years of finance, accounting, or related analytical field experience
+- Bachelor's degree in business, finance, accounting, tax, economics, or a related analytical field
+
+- 4+ years of participating in continuous improvement projects in your team to scale and improve controllership with measurable results experience
+- MBA, or CPA
+- Knowledge of Tableau
+- Experience working with large-scale data mining and reporting tools (examples: SQL, MS Access, Essbase, Cognos) and other financial systems (examples: Oracle, SAP, Lawson, JD Edwards)
+- Can meet export control requirements by being a U.S. citizen or national, U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
+
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+ The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . 
+
+USA, TN, Nashville - 60,200.00 - 105,400.00 USD annually
+USA, WA, Bellevue - 82,700.00 - 117,100.00 USD annually
