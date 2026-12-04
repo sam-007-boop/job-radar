@@ -1,0 +1,52 @@
+{
+ "company": "Mondrian Alpha",
+ "role": "AI & Process Improvement Associate",
+ "variant": "data-analytics",
+ "job_url": "https://www.linkedin.com/jobs/view/4495424910/",
+ "edits": [
+  {
+   "old": "Designed and deployed AI-powered analytical dashboards integrating real-time metrics, automating reporting workflows and saving 4+ hours/week",
+   "new": "Owned mapping and QA for AI-powered dashboards with real-time metrics, cutting manual reporting by 4+ hours/week",
+   "why": "Posting: say what you did yourself on an AI/automation project (mapping and QA, not the build)"
+  },
+  {
+   "old": "Streamlined the OTC process with automation, reducing the cash conversion cycle by 20% and enhancing liquidity management",
+   "new": "Streamlined the order-to-cash process with automation, cutting the cash conversion cycle by 20% and improving liquidity",
+   "why": "Posting: a finance process improved with automation"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Posting: accounting or reporting experience helps; drops 'due diligence'"
+  },
+  {
+   "old": "Synthesized large datasets into executive-level reporting and dashboards, translating complex data into actionable insights for senior leadership on capital allocation and strategic planning",
+   "new": "Turned large datasets into executive-level reporting and dashboards, giving senior leadership clear insights for budget allocation and planning",
+   "why": "Posting: reporting responsibility in a finance team; accurate JPMorgan framing"
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, automating data extraction and quantifying ROI",
+   "why": "Accuracy: marketing-channel budget allocation"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Hiring Team,",
+  "paragraphs": [
+   "I'm applying for the AI & Process Improvement Associate role with your hedge fund client's finance team. I'm an MBA Finance (STEM) candidate at Fordham Gabelli and a graduate assistant at Fordham's AI Hub, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. The role appeals to me because it is about the practical side of AI: taking manual work out of a finance team's day in ways the team actually uses.",
+   "You asked about a process improved with AI or automation and what I did myself. At Lenovo we automated parts of our reporting with AI-powered dashboards, which cut more than 4 hours a week of manual work. My part was mapping the existing process, testing the outputs and finding the problems to fix; I did not build the tooling. At Thomson Reuters I worked in finance operations, managed cash flow analysis covering over 80% of inflows, and helped streamline the order-to-cash process with automation that cut the cash conversion cycle by 20%. I also handled reconciliation with 85%+ accuracy.",
+   "That maps to learning how the fund's finance team works, finding the manual steps worth fixing and helping the tools land well with the people who use them. I'd welcome the chance to talk about the role."
+  ]
+ },
+ "outreach": "Hi Craig, I'm an MBA Finance (STEM) student at Fordham Gabelli and I'm interested in the AI & Process Improvement Associate role you posted. At Lenovo I mapped and tested an AI dashboard rollout that cut 4+ hours a week of manual reporting, and at Thomson Reuters I helped automate order-to-cash. Could we have 15 minutes to talk about the role, start timing and whether the client sponsors visas? Thanks, Sam"
+}
