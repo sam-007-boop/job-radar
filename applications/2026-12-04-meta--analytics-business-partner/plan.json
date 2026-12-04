@@ -1,0 +1,52 @@
+{
+ "company": "Meta",
+ "role": "Analytics Business Partner (People Analytics)",
+ "variant": "data-analytics",
+ "job_url": "https://www.linkedin.com/jobs/view/4488506607/",
+ "edits": [
+  {
+   "old": "Synthesized large datasets into executive-level reporting and dashboards, translating complex data into actionable insights for senior leadership on capital allocation and strategic planning",
+   "new": "Synthesized large datasets into executive-level reporting and dashboards, translating complex data into actionable insights for senior leadership on budget allocation and planning",
+   "why": "Posting: turning data into insight for senior leaders; accuracy (budget allocation)."
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, automating data extraction and quantifying ROI",
+   "why": "Accuracy fix: marketing-channel budget allocation, not investing."
+  },
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Conducted data-driven performance analysis and peer benchmarking on historical marketing-channel budgets, identifying 30% efficiency gains",
+   "why": "Accuracy fix: marketing-channel budgets."
+  },
+  {
+   "old": "Defined audience segmentation strategies and documented business requirements for campaign initiatives, translating stakeholder needs into dashboards that improved campaign ROI by 20%",
+   "new": "Documented business requirements and translated stakeholder needs into dashboards and segmentation that improved campaign ROI by 20%",
+   "why": "Posting: partnering with stakeholders to scope questions and build analytics."
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Accuracy fix: reconciliation, not diligence."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Meta People Analytics Team,",
+  "paragraphs": [
+   "I'm applying for the Analytics Business Partner role in New York. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. The part of this role that appeals to me is the partnering: sitting with leaders, working out what question they really need answered, and turning data into a decision.",
+   "At Lenovo I documented business requirements, translated stakeholder needs into dashboards that improved campaign ROI by 20%, and built AI-powered dashboards that automated reporting and saved 4+ hours a week. At JPMorgan Asset Management I synthesized large datasets into executive-level reporting for senior leaders, and my benchmarking work found 30% efficiency gains in how budget was allocated.",
+   "My analytics work so far has been on finance and marketing data rather than people data, so the HR subject matter would be new. The stakeholder work, the reporting and the habit of explaining numbers plainly carry over directly. I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli applying for the Analytics Business Partner role on Meta's People Analytics team. At Lenovo I turned stakeholder requirements into dashboards that improved campaign ROI by 20%, and at JPMorgan Asset Management I built executive reporting for senior leaders. I'd like to hear how the team partners with HR leaders. Would you have 15 minutes for a quick chat?"
+}
