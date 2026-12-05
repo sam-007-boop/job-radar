@@ -1,0 +1,49 @@
+Instacart — Sr. MarTech Platform Strategist, Integrated Programs
+https://instacart.careers/job/?gh_jid=8448620
+
+We're transforming the grocery industry 
+ At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. 
+ Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table. 
+ Instacart is a Flex First team 
+ There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. Learn more about our flexible approach to where we work. Why this role is on the menu 
+ Instacart is growing programs beyond our core marketplace, including Instacart for Business, custom solutions for retailer partners, and retail media networks. Each needs its own marketing stack, but the playbooks are sparse or may not yet exist. We're hiring a Senior MarTech Platform Strategist, Integrated Programs, to build that infrastructure from the ground up. This role sits in the Marketing Enablement & Technology (MET) team, the technical arm of Instacart's marketing org, where engineers and platform strategists build the systems that help marketing move faster and scale with consistency. Within MET's Paid MarTech pod, which looks after the audiences, signals, data pipelines, and infrastructure behind our paid marketing spend, you'll own the newer, earlier-stage programs beyond our core marketplace growth stack. 
+ This is a 60% MarTech strategy / 30% growth marketing / 10% marketing analyst role, suited to a product-minded strategist who is fluent across the whole MarTech stack and comfortable building from a blank page. You'll be the connective tissue across marketing, engineering, sales, and external partners. 
+
+ What you'll cook up in your first year 
+
+ Stand up the MarTech stack for Instacart for Business and retail media network integrations from scratch, taking each program from 0 to 1 and sequencing what to build first. 
+ Work directly with retailer partners to scope custom MarTech solutions, translating their goals and constraints into integration models and ownership boundaries. 
+ Partner with marketing, sales, partnerships, and program leaders to understand their vision and pain points, and translate those into an executable roadmap, including what we build vs. buy and how systems integrate with Ads, CRM, and Off-Platform channels. 
+ Work with engineering on implementation plans, designing each program to be scalable, observable, and modular, and reusing core platform components. 
+ Bring structure to ambiguity: frame open questions, run discovery, define the minimum viable stack, and decide when a program graduates into the core platform. 
+ Identify gaps in workflow, reliability, and measurement coverage, and drive clarity on what to fix, when, and why. 
+ Align product and engineering leads across Ads, CRM, Lifecycle, Data, and the core Platform Strategists on dependencies and sequencing, keeping the roadmap disciplined across concurrent programs: prioritize ruthlessly and align stakeholders on tradeoffs. 
+
+ The secret ingredients we're looking for 
+ Must-have pantry staples (Minimum Qualifications) 
+
+ 7–12+ years of experience in product, growth infrastructure, MarTech, or marketing systems strategy roles. 
+ Deep domain fluency in paid marketing operations, including attribution frameworks, campaign optimization, and how signal quality affects platform performance. 
+ Experience leading cross-functional efforts across Marketing, Engineering, Data Science, and external partners. 
+ Strong intuition for balancing user needs, technical feasibility, and organizational readiness. 
+ A systems-first mindset, with an appreciation for modularity, observability, and reuse across programs. 
+ Track record taking new programs or systems from 0 to 1 without a precedent to copy. 
+ Comfort with ambiguity: you bring structure to open-ended problems and guide teams through uncertainty. 
+ Technical fluency with a relevant subset of modern Paid MarTech systems and tools, for example: 
+ Event and tracking infrastructure: Meta CAPI, TikTok Events API, MMPs (e.g. Branch), Firebase, GA4 
+ Audience management and CDP platforms: LiveRamp, Segment, mParticle, Adobe Experience Platform 
+ Feed management tooling: Productsup, Feedonomics, VersaFeed, Google Merchant Center 
+
+ Optional garnishes (Preferred Qualifications) 
+
+ Experience shaping marketing infrastructure at scaled consumer tech or eCommerce companies. 
+ Experience with retail media networks, B2B marketing, or partner-facing (white-label or custom) programs. 
+ Working knowledge of attribution methods (MMM, MTA, etc.). 
+ Background in data governance and privacy-first marketing (e.g. GDPR, CCPA, ATT). 
+ Ability to influence technical architecture without writing production code. 
+ Experience with experimentation frameworks (holdouts, geo-experiments). 
+ Strong communication and storytelling skills for executive and partner audiences. 
+ Curiosity about emerging ad platforms, measurement standards, and AI-driven campaign orchestration. 
+
+ #LI-Remote Instacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy here . 
+ Offers may vary based on many factors, such as candidate experience and skills required for the role. Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please rea d more about our benefits offerings here . For US based candidates, the base pay ranges for a successful candidate are listed below. CA, NY, CT, NJ $185,000 — $195,000 USD WA $176,000 — $186,000 USD OR, DE, ME, MA, MD, NH, RI, VT, DC, PA, VA, CO, TX, IL, HI $169,000 — $178,500 USD All other states $154,000 — $162,500 USD
