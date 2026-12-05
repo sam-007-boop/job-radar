@@ -1,0 +1,52 @@
+{
+ "company": "JPMorganChase",
+ "role": "Applied AI Deployment Strategist - Associate",
+ "variant": "data-analytics",
+ "job_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1002/job/210812189",
+ "edits": [
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Ran performance analysis and peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains",
+   "why": "Accuracy: marketing-channel budgets, not investing"
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, quantifying ROI across scenarios",
+   "why": "Accuracy: marketing-channel budget allocation"
+  },
+  {
+   "old": "Designed and deployed AI-powered analytical dashboards integrating real-time metrics, automating reporting workflows and saving 4+ hours/week",
+   "new": "Designed AI-powered analytical dashboards with real-time metrics, cutting manual reporting by 4+ hours/week",
+   "why": "Posting: measure outcomes against baselines; accurate on what he built"
+  },
+  {
+   "old": "Defined audience segmentation strategies and documented business requirements for campaign initiatives, translating stakeholder needs into dashboards that improved campaign ROI by 20%",
+   "new": "Documented business requirements and turned stakeholder needs into dashboards that improved campaign ROI by 20%",
+   "why": "Posting: turn vague business problems into solution designs"
+  },
+  {
+   "old": "Streamlined the OTC process with automation, reducing the cash conversion cycle by 20% and enhancing liquidity management",
+   "new": "Mapped and tested the OTC process for automation, cutting the cash conversion cycle by 20%",
+   "why": "Posting: tech-enabled transformation; accurate (mapping/testing, not the build)"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear JPMorganChase Applied AI Team,",
+  "paragraphs": [
+   "I'm applying for the Applied AI Deployment Strategist Associate role. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and I've worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. I like that this role starts from a business problem and stays with it until the result is measured, and having worked inside JPMorgan before, I know how much of the value sits in getting the business side right.",
+   "At Lenovo I documented business requirements and turned stakeholder needs into AI-powered dashboards, which improved campaign ROI by 20% and cut manual reporting by 4+ hours a week. At Thomson Reuters I mapped and tested the order-to-cash process for automation, which cut the cash conversion cycle by 20%. My part in that was the mapping, QA and finding where things broke, working alongside the people who built it. At JPMorgan Asset Management I built models to evaluate $10M+ in marketing-channel budget scenarios.",
+   "That is the scoping, requirements and measurement side of deployment work. I use AI tools daily in my own analysis and I'm keen to go deeper on the hands-on building side. I'd welcome the chance to talk about the team."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli applying for JPMorganChase's Applied AI Deployment Strategist Associate role. At Lenovo I turned stakeholder requirements into AI-powered dashboards that improved campaign ROI by 20%, and at Thomson Reuters I mapped and tested an order-to-cash automation that cut the cash cycle 20%. Would you have 15 minutes to talk about how the team picks use cases? Thanks, Sam"
+}

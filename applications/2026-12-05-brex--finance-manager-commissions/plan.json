@@ -1,0 +1,47 @@
+{
+ "company": "Brex",
+ "role": "Finance Manager, Commissions",
+ "variant": "data-analytics",
+ "job_url": "https://www.brex.com/careers/8973058002?gh_jid=8973058002",
+ "edits": [
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Ran performance analysis and peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains",
+   "why": "Accuracy: marketing-channel budgets, not investing"
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, quantifying ROI across scenarios",
+   "why": "Accuracy: marketing-channel budget allocation"
+  },
+  {
+   "old": "Conducted variance, sensitivity, and trend analyses on budget reallocation strategies, translating findings into clear stakeholder recommendations across cross-functional teams",
+   "new": "Ran variance, sensitivity and trend analyses on budget reallocation, turning findings into recommendations for leadership",
+   "why": "Posting: trend analysis and forecast projections for executive leadership"
+  },
+  {
+   "old": "Designed and deployed AI-powered analytical dashboards integrating real-time metrics, automating reporting workflows and saving 4+ hours/week",
+   "new": "Designed AI-powered analytical dashboards with real-time metrics, cutting manual reporting by 4+ hours/week",
+   "why": "Posting: monthly payment summary reports and process streamlining"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Brex Finance Team,",
+  "paragraphs": [
+   "I'm applying for the Finance Manager, Commissions role in Seattle. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and I've worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. Brex builds the tools finance teams use to control spend, and commissions are one of the biggest spend levers a sales-led company has, so this role is a direct way to see how incentives shape growth.",
+   "At Thomson Reuters I worked on order-to-cash, managed cash flow analysis covering 80%+ of inflows and executed reconciliations with 85%+ accuracy in revenue recognition and reporting. At Lenovo I ran variance, sensitivity and trend analyses on budget reallocation for leadership and designed AI-powered dashboards that cut manual reporting by 4+ hours a week. At JPMorgan Asset Management I built models to evaluate $10M+ in marketing-channel budget scenarios and quantify ROI.",
+   "That maps to modeling plan changes, checking that payouts are right and reporting trends to leadership. I haven't run a commissions tool like CaptivateIQ yet, but accurate payouts and clear reporting are close to the work I've done. I'd welcome the chance to talk about the role."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli applying for Brex's Finance Manager, Commissions role. At Thomson Reuters I ran reconciliations with 85%+ accuracy in revenue recognition, and at Lenovo I built variance and trend analyses for leadership. Would you have 15 minutes to tell me how the team works with sales on plan design? Thanks, Sam"
+}
