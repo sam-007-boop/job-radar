@@ -92,6 +92,18 @@ def is_fresh_date(posted: datetime | None) -> bool:
     return t - timedelta(days=1) <= d <= t
 
 
+SENIOR = re.compile(r"vice president|\bvp\b|managing director|\bhead of|\bprincipal\b|\bchief\b|senior manager|"
+                    r"\bdirector\b|\bavp\b|\bintern\b.*\b(bs|undergrad)", re.I)
+
+
+def extra_title_ok(title: str, pattern: str | None) -> bool:
+    """Per-company extra titles (watchlist `extra_titles`), e.g. pricing or partnerships roles at the AI cost startups.
+    Only seniority is filtered here, so titles like 'Value Engineer' can pass for those companies."""
+    if not pattern or not re.search(pattern, title, re.I):
+        return False
+    return not SENIOR.search(title.replace("Associate Director", "AssocDir"))
+
+
 def title_ok(title: str) -> bool:
     if not INCLUDE.search(title):
         return False
@@ -596,7 +608,8 @@ def main() -> int:
                         seen.add(j["id"])  # remember every new listing, matched or not
                     if not (is_fresh_date(j["posted"]) and j["date_reliable"]):
                         continue
-                    if not (title_ok(j["title"]) and location_ok(j["location"])):
+                    adjacent = not title_ok(j["title"]) and extra_title_ok(j["title"], entry.get("extra_titles"))
+                    if not ((title_ok(j["title"]) or adjacent) and location_ok(j["location"])):
                         continue
                     company = j.get("company") or ("(see posting)" if entry.get("aggregator") else entry["name"])
                     dk = "dk:" + re.sub(r"\W+", "", company.lower())[:20] + "|" + re.sub(r"\W+", "", j["title"].lower())
@@ -618,7 +631,8 @@ def main() -> int:
                                   "via": entry["name"] if (j.get("company") or entry.get("aggregator")) else "",
                                   "title": j["title"], "location": j["location"],
                                   "postedDate": j["posted"].astimezone(ET).date().isoformat(),
-                                  "postedLabel": j["posted_label"], "source": kind, "url": j["url"], "id": j["id"]})
+                                  "postedLabel": j["posted_label"], "source": kind, "url": j["url"], "id": j["id"],
+                                  "list": entry.get("list", ""), "adjacentRole": adjacent})
                 break
             if not resolved:
                 probe_lines.append(f"- --  {entry['name']}: no source resolved")
