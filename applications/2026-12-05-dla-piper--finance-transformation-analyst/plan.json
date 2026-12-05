@@ -1,0 +1,52 @@
+{
+ "company": "DLA Piper",
+ "role": "Finance Transformation Analyst",
+ "variant": "data-analytics",
+ "job_url": "https://www.linkedin.com/jobs/view/4490759671/",
+ "edits": [
+  {
+   "old": "Designed and deployed AI-powered analytical dashboards integrating real-time metrics, automating reporting workflows and saving 4+ hours/week",
+   "new": "Owned mapping and QA for AI-powered dashboards with real-time metrics, cutting manual reporting by 4+ hours/week",
+   "why": "Posting: process mapping and AI-enabled finance workflows (accurate: mapping and QA, not the build)"
+  },
+  {
+   "old": "Defined audience segmentation strategies and documented business requirements for campaign initiatives, translating stakeholder needs into dashboards that improved campaign ROI by 20%",
+   "new": "Documented business requirements and translated stakeholder needs into analytical dashboards, improving campaign ROI by 20%",
+   "why": "Posting: gather and document business requirements with finance stakeholders"
+  },
+  {
+   "old": "Streamlined the OTC process with automation, reducing the cash conversion cycle by 20% and enhancing liquidity management",
+   "new": "Streamlined the order-to-cash process with automation, cutting the cash conversion cycle by 20% and improving liquidity",
+   "why": "Posting: finance process improvement and automation"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Posting: finance operations accuracy; drops 'due diligence'"
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, automating data extraction and quantifying ROI",
+   "why": "Accuracy: marketing-channel budget allocation"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear DLA Piper Finance Team,",
+  "paragraphs": [
+   "I'm applying for the Finance Transformation Analyst role. I'm an MBA Finance (STEM) candidate at Fordham Gabelli and a graduate assistant at Fordham's AI Hub, and before the MBA I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. The role appeals to me because it sits where finance operations, process design and new tools meet, which is where most of my work has been.",
+   "At Lenovo I documented business requirements and turned stakeholder needs into dashboards, and on the automation work there my part was mapping the process, testing outputs and finding the problems to fix. That work cut more than 4 hours a week of manual reporting. At Thomson Reuters I worked in finance operations: I managed cash flow analysis covering over 80% of inflows, helped streamline the order-to-cash process with automation that cut the cash conversion cycle by 20%, and handled reconciliation with 85%+ accuracy.",
+   "That maps to mapping current processes, gathering requirements from finance stakeholders and supporting automation and AI-enabled improvements. I'd welcome the chance to talk about the role."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli applying for DLA Piper's Finance Transformation Analyst role. At Lenovo I mapped processes and documented requirements for reporting automation, and at Thomson Reuters I helped automate order-to-cash, cutting the cash conversion cycle by 20%. Would you have 15 minutes to tell me what the team is working on? Thanks, Sam"
+}
