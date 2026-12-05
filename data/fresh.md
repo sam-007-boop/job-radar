@@ -1,16 +1,12 @@
-# Fresh roles — 2026-12-04 19:26 ET
+# Fresh roles — 2026-12-05 13:55 ET
 
-12 new finance roles posted today or yesterday.
+8 new finance roles posted today or yesterday.
 
-- **Anduril** — [Senior Finance Manager, Shipbuilding](https://boards.greenhouse.io/andurilindustries/jobs/5317165007?gh_jid=5317165007) · Costa Mesa, California, United States · posted 2026-12-04 · AI x finance
-- **Anduril** — [Senior Financial Analyst, Shipbuilding](https://boards.greenhouse.io/andurilindustries/jobs/5317173007?gh_jid=5317173007) · Costa Mesa, California, United States · posted 2026-12-04 · AI x finance
-- **Anthropic** — [Strategy & Operations, Public Benefit](https://job-boards.greenhouse.io/anthropic/jobs/5501692008) · San Francisco, CA · posted 2026-12-04 · AI x finance
-- **Atoms** — [Senior Operations Manager ](https://job-boards.greenhouse.io/atoms/jobs/8973065002) · San Francisco, CA · posted 2026-12-04 · AI x finance
-- **Databricks** — [Deployment Strategist - AMER Industries](https://databricks.com/company/careers/open-positions/job?gh_jid=8968108002) · United States · posted 2026-12-04 · AI x finance
-- **OpenAI** — [Strategic Intelligence Analyst, Model Behavior and Alignment](https://jobs.ashbyhq.com/openai/5fe183f5-e5cc-45e3-940f-b7ad4b207c18) · San Francisco · posted 2026-12-04 · AI x finance
-- **OpenAI** — [Strategic Intelligence Analyst, Weapons and Violent Activities](https://jobs.ashbyhq.com/openai/01544f6d-d9df-4c89-8e82-3e096db4a48b) · San Francisco · posted 2026-12-04 · AI x finance
-- **Saronic** — [Senior Analyst, Market Strategy](https://jobs.ashbyhq.com/saronic/a092def7-5710-44c4-920e-f4d102e83de5) · Arlington, VA · posted 2026-12-04 · AI x finance
-- **Brex** — [Finance Manager, Commissions](https://www.brex.com/careers/8973058002?gh_jid=8973058002) · Seattle, Washington, United States · posted 2026-12-04 · Analytics
-- **Instacart** — [Sr. MarTech Platform Strategist, Integrated Programs](https://instacart.careers/job/?gh_jid=8448620) · United States - Remote · posted 2026-12-04 · Analytics
-- **(see posting)** — [Senior Financial Analyst](https://www.builtinnyc.com/job/senior-financial-analyst/12880505) ·  · posted 2026-12-04 · Mixed · via Built In NYC
-- **(see posting)** — [Financial Analyst](https://www.builtinnyc.com/job/financial-analyst/12879709) ·  · posted 2026-12-04 · Mixed · via Built In NYC
+- **Anduril** — [Senior Manufacturing Operations Manager](https://boards.greenhouse.io/andurilindustries/jobs/5318029007?gh_jid=5318029007) · Waltham, Massachusetts, United States · posted 2026-12-05 · AI x finance
+- **Microsoft (incl. datacenter finance)** — [Senior Finance Manager, Stakeholder Engagement & Change Management](https://apply.careers.microsoft.com/careers/job/1970393557076097) · United States, Washington, Redmond · posted 2026-12-04 · AI x finance
+- **FactSet** — [Associate Analytics Product Specialist](https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/United-States-Boston-One-Beacon-Street/Associate-Analytics-Product-Specialist_R33533) · United States Boston One Beacon Street · posted 2026-12-04 · Analytics
+- **JPMorgan Chase** — [Sapphire Lounge Portfolio Management Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807224) · NY, United States · posted 2026-12-05 · IB
+- **(see posting)** — [Manager, Finance - Treasury](https://www.builtinnyc.com/job/manager-finance-treasury/12920118) ·  · posted 2026-12-05 · Mixed · via Built In NYC
+- **(see posting)** — [Financial Analyst - FP & A](https://www.builtinnyc.com/job/financial-analyst-fp/12905681) ·  · posted 2026-12-05 · Mixed · via Built In NYC
+- **(see posting)** — [Senior FP&A Analyst](https://www.builtinnyc.com/job/senior-fp-analyst/12916954) ·  · posted 2026-12-05 · Mixed · via Built In NYC
+- **(see posting)** — [Analyst, GTM FP&A](https://www.builtinnyc.com/job/analyst-gtm-fp/12910726) ·  · posted 2026-12-05 · Mixed · via Built In NYC
