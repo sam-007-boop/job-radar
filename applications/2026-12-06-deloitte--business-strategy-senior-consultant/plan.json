@@ -1,0 +1,52 @@
+{
+ "company": "Deloitte",
+ "role": "Business Strategy Senior Consultant",
+ "variant": "data-analytics",
+ "job_url": "https://www.linkedin.com/jobs/view/4497725411/",
+ "edits": [
+  {
+   "old": "Defined audience segmentation strategies and documented business requirements for campaign initiatives, translating stakeholder needs into dashboards that improved campaign ROI by 20%",
+   "new": "Documented business requirements and turned stakeholder needs into dashboards and segmentation strategies that improved campaign ROI by 20%",
+   "why": "Consulting work: gathering requirements and translating them for stakeholders"
+  },
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Ran performance analysis and peer benchmarking on past marketing-channel budget allocations, finding 30% efficiency gains",
+   "why": "Accurate JPMorgan framing (marketing-channel budgets)"
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, automating data extraction and quantifying ROI",
+   "why": "Accuracy: marketing-channel budget allocation, not portfolio work"
+  },
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Structured analysis behind recommendations"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Deloitte Business Strategy Team,",
+  "paragraphs": [
+   "I'm applying for the Business Strategy Senior Consultant role in New York. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. I'm drawn to strategy work because it asks you to take a messy business question, structure it, and back the answer with numbers a client can act on.",
+   "At Lenovo I documented business requirements, turned stakeholder needs into dashboards that improved campaign ROI by 20%, and built forecasts and scenario models that improved capital efficiency by 15%. At JPMorgan Asset Management I worked on marketing-channel budget allocation, where benchmarking past allocations found 30% in efficiency gains, and I built executive reporting for senior leaders. My title there was Consultant, but it was an in-house role rather than a consulting firm. At Thomson Reuters I helped cut the cash conversion cycle by 20%.",
+   "That maps to structuring client problems, building the analysis and presenting clear recommendations. I'd be learning the client-service side of consulting, and I'd welcome the chance to talk about how I could contribute."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli applying for Deloitte's Business Strategy Senior Consultant role in New York. At Lenovo I turned stakeholder requirements into dashboards that lifted campaign ROI 20%, and at JPMorgan Asset Management I found 30% in efficiency gains in marketing budget allocation. Would you have 15 minutes to talk about the team's work? Thanks, Sam"
+}

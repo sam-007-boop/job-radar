@@ -1,0 +1,57 @@
+{
+ "company": "MrBeast",
+ "role": "Senior Associate, Strategic Finance",
+ "variant": "finance-core",
+ "job_url": "https://www.linkedin.com/jobs/view/4456350045/",
+ "edits": [
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Planning and modeling are the core of the role"
+  },
+  {
+   "old": "Analyzed underperforming initiatives to reallocate funding toward higher-yield opportunities, improving overall capital productivity and driving a 1.5x increase in performance metrics",
+   "new": "Analyzed underperforming marketing initiatives and shifted budget toward higher-yield channels, driving a 1.5x increase in performance metrics",
+   "why": "States plainly it was marketing budget"
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accurate JPMorgan framing (marketing-channel budgets)"
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Accuracy: marketing-channel budget allocation"
+  },
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis and performance data to support senior leadership in budget allocation and planning",
+   "why": "Accuracy: briefs supported marketing budget decisions, not investing"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear MrBeast Strategic Finance Team,",
+  "paragraphs": [
+   "I'm applying for the Senior Associate, Strategic Finance role in New York. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. The business is growing across content, consumer products and new ventures at the same time, and strategic finance there means deciding where the next dollar does the most good, which is the kind of question I like working on.",
+   "At JPMorgan Asset Management I worked on marketing-channel budget allocation: I built models to evaluate $10M in budget scenarios and their ROI, benchmarked past allocations to find 30% in efficiency gains, and moved spend from weak initiatives to stronger channels for a 1.5x lift in performance metrics. At Lenovo I built forecasts, models and scenario analyses that improved capital efficiency by 15%. At Thomson Reuters I ran cash flow analysis and helped cut the cash conversion cycle by 20%.",
+   "That maps to building the models, forecasts and investment cases behind growth decisions and presenting them clearly to leadership. I'd welcome the chance to talk about the role."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli and I'm applying for the Senior Associate, Strategic Finance role. At JPMorgan Asset Management I modeled $10M in marketing budget scenarios and found 30% in efficiency gains, and at Lenovo I built forecasts that improved capital efficiency by 15%. Would you have 15 minutes to tell me how the team works? Thanks, Sam"
+}
