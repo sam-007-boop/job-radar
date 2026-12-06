@@ -7,45 +7,61 @@
   {
    "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
    "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
-   "why": "FP&A role centered on forecasting and planning."
+   "why": "Posting: forecasts, budgets and long-term plans"
   },
   {
    "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
-   "new": "Ran variance and sensitivity analyses on budget reallocation scenarios to support forecasting, financial planning and resource deployment",
-   "why": "FP&A teams own budget-vs-actual variance and planning."
+   "new": "Ran variance and sensitivity analyses on budget reallocation to improve resource deployment and forecasting",
+   "why": "Posting: balance sheet and P&L analysis behind the plan"
   },
   {
    "old": "Worked cross-functionally with finance teams to support monthly P&L forecasting, variance analysis, and closing activities for the ANZ region",
-   "new": "Partnered with finance teams on monthly P&L forecasting, variance analysis and month-end close for the ANZ region",
-   "why": "Matches the monthly forecast and close cycle an FP&A associate supports."
-  },
-  {
-   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
-   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
-   "why": "Accuracy: the JPMorgan work was marketing budget allocation, not diligence; benchmarking fits FP&A."
+   "new": "Worked with finance teams on monthly P&L forecasting, variance analysis and month-end close for the ANZ region",
+   "why": "Posting: forecasts, budgets and management reporting"
   },
   {
    "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
    "new": "Prepared executive-level briefs combining financial analysis and performance data to support senior leadership in budget allocation and planning",
-   "why": "FP&A produces management reporting for senior leaders."
+   "why": "Posting: materials for the CFO, senior management and boards; accurate JPMorgan framing"
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Created AI-powered analytical dashboards integrating predictive metrics and financial projections to support planning and funding decisions",
+   "why": "Posting: management reporting and automation"
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Accuracy: JPMorgan work was marketing-channel budget allocation"
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy: marketing-channel budgets, not investment diligence"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
   },
   {
    "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
    "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
-   "why": "Accuracy fix: drops the 1000+ sample figure (the real sample was about 466)."
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
   },
   {
    "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
    "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
-   "why": "Accuracy fix: Sam negotiated and managed a sponsorship deal; he did not found a record label."
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
   }
  ],
  "cover_letter": {
-  "greeting": "Dear U.S. Banks FP&A Team,",
+  "greeting": "Dear Morgan Stanley U.S. Banks FP&A Team,",
   "paragraphs": [
-   "I'm applying for the U.S. Banks Financial Planning & Analysis Associate role. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. Planning for Morgan Stanley's U.S. bank entities appeals to me because the forecast there feeds real decisions about balance sheet growth and capital, so the numbers have to be right and explained clearly.",
-   "At Lenovo I built forecasts, models and scenario analyses that improved capital efficiency by 15%, and ran variance and sensitivity analyses on budget changes. At Thomson Reuters I worked with the finance team on monthly P&L forecasting, variance analysis and close for the ANZ region, alongside managing cash flow analysis for over 80% of inflows. At JPMorgan Asset Management I benchmarked past marketing-channel budget allocations against peers and found 30% in efficiency gains.",
-   "That maps to the forecasting, budgeting and management reporting an FP&A associate owns. Bank-specific planning such as net interest income and deposits would be new to me, and I would expect to learn it quickly with the team, but the monthly rhythm of forecast, variance and explanation is work I have done for years. I'd welcome the chance to talk about the role."
+   "I'm applying for the U.S. Banks Financial Planning & Analysis Associate role. I'm finishing an MBA in Finance (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. I'm drawn to the role because it looks at planning for a whole legal entity, from the annual plan and forecasts to the reporting that goes to senior management and regulators.",
+   "At Lenovo I built forecasts and scenario analyses that improved capital efficiency by 15%, and ran variance and sensitivity work on budget reallocation. At Thomson Reuters I supported monthly P&L forecasting, variance analysis and close for the ANZ region, and ran reconciliations with 85%+ accuracy in revenue recognition and reporting. At JPMorgan Asset Management I prepared briefs and models for senior leaders on marketing-channel budget allocation.",
+   "I haven't worked on bank balance sheets or stress test submissions, so CCAR and PPNR would be new to me. What I'd bring is steady planning and forecasting work, careful reporting, and an interest in automating manual steps. I'd welcome a conversation about the team."
   ]
- }
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli applying for the U.S. Banks FP&A Associate role. At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%, and at Thomson Reuters I supported monthly P&L forecasting and close. Would you have 15 minutes to tell me how the team splits planning and stress test work? Thanks, Sam"
 }

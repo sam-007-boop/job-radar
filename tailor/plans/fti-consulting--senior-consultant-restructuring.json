@@ -1,0 +1,62 @@
+{
+ "company": "FTI Consulting",
+ "role": "Senior Consultant, Restructuring (Corporate Finance)",
+ "variant": "finance-core",
+ "job_url": "https://www.linkedin.com/jobs/view/4474772012/",
+ "edits": [
+  {
+   "old": "Managed financial operations and cash flow analysis, overseeing 80%+ of total inflows and improving working capital efficiency",
+   "new": "Ran cash flow analysis and financial operations covering 80%+ of total inflows, improving working capital efficiency",
+   "why": "Posting: cash flow forecasts and 13-week cash work"
+  },
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting: financial projections, business plans and cash flow forecasts"
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Accuracy: JPMorgan work was marketing-channel budget allocation"
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy: marketing-channel budgets, not investment diligence"
+  },
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis and performance data to support senior leadership in budget allocation and planning",
+   "why": "Accuracy: briefs supported marketing budget decisions, not investing"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  },
+  {
+   "old": "Finance: Financial Modeling, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Financial Analysis & Research, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "new": "Finance: Financial Modeling, Financial Analysis & Research, Corporate Finance, Data Presentation, Market Analysis, Due Diligence, Investment Research, Understanding of Financial Products, Bloomberg, S&P Capital IQ",
+   "why": "Posting: financial models and financial statement analysis; reordered only"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear FTI Consulting Corporate Finance & Restructuring Team,",
+  "paragraphs": [
+   "I'm applying for the Senior Consultant, Restructuring role in New York. I'm finishing an MBA in Finance (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. The role appeals to me because the core of it is projections, cash flow forecasts and business plans for companies under pressure, where the numbers carry real weight.",
+   "My closest experience is on the cash and forecasting side. At Thomson Reuters I ran cash flow analysis covering 80%+ of total inflows and worked on the order-to-cash process, which cut the cash conversion cycle by 20%. At Lenovo I built forecasts and scenario analyses that improved capital efficiency by 15%. In my MBA I built a DCF with WACC and sensitivity analysis and an LBO model for J.M. Smucker.",
+   "I haven't worked on a bankruptcy case, and I don't have banking or public accounting years, so I'd be learning restructuring documents on the job. What I'd bring is careful modeling, comfort with cash flow work, and clear presentations for senior people. I'd welcome a conversation about how senior consultants are staffed."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli applying for the Senior Consultant, Restructuring role in New York. At Thomson Reuters I ran cash flow analysis covering 80%+ of inflows, and at Lenovo I built forecasts and scenario models for leadership. Would you have 15 minutes to tell me what new senior consultants work on? Thanks, Sam"
+}
