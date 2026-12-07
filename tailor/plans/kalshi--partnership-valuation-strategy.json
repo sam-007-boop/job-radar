@@ -1,0 +1,62 @@
+{
+ "company": "Kalshi",
+ "role": "Partnership Valuation & Strategy",
+ "variant": "finance-core",
+ "job_url": "https://www.linkedin.com/jobs/view/4499402425/",
+ "edits": [
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal (not a record label); also the closest proof of partnership deal work"
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Posting: valuation models and ROI on partnerships; accurate JPMorgan framing"
+  },
+  {
+   "old": "Analyzed underperforming initiatives to reallocate funding toward higher-yield opportunities, improving overall capital productivity and driving a 1.5x increase in performance metrics",
+   "new": "Analyzed underperforming marketing initiatives and shifted budget toward higher-yield channels, driving a 1.5x increase in performance metrics",
+   "why": "Posting: analyze partner performance to set priorities"
+  },
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting: forecasting and scenario analysis"
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy: marketing-channel budgets, not investment diligence"
+  },
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis and performance data to support senior leadership in budget allocation and planning",
+   "why": "Accuracy: briefs supported marketing budget decisions, not investing"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Finance: Financial Modeling, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Financial Analysis & Research, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "new": "Finance: Financial Modeling, Market Analysis, Financial Analysis & Research, Data Presentation, Corporate Finance, Investment Research, Understanding of Financial Products, Due Diligence, Bloomberg, S&P Capital IQ",
+   "why": "Posting: advanced modeling and industry research; reordered only"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Kalshi Partnerships Team,",
+  "paragraphs": [
+   "I'm applying for the Partnership Valuation & Strategy role. I'm finishing an MBA in Finance (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. The role appeals to me because it puts a number on a partnership and then helps negotiate it, which mixes modeling with deal-making in a way most finance roles don't.",
+   "The closest thing I've done to this job is outside work: I negotiated and managed an INR 2.5M music sponsorship deal end to end, from terms through execution. At JPMorgan Asset Management I built models on $10M in marketing-channel budget scenarios to measure ROI, and shifted budget away from underperforming initiatives, which drove a 1.5x increase in performance metrics. At Lenovo I built forecasts and scenario analyses that improved capital efficiency by 15%.",
+   "I don't have years in banking or on a partnerships team, so this would be a step up for me. What I'd bring is solid modeling, first-hand experience negotiating a sponsorship deal, and clear write-ups. I'd welcome a conversation about how the team values its partners."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli applying for Kalshi's Partnership Valuation & Strategy role. I negotiated and managed an INR 2.5M music sponsorship deal end to end, and at JPMorgan Asset Management I built ROI models on $10M in marketing budget scenarios. Would you have 15 minutes to tell me how the team prices partnerships? Thanks, Sam"
+}

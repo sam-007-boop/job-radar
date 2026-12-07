@@ -1,0 +1,62 @@
+{
+ "company": "Amazon",
+ "role": "Consultant, Analytics & Insights (Amazon Ads)",
+ "variant": "data-analytics",
+ "job_url": "https://www.linkedin.com/jobs/view/4483121534/",
+ "edits": [
+  {
+   "old": "Developed cross-platform campaign analytics frameworks to track KPIs, achieving 135% increase in engagements while reducing media spend by up to 83% maintaining a 0.47% CTR",
+   "new": "Built cross-platform campaign analytics to track KPIs, cutting media spend by up to 83% while lifting engagements 135% at a 0.47% CTR",
+   "why": "Posting: advertising measurement and insights for marketers"
+  },
+  {
+   "old": "Defined audience segmentation strategies and documented business requirements for campaign initiatives, translating stakeholder needs into dashboards that improved campaign ROI by 20%",
+   "new": "Defined audience segmentation and documented requirements for campaign initiatives, turning stakeholder needs into dashboards that improved campaign ROI by 20%",
+   "why": "Posting: customer segmentation and behavior analysis"
+  },
+  {
+   "old": "Technical: Excel, Tableau, Salesforce, Datorama, Python, SQL, CRM Systems, ETL Processes, SAP, PowerPoint, CRM, Financial Modeling, JIRA, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Financial Analysis & Research, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "new": "Technical: SQL, Python, Excel, Tableau, Datorama, Salesforce, ETL Processes, SAP, CRM Systems, CRM, PowerPoint, JIRA, Financial Modeling, Data Presentation, Market Analysis, Investment Research, Financial Analysis & Research, Due Diligence, Understanding of Financial Products, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "why": "Posting: advanced SQL and Python first; reordered only"
+  },
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Ran performance analysis and peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains",
+   "why": "Accuracy: marketing-channel budgets, not investing"
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, automating data extraction and quantifying ROI",
+   "why": "Accuracy: marketing-channel budget allocation"
+  },
+  {
+   "old": "Synthesized large datasets into executive-level reporting and dashboards, translating complex data into actionable insights for senior leadership on capital allocation and strategic planning",
+   "new": "Organized large datasets into executive-level reporting and dashboards, turning complex data into clear insights for senior leadership on budget allocation and planning",
+   "why": "Posting: turn data into recommendations for senior decision makers"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Amazon Ads Analytics & Insights Team,",
+  "paragraphs": [
+   "I'm applying for the Consultant, Analytics & Insights role in New York. I'm finishing an MBA (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. The role caught my eye because it turns ad data into recommendations for marketers, and most of my best work has been about whether marketing spend actually pays off.",
+   "At JPMorgan Asset Management I built cross-platform campaign analytics to track KPIs, which helped cut media spend by up to 83% while engagements rose 135%, and I benchmarked channel budgets against peers to find 30% in efficiency gains. At Lenovo I defined audience segmentation and turned stakeholder requirements into dashboards that improved campaign ROI by 20%. I work in SQL, Python, Tableau and Excel.",
+   "To be upfront, I haven't run formal incrementality tests or built a marketing mix model, and my audiences were internal leaders rather than outside advertisers. I'd expect to learn Amazon's measurement tools quickly. I'd welcome the chance to talk about the team's work."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA (STEM) student at Fordham Gabelli applying for the Consultant, Analytics & Insights role at Amazon Ads. At JPMorgan Asset Management I built campaign analytics that helped cut media spend by up to 83% while engagements rose 135%, and at Lenovo my segmentation dashboards improved campaign ROI by 20%. Would you have 15 minutes to tell me how the team works with advertisers? Thanks, Sam"
+}

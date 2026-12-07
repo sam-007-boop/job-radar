@@ -1,0 +1,67 @@
+{
+ "company": "Goldman Sachs",
+ "role": "Corporate Treasury Divisional Strategy, Associate (COO)",
+ "variant": "finance-core",
+ "job_url": "https://www.linkedin.com/jobs/view/4498612293/",
+ "edits": [
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis and performance data to support senior leadership in budget allocation and planning",
+   "why": "Posting: materials for senior management, the Board and governance forums"
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Created AI-powered analytical dashboards integrating predictive metrics and financial projections to support planning and funding decisions",
+   "why": "Posting: monitor performance; AI is a stated priority"
+  },
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting: long-term strategic planning and business planning"
+  },
+  {
+   "old": "Analyzed underperforming initiatives to reallocate funding toward higher-yield opportunities, improving overall capital productivity and driving a 1.5x increase in performance metrics",
+   "new": "Analyzed underperforming marketing initiatives and shifted budget toward higher-yield channels, driving a 1.5x increase in performance metrics",
+   "why": "Posting: financial resource optimization; accurate JPMorgan framing"
+  },
+  {
+   "old": "Managed financial operations and cash flow analysis, overseeing 80%+ of total inflows and improving working capital efficiency",
+   "new": "Ran cash flow analysis and financial operations covering 80%+ of total inflows, improving working capital efficiency",
+   "why": "Posting: liquidity and cash; closest treasury-type work"
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Accuracy: JPMorgan work was marketing-channel budget allocation"
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy: marketing-channel budgets, not investment diligence"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Goldman Sachs Corporate Treasury Strategy Team,",
+  "paragraphs": [
+   "I'm applying for the Associate role on Corporate Treasury's Divisional Strategy team. I'm finishing an MBA in Finance (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. The role stood out because it ties liquidity, funding and balance sheet work to the firm's strategy, and it includes AI, which I care about and have used in my own reporting work.",
+   "At JPMorgan Asset Management I prepared briefs for senior leaders on marketing-channel budget allocation and benchmarked past allocations against peers, which found 30% in efficiency gains. At Lenovo I built forecasts and scenario analyses that improved capital efficiency by 15%, plus AI-powered dashboards for leadership. At Thomson Reuters I ran cash flow analysis covering 80%+ of total inflows, the closest I've come to treasury work.",
+   "Funding, interest rate risk and entity strategy would be new to me, and I'd be learning them on the job. What I'd bring is clear materials for senior people, steady analysis, and follow-through on projects that cross teams. I'd welcome a conversation about the team's priorities."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli applying for the Associate role on Corporate Treasury's Divisional Strategy team. At JPMorgan Asset Management I prepared briefs for senior leaders on budget allocation, and at Lenovo I built forecasts and AI-powered dashboards. Would you have 15 minutes to tell me what the team is focused on this year? Thanks, Sam"
+}
