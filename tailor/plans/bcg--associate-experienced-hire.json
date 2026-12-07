@@ -1,0 +1,52 @@
+{
+ "company": "Boston Consulting Group",
+ "role": "Associate, Experienced Hire",
+ "variant": "data-analytics",
+ "job_url": "https://www.linkedin.com/jobs/view/4471956788/",
+ "edits": [
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Ran performance analysis and peer benchmarking on historical marketing-channel budget allocations, finding 30% efficiency gains",
+   "why": "Accurate JPMorgan framing (marketing-channel budgets)"
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, quantifying ROI across scenarios",
+   "why": "Accuracy: marketing-channel budget scenarios"
+  },
+  {
+   "old": "Synthesized large datasets into executive-level reporting and dashboards, translating complex data into actionable insights for senior leadership on capital allocation and strategic planning",
+   "new": "Synthesized large datasets into executive reporting and dashboards, turning complex data into clear recommendations for senior leadership",
+   "why": "Consulting: structured analysis to recommendations"
+  },
+  {
+   "old": "Conducted variance, sensitivity, and trend analyses on budget reallocation strategies, translating findings into clear stakeholder recommendations across cross-functional teams",
+   "new": "Ran variance, sensitivity and trend analyses on budget reallocation, turning findings into recommendations for cross-functional teams",
+   "why": "Consulting: problem solving and client-facing recommendations"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, not 1000+"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear BCG Recruiting Team,",
+  "paragraphs": [
+   "I'm applying for the Associate, Experienced Hire role in New York. I'm an MBA (STEM) candidate at Fordham Gabelli graduating in spring 2027, and before the MBA I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. I'm interested in BCG because the work spans industries and functions, and I've enjoyed the parts of my jobs where I had to understand a new business quickly and give a clear answer.",
+   "At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%, and documented business requirements that turned into dashboards improving campaign ROI by 20%. At JPMorgan Asset Management I worked on marketing-channel budget allocation, benchmarking past allocations to find 30% efficiency gains and building models to evaluate $10M+ in budget scenarios for senior leaders.",
+   "That's the kind of structured, data-driven problem solving I'd bring to case teams. I'd welcome the chance to talk about the role and the right entry point for someone finishing an MBA in spring 2027."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA (STEM) student at Fordham Gabelli (spring 2027) looking at BCG's Associate, Experienced Hire role in New York. At Lenovo I built scenario models that improved capital efficiency by 15%, and at JPMorgan AM I benchmarked marketing budget allocations to find 30% efficiency gains. Would you have 15 minutes to share whether MBA students should apply as Associate or Consultant? Thanks, Sam"
+}

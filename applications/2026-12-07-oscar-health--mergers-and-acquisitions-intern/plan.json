@@ -1,0 +1,52 @@
+{
+ "company": "Oscar Health",
+ "role": "Mergers and Acquisitions Intern",
+ "variant": "finance-core",
+ "job_url": "https://oscarhealth.com/careers/jobs?gh_jid=8414269",
+ "edits": [
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accurate JPMorgan framing (marketing-channel budgets), keeps the benchmarking skill the screening work needs"
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Accuracy: marketing-channel budget allocation, not investing"
+  },
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis, sector trends and performance data to support senior leadership in budget allocation",
+   "why": "Posting asks for executive presentations; keeps it accurate (budget decisions, not investment memos)"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
+  },
+  {
+   "old": "Constructed LBO model for SJM, analyzed packaged food M&A using Capital IQ assessing multiples, activity, returns metrics",
+   "new": "Coursework: built SJM LBO model and screened packaged food M&A in Capital IQ on multiples, activity and returns",
+   "why": "Posting: target screening, valuation; labeled as coursework so it isn't read as a live deal"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, not 1000+"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Oscar Corporate Strategy Team,",
+  "paragraphs": [
+   "I'm applying for the Mergers and Acquisitions Intern role in New York. I'm a second-year MBA Finance (STEM) candidate at Fordham Gabelli, and before the MBA I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. Oscar interests me because the posting treats partnerships and joint ventures as real alternatives to buying a company, and I like M&A work that starts from the strategic question rather than the deal.",
+   "Most of my experience is in modeling and analysis for leadership decisions. At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%. At JPMorgan Asset Management I worked on marketing-channel budget allocation, built models to evaluate $10M in budget scenarios, and benchmarked past allocations to find 30% efficiency gains. In my MBA coursework I valued J.M. Smucker with comps, a DCF and an LBO model, and screened packaged food M&A in Capital IQ. I have no live deal experience, but that coursework is where my valuation practice comes from.",
+   "That fits the work you describe: researching and profiling targets, sizing markets and synergies, and turning it into clear presentations for the strategy team. I'd welcome the chance to talk about what the team is looking at."
+  ]
+ },
+ "outreach": "Hi [Name], I'm a second-year MBA Finance (STEM) student at Fordham Gabelli applying for Oscar's M&A Intern role. At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%, and in my MBA I valued J.M. Smucker with comps, DCF and LBO models. Would you have 15 minutes to tell me how the corporate strategy team approaches targets and partnerships? Thanks, Sam"
+}

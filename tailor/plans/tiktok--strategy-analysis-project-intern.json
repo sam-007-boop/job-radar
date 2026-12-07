@@ -1,0 +1,47 @@
+{
+ "company": "TikTok",
+ "role": "Strategy Analysis Project Intern (TikTok Shop - US Operation)",
+ "variant": "data-analytics",
+ "job_url": "https://www.linkedin.com/jobs/view/4423912222/",
+ "edits": [
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Ran performance analysis and peer benchmarking on historical marketing-channel budget allocations, finding 30% efficiency gains",
+   "why": "Accurate JPMorgan framing (marketing-channel budgets)"
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, quantifying ROI across scenarios",
+   "why": "Accuracy: marketing-channel budget scenarios, not portfolio investing"
+  },
+  {
+   "old": "Synthesized large datasets into executive-level reporting and dashboards, translating complex data into actionable insights for senior leadership on capital allocation and strategic planning",
+   "new": "Synthesized large datasets into executive reporting and dashboards, turning complex data into clear recommendations for senior leadership",
+   "why": "Strategy analysis role: data to recommendations"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, not 1000+"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear TikTok Shop US Operations Team,",
+  "paragraphs": [
+   "I'm applying for the Strategy Analysis Project Intern role with TikTok Shop's US Operations team in New York. I'm an MBA (STEM) candidate at Fordham Gabelli, and before the MBA I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. TikTok Shop is building a commerce business on top of a content platform, and the operating questions that creates, around sellers, orders and growth, are the kind I like working on.",
+   "My background is analytics close to operations. At Lenovo I designed AI-powered dashboards that saved 4+ hours a week of reporting and documented business requirements that turned into dashboards improving campaign ROI by 20%. At Thomson Reuters I worked in order management, overseeing cash flow analysis for 80%+ of inflows and helping cut the cash conversion cycle by 20%.",
+   "I'd bring that to analyzing the operation, building the tracking the team needs, and turning the numbers into clear recommendations. I'd welcome the chance to talk about the projects the team is running."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA (STEM) student at Fordham Gabelli applying for TikTok Shop's Strategy Analysis Project Intern role in New York. At Lenovo I built dashboards that saved 4+ hours a week of reporting, and at Thomson Reuters I worked in order management on cash flow for 80%+ of inflows. Would you have 15 minutes to tell me what the US operations team is focused on? Thanks, Sam"
+}

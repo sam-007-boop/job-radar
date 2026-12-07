@@ -1,0 +1,52 @@
+{
+ "company": "CloudHQ",
+ "role": "Energy Strategy Intern",
+ "variant": "project-finance-solar",
+ "job_url": "https://www.interndock.com/internships/cloudhq-llc/energy-strategy-intern-716f9299-4e1e-456a-9557-725c9b5662fb",
+ "edits": [
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accurate JPMorgan framing (marketing-channel budgets)"
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Accuracy: marketing-channel budget allocation"
+  },
+  {
+   "old": "Built project- and portfolio-level financial models for a 6-project, 35.4 MW Illinois solar portfolio, evaluating capital structure, DSCR, NPV, and levered IRR under post-ITC scenarios",
+   "new": "Coursework: built financial models for a 6-project, 35.4 MW Illinois solar portfolio, testing capital structure, DSCR, NPV and levered IRR",
+   "why": "Posting: business cases for renewable sourcing and power infrastructure; labeled as coursework"
+  },
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting asks for financial models and business cases"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, not 1000+"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear CloudHQ Energy Strategy Team,",
+  "paragraphs": [
+   "I'm applying for the Energy Strategy Intern role. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before the MBA I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. Power is now the main constraint on data center growth, and I want to work where that question gets answered: which markets, which utilities and which supply options make a site work.",
+   "In my MBA I built financial models for a 6-project, 35.4 MW Illinois solar portfolio as coursework, testing capital structure, DSCR, NPV and levered IRR, and compared senior debt, green loan and ABS structures. Before that, at Lenovo, I built forecasts and scenario models that improved capital efficiency by 15%, and at JPMorgan Asset Management I built models to evaluate $10M in marketing-channel budget scenarios and wrote briefs for senior leaders.",
+   "That lines up with the business cases for power procurement, utility costs and renewable sourcing you describe, and with turning market research into short briefings for the team. I'd welcome the chance to talk about the projects you're working on."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli applying for CloudHQ's Energy Strategy Intern role. In my MBA I modeled a 35.4 MW solar portfolio (DSCR, NPV, levered IRR), and at Lenovo I built scenario models that improved capital efficiency by 15%. I'm very interested in how power procurement shapes data center siting. Would you have 15 minutes to chat? Thanks, Sam"
+}
