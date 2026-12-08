@@ -1,0 +1,57 @@
+{
+ "company": "Atoms",
+ "role": "Strategic Finance Associate",
+ "variant": "finance-core",
+ "job_url": "https://job-boards.greenhouse.io/atoms/jobs/8966387002",
+ "edits": [
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting: financial models, budgeting and long-range planning"
+  },
+  {
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Ran variance and sensitivity analyses on budget reallocation to explain drivers, guide resource decisions and strengthen financial planning",
+   "why": "Posting: management reporting that explains variances"
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Created AI-powered analytical dashboards integrating predictive metrics and financial projections to support planning and funding decisions",
+   "why": "Posting: KPI frameworks with a forward-looking view"
+  },
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis and performance data to support senior leadership in budget allocation and planning",
+   "why": "Posting: executive-level presentations for leadership"
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Accuracy: JPMorgan work was marketing-channel budget allocation"
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy: marketing-channel budgets, not investment diligence"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Atoms Strategic Finance Team,",
+  "paragraphs": [
+   "I'm applying for the Strategic Finance Associate role supporting the Transport Division. I'm finishing an MBA in Finance (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. Atoms stands out to me because the finance questions are hard ones: unit economics and capital needs for autonomous vehicles that are still being built and deployed.",
+   "At Lenovo I built forecasts and scenario analyses that improved capital efficiency by 15%, ran variance and sensitivity analysis on budget reallocation, and built AI-powered dashboards for leadership. At JPMorgan Asset Management I built models to evaluate $10M in marketing-channel budget scenarios and prepared briefs for senior leaders. In my MBA I built DCF and LBO models for J.M. Smucker from scratch.",
+   "That's the mix this role describes: models and long-range plans, KPI reporting that explains variances, and decks leadership can act on quickly. I haven't worked in banking or consulting, so I'd let the work speak for itself. I'd welcome a conversation about the team's priorities."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli and I'm applying for the Strategic Finance Associate role on the Transport team. At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%, plus dashboards for leadership. Would you have 15 minutes to tell me what the team is working on? Thanks, Sam"
+}

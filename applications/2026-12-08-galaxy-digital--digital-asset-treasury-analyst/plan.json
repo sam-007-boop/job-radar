@@ -1,0 +1,57 @@
+{
+ "company": "Galaxy Digital",
+ "role": "Digital Asset Treasury Analyst, Finance",
+ "variant": "finance-core",
+ "job_url": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6282535004",
+ "edits": [
+  {
+   "old": "Managed financial operations and cash flow analysis, overseeing 80%+ of total inflows and improving working capital efficiency",
+   "new": "Ran cash flow analysis and financial operations covering 80%+ of total inflows, improving working capital efficiency",
+   "why": "Posting: daily liquidity reports and cash flow projections"
+  },
+  {
+   "old": "Streamlined the OTC process with automation, reducing the cash conversion cycle by 20% and enhancing liquidity management",
+   "new": "Automated parts of the OTC process, reducing the cash conversion cycle by 20% and supporting liquidity management",
+   "why": "Posting: automate Treasury processes and reports"
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Created AI-powered analytical dashboards integrating predictive metrics and financial projections to support planning and funding decisions",
+   "why": "Posting: dashboards to monitor inventory and liquidity risk; AI tools"
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Accuracy: JPMorgan work was marketing-channel budget allocation"
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy: marketing-channel budgets, not investment diligence"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Galaxy Treasury Team,",
+  "paragraphs": [
+   "I'm applying for the Digital Asset Treasury Analyst role in New York. I'm finishing an MBA in Finance (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. Galaxy interests me because it sits across digital assets and data center infrastructure, and treasury is where both of those show up in the numbers every day.",
+   "At Thomson Reuters I ran cash flow analysis covering 80%+ of total inflows and helped automate parts of the order-to-cash process, which cut the cash conversion cycle by 20%. At Lenovo I built AI-powered dashboards that pulled predictive metrics and financial projections together for leadership, along with forecasts that improved capital efficiency by 15%.",
+   "That maps to the core of this role: daily and weekly liquidity reporting, flow projections, dashboards, and working with tech to automate reports. DeFi protocol mechanics and SQL are areas I'm still learning, and I'd put real time into them. I'd welcome the chance to talk with the team."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli and I'm applying for the Digital Asset Treasury Analyst role. At Thomson Reuters I ran cash flow analysis covering 80%+ of inflows and helped cut the cash conversion cycle by 20%, and at Lenovo I built AI dashboards for leadership. Would you have 15 minutes to tell me about the team? Thanks, Sam"
+}
