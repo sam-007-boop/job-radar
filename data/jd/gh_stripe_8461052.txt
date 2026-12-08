@@ -1,0 +1,36 @@
+Stripe — Market Researcher, Pricing Strategy
+https://stripe.com/jobs/search?gh_jid=8461052
+
+Who we are 
+ About Stripe 
+ Stripe is a financial infrastructure platform for businesses. Millions of companies - from the world’s largest enterprises to the most ambitious startups - use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone's reach while doing the most important work of your career. 
+ About the team 
+ The Research team is part of Stripe’s Design team and works across many types of product initiatives at Stripe to more effectively and efficiently deliver products and experiences that fulfill user needs. And since Stripe’s main audience is other people who build products, we agonize over and take pride in crafting user-friendly and user-focused experiences.  
+ In addition to conducting primary research, we also enable other Stripes (engineers, product managers, designers, operations, etc.) to learn and apply research skills to global problems. You will play a role in shaping how we build research as a core competency across Stripe and define how we put users first when conducting research.  
+ As a Market Researcher, you will partner with marketing, product, and design teams to lead and run research programs that help Stripe drive positive user and business outcomes through pricing and packaging its products. This is a full-time role based in US (Remote) or Canada. This would be an excellent opportunity for an early-in-career researcher who is interested in diving deep into strategic market and user research. 
+ What you’ll do 
+ You will use qualitative and quantitative methods to inform how Stripe prices and packages its products, including informing price meters, levels, bundling, and more. Good pricing research holds two things at once: what works commercially for Stripe and what is fair and sustainable for the businesses that use us. Your research will help Stripe to achieve both of these outcomes to improve our users’ satisfaction with Stripe’s pricing. Partnering with Pricing, Marketing, and Product teams, you will turn evidence into recommendations that improve both business outcomes and user trust. You will also learn alongside a research team that spans many methods, backgrounds, and specialties. 
+ Responsibilities 
+
+ Partner with a senior researcher(s) to design and run multi-phase, mixed-method studies on pricing and packaging, from planning and recruiting through analysis and delivery 
+ Own discrete workstreams within the pricing research program, and take on more as you grow 
+ Collaborate with marketers, product managers, designers, and engineers, connecting research to near-term product decisions and longer-term pricing strategy 
+ Contribute to the shared programs, toolkits, and templates that help other Stripes run their own research 
+ Communicate findings clearly so they shift what partners decide, not just what they know 
+
+ Who you are 
+ We're looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. 
+ Minimum requirements 
+
+ Has 5+ years of applied research experience and a track record of turning findings into decisions teams acted on 
+ Is a mixed-methods researcher, comfortable with qualitative work (interviews, usability and unmoderated testing) and quantitative work (survey design and analysis) 
+ Can execute research projects end-to-end: identifying research questions, scoping them and choosing the right methods, designing high-quality studies, finding the right participants, analyzing the results, and writing clear, concise reports. 
+
+ Preferred qualifications 
+
+ Has worked on pricing or packaging, or at or with technology or fintech companies 
+ Has familiarity with (or desire to learn) pricing-specific and discrete choice methods such as conjoint, Gabor-Granger, MaxDiff, and Van Westendorp, as well as qualitative methods like in-depth interviews and unmoderated testing 
+ Is genuinely curious about business strategy as well as user experience. You want to understand how Stripe’s users run and price their own businesses and what drives their willingness to pay, and you can keep Stripe’s commercial goals and the user’s interests in view at the same time. 
+ Advocates for users by understanding them deeply. You can distinguish what a user says they want from the underlying need behind it, and you represent both the user and the viability of their business. 
+ Works with urgency without letting methodological rigor slip 
+ Is curious, humble, and eager to take on more responsibility as you grow
