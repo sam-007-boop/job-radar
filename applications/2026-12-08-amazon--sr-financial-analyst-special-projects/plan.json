@@ -2,37 +2,27 @@
  "company": "Amazon",
  "role": "Senior Financial Analyst, Amazon Special Projects",
  "variant": "finance-core",
- "job_url": "https://www.linkedin.com/jobs/view/4499864422/",
+ "job_url": "https://www.amazon.jobs/en/jobs/10622658/senior-financial-analyst-amazon-special-projects",
  "edits": [
   {
    "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
    "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
-   "why": "Posting: business cases, financial models and scenario analyses for investment trade-offs"
-  },
-  {
-   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
-   "new": "Ran variance and sensitivity analyses on budget reallocation to improve resource deployment and forecasting",
-   "why": "Posting: variance analysis and explaining drivers"
+   "why": "Posting: models for businesses with no operating history; milestone decisions"
   },
   {
    "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
    "new": "Created AI-powered analytical dashboards integrating predictive metrics and financial projections to support planning and funding decisions",
-   "why": "Posting: build reporting and planning mechanisms for new businesses"
+   "why": "Posting: AI-powered workflows and new reporting mechanisms"
   },
   {
-   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
-   "new": "Prepared executive-level briefs combining financial analysis and performance data to support senior leadership in budget allocation and planning",
-   "why": "Posting: recommendations for senior business and finance leaders; accurate JPMorgan framing"
-  },
-  {
-   "old": "Streamlined the OTC process with automation, reducing the cash conversion cycle by 20% and enhancing liquidity management",
-   "new": "Streamlined the order-to-cash process with automation, cutting the cash conversion cycle by 20% and improving liquidity",
-   "why": "Posting: years of improving and automating finance processes"
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Ran variance and sensitivity analyses on budget reallocation to explain drivers, guide resource decisions and strengthen financial planning",
+   "why": "Posting: explain variances with drivers and next steps"
   },
   {
    "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
    "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
-   "why": "Accuracy: JPMorgan work was marketing-channel budget allocation"
+   "why": "Posting: program and investment decisions; accurate JPMorgan framing"
   },
   {
    "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
@@ -40,9 +30,9 @@
    "why": "Accuracy: marketing-channel budgets, not investment diligence"
   },
   {
-   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
-   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
-   "why": "Drops 'due diligence' so it isn't read as deal work"
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis and performance data to support senior leadership in budget allocation and planning",
+   "why": "Posting: business cases for senior leaders"
   },
   {
    "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
@@ -58,10 +48,10 @@
  "cover_letter": {
   "greeting": "Dear Amazon Special Projects Finance Team,",
   "paragraphs": [
-   "I'm applying for the Senior Financial Analyst role on Amazon's Special Projects finance team in New York. I'm finishing an MBA in Finance (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. The role appeals to me because it's finance for internal startups, where you build the model before the business has a track record.",
-   "At Lenovo I built forecasts and scenario analyses that improved capital efficiency by 15%, and ran variance and sensitivity work to explain what moved the numbers. At JPMorgan Asset Management I modeled $10M in marketing-channel budget scenarios and prepared briefs for senior leaders. At Thomson Reuters I worked on automating the order-to-cash process, which cut the cash conversion cycle by 20%.",
-   "I haven't supported an early-stage venture, and my process-improvement years are fewer than the four the posting lists. What I'd bring is comfort building models from incomplete data, steady planning and reporting, and clear write-ups for leaders. I'd welcome a conversation about the programs the team supports."
+   "I'm applying for the Senior Financial Analyst role on the Special Projects finance team. I'm finishing an MBA in Finance (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. What drew me to this team is the work itself: building the numbers for businesses that don't have revenue or history yet, and helping leaders decide which ones move forward.",
+   "At Lenovo I built forecasts and scenario analyses that improved capital efficiency by 15%, ran variance and sensitivity analysis on budget reallocation, and built AI-powered dashboards that gave leadership a forward view. At JPMorgan Asset Management I built models to evaluate $10M in marketing-channel budget scenarios and prepared briefs for senior leaders. At Thomson Reuters I ran cash flow analysis covering 80%+ of total inflows and supported monthly forecasting and close.",
+   "Those are the pieces this role asks for: models built on incomplete data, clear variance explanations, and reporting set up from scratch as a program grows. I'm still building my SQL, and I like the kind of ambiguity the posting describes. I'd welcome a conversation about the team's work."
   ]
  },
- "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli applying for the Senior Financial Analyst role on Amazon Special Projects. At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%, and at Thomson Reuters I worked on automating order-to-cash, cutting the cash cycle 20%. Would you have 15 minutes to tell me how the team supports new programs? Thanks, Sam"
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli and I'm applying for the Senior Financial Analyst role in Special Projects. At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%, plus AI dashboards for leadership. Would you have 15 minutes to tell me how the team supports early-stage programs? Thanks, Sam"
 }
