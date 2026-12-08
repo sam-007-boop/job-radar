@@ -1,0 +1,33 @@
+JPMorgan Chase — Product Portfolio Operations Manager
+https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806627
+
+Embrace the challenge of leading complex, cross-functional initiatives while contributing to a dynamic team and applying your program leadership, strategic thinking, and execution expertise to advance critical business outcomes. As a Product Portfolio Operations Manager in Client360 Commercial & Investment Bank, you drive execution across strategic initiatives and Domain and Platform pods, partnering closely with Product, Engineering, Architecture, and Data. You translate strategic priorities into executable delivery plans, create clarity across interconnected teams, proactively manage dependencies and execution risks, and remove barriers to increase delivery velocity from business intent through design, implementation, and production outcomes.     Job responsibilities - Works across products to help ensure delivery against business objectives while coordinating reporting and communications plans for portfolio management operations and change initiatives
+- Enables operational efficiency by supporting training, maturation, needs assessments, and continuous improvement practices
+- Drives adaptation and modification of our product-line framework to ensure cross-product priorities, sequencing, and trade-offs are realized
+- Implements a product-level collection strategy consisting of controls, financials, and resourcing needs
+- Own execution across multiple C360 initiatives and Domain and Platform pods, translating strategic priorities into structured delivery plans, milestones, dependencies, risks, and measurable outcomes.
+- Partner across Product, Engineering, Architecture, and Data to establish accountability, proactively resolve blockers, manage dependencies, and drive work through delivery.
+- Drive adoption of the C360 Delta Zero Agentic Delivery Lifecycle , accelerating work from requirements and solution design through engineering and production.
+- Leverage agentic and AI-enabled delivery approaches to reduce manual program-management overhead, improve requirements and specifications, accelerate decomposition, and automate recurring delivery activities.
+- Maintain strong delivery discipline and transparency through high-quality JIRA structures and data, using delivery insights to identify risks, bottlenecks, aging work, dependencies, and opportunities to improve flow and velocity.
+- - Lead identification of AI-enabled portfolio operations opportunities that improve reporting, prioritization, and operational efficiency while aligning with data quality, risk, and control expectations. 
+
+- - Translate AI-assisted analysis into actionable portfolio recommendations, partnering across product, data, technology, finance, and controls teams to support informed decision-making. 
+
+ Required qualifications, capabilities, and skills - 5+ years of experience or equivalent expertise in program management or performance optimization
+- Proven ability to manage and implement operational effectiveness initiatives
+- Proven ability to operate within the product development life cycle and agile methodologies 
+- Strong program management experience leading complex, cross-functional technology initiatives.
+- Demonstrated ability to manage multiple initiatives or delivery teams simultaneously while maintaining attention to critical dependencies and outcomes.
+- Strong experience with JIRA, including structuring and managing initiatives, epics, stories, dependencies, milestones and delivery reporting.
+- Experience working directly with engineering, product and architecture teams in an Agile delivery environment.
+- Strong problem-solving and critical-thinking skills with the ability to turn ambiguity into structured execution.
+- Proven ability to influence teams and drive accountability without relying on direct reporting authority.
+- Excellent written and verbal communication skills, including the ability to communicate effectively with senior stakeholders.
+- Strong understanding of Agile software-delivery practices and modern technology delivery lifecycles.
+ Preferred qualifications, capabilities, and skills - Prior technical, engineering, architecture or data background. 
+- Experience leading programs involving data platforms, APIs, distributed systems, cloud platforms or enterprise technology ecosystems.
+- Experience with Bitbucket and modern software-development workflows, including repositories, branching, pull requests and CI/CD concepts.
+- Practical experience using AI, Copilot or agentic tooling within software development, product management or program delivery.
+- Familiarity with AI-assisted requirements development, specification, decomposition, engineering workflows or SDLC automation.
+- Experience working in large-scale financial-services or other highly regulated enterprise environments.

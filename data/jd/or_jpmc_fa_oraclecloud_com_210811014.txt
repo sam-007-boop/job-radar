@@ -1,0 +1,27 @@
+JPMorgan Chase — Wholesale Credit Risk Product - Limits/Payments- Associate
+https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811014
+
+As a Product Owner- Associate in Wholesale Credit Risk, you will partner with stakeholders and Technology teams to build and enhance core platform components. You will translate user needs into a prioritized roadmap, define measurable success metrics, and guide delivery through an Agile/Scrum model. 
+
+Job Responsibilities
+•    Own the entire product life cycle through planning, execution, and future development by continuously adapting, developing new products and methodologies, managing risks, and achieving business targets like cost, features, reusability, and reliability to support growth
+•    Owns product performance and is accountable for investing in enhancements to achieve business objectives
+•    Partner with subject matter experts and stakeholders to understand use cases, pain points, and industry trends
+•    Collaborate with architects and technologists to influence solution design, integrations, and delivery approach
+•    Define product strategy, vision, and a prioritized roadmap of enhancements and new capabilities
+•    Lead discovery and research to identify customer problems and translate insights into product opportunities
+•    Coordinate release management activities and ensure issues are tracked, prioritized, and remediated quickly
+•    Validate features meet specifications through testing support, stakeholder reviews, and readiness checks
+•    Conduct governance reviews and implement a plan for continuous service improvement
+
+Required Qualifications, Capabilities, and Skills
+•    Bachelor's degree in engineering, computer science, or a related field, with 4+ years of product management or product development experience, including demonstrated success in process re-engineering or similar transformation work.
+•    Proven ability to lead through influence and build strong cross-functional partnerships, driving consensus and delivery in a matrix organization.
+•    Strong organizational skills and attention to detail, with a track record of managing competing priorities under tight deadlines and leveraging data analysis and metrics to drive prioritization and decisions.
+•    Advanced knowledge of the product development lifecycle, platform design, and software/system architecture — including services, integrations, data flows, data models, and APIs — as well as data analytics and tools such as Jira.
+•    Experience in the development, delivery, and use of agentic solutions.
+
+Preferred Qualifications, Capabilities, and Skills
+•  Experience in large financial services organizations.
+•  Foundational domain knowledge in Credit Risk.
+•  Experience partnering with Technology and User Experience Design teams on solution design.

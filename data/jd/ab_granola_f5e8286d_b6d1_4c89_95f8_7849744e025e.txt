@@ -1,0 +1,78 @@
+Granola — Senior Accountant - AP/AR & Finance Operations
+https://jobs.ashbyhq.com/granola/f5e8286d-b6d1-4c89-95f8-7849744e025e
+
+ABOUT US
+
+We're Team Granola 👋
+
+Granola is an AI-powered notepad for people in back-to-back meetings. What started as a better way to take notes has become a shared workspace that helps teams capture, organize, and act on what matters.
+
+We're building a product people love and are fortunate to work with many of the world's most ambitious companies. As we continue to grow, we're looking for a Senior Accountant to help build the financial infrastructure that supports the next stage of the company.
+
+ABOUT THE ROLE
+
+Granola's finance function is growing, and this role sits at the heart of it. You'll own how money comes in and goes out across our US and UK businesses: quote-to-cash and accounts payable.
+
+In your first few months you'll learn the work by doing it, end to end. Then you'll rebuild it. You'll automate more of the revenue close, design our collections process and help implement our new ERP. You'll use AI to make each process faster and more reliable, and you'll check the work before it ships.
+
+This is an individual-contributor role with real ownership and room to grow as the company scales.
+
+WHAT YOU’LL OWN
+
+ - Revenue close: run our automated revenue close and its checks each month, investigate exceptions, and help us adapt as pricing and packaging changes.
+
+ - Billing and subscriptions: be the finance owner for billing, including subscription changes, true-ups, and credits.
+
+ - Sales partnership: turn closed deals into accurate billing and become the person reps call when a customer issue needs solving. This includes customer vendor portals and onboarding forms.
+
+ - Collections: design and run our collections process, from aging review and follow-up cadence to escalation, and work with Sales on disputes and concessions.
+
+ - Own operational AP: run AP from invoice to payment across both entities: vendor setup and bank-detail verification, bill pay set up and settlement exceptions.
+
+ - ERP: help select and implement our new ERP in 2027. You'll clean the vendor and customer data, map your processes and test them before go-live.
+
+ - Faster close: own the AR/AP reconciliations and supporting schedules, and help us improve the speed and accuracy of our monthly close.
+
+ - Controls and runbooks: set up the prepare-and-review steps for your processes and write runbooks someone else can follow.
+
+We build AI for a living, and we expect our finance team to use it well. You'll have the tools and the mandate to automate reconciliations, billing triage and exception detection, and you'll help our team decide what to build next.
+
+WHAT WE'RE LOOKING FOR
+
+ - You'd rather fix a process than repeat it. You'll do the detailed work yourself first, then make it faster, more accurate and easier for the next person.
+
+ - Strong work ethic, energy and follow-through. You're willing to handle repetitive and detailed tasks while learning how to improve them.
+
+ - Analytical ability and curiosity: you learn quickly, reconcile conflicting information and know when to investigate or ask for help.
+
+ - A grounding in accounting through study, training or relevant work, and comfort with spreadsheets, reconciliations and the flow from an invoice to cash and the ledger.
+
+ - Clear, constructive communication. You enjoy working alongside Sales and can explain an issue to our sales team without losing the detail.
+
+ - Practical fluency with AI tools and the judgment to check their work. You can show how you've used a tool to improve a task or how you would test an improvement.
+
+ - Care with sensitive financial information and a habit of following review, verification and approval procedures.
+
+ - 3+ years of experience in accounting, ideally including time in an operating finance team or public accounting
+
+If you're coming from public accounting, or have fewer years but can show you've owned similar work, we'd still like to hear from you. We care most about how quickly you learn, your motivation and evidence that you take ownership.
+
+NICE TO HAVE
+
+ - Experience in an operating finance or accounting team, especially at a growing software company. Operating experience is helpful, not required.
+
+ - Exposure to AP/AR, subscription billing, customer support or working with a sales team.
+
+ - Familiarity with tools such as Stripe, Ramp/Brex, Rillet/Campfire/Netsuite and reporting tools, experience improving a process with AI, spreadsheet automation or SQL.
+
+COMPENSATION
+
+Base salary: $120,000–$140,000 per year, plus equity and benefits.
+
+We are living in the most exciting time for tool builders since Engelbart’s demo in 1968 and we want to assemble the best crew to build this future together.
+
+Our compensation philosophy is to hire the best people in the market and pay them accordingly with salary, variable, and equity.
+
+Lastly, we think amazing talent comes from all kinds of life journeys and experiences. If what is written above speaks to you, whether you look like a fit on paper or not, please reach out.
+
+We'd love to hear from you
