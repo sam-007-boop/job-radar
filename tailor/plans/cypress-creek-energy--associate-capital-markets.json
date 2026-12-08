@@ -1,0 +1,77 @@
+{
+ "company": "Cypress Creek Energy",
+ "role": "Associate, Capital Markets",
+ "variant": "project-finance-solar",
+ "job_url": "https://www.linkedin.com/jobs/view/4499473254/",
+ "edits": [
+  {
+   "old": "Built project- and portfolio-level financial models for a 6-project, 35.4 MW Illinois solar portfolio, evaluating capital structure, DSCR, NPV, and levered IRR under post-ITC scenarios",
+   "new": "Built project- and portfolio-level financial models for a 6-project, 35.4 MW Illinois solar portfolio, testing capital structure, DSCR, NPV and levered IRR under post-ITC scenarios",
+   "why": "Posting: closing models and valuation for corporate debt; solar and storage financing"
+  },
+  {
+   "old": "Analyzed senior debt, sustainability-linked loan, and green loan + ABS structures to assess financing alternatives, tax incentive impacts, and downside sensitivities.",
+   "new": "Compared senior debt, sustainability-linked loan and green loan + ABS structures to assess financing options, tax incentive impacts and downside cases.",
+   "why": "Posting: understanding of renewable financing structures and agreements"
+  },
+  {
+   "old": "Recommended a phased green loan + ABS strategy that reduced sponsor equity by $11.1M and improved levered IRR from 8.58% to 9.79%.",
+   "new": "Recommended a phased green loan + ABS plan that would cut sponsor equity by $11.1M and lift levered IRR from 8.58% to 9.79%.",
+   "why": "Accuracy: an MBA project recommendation, so 'would cut', not 'reduced'"
+  },
+  {
+   "old": "Finance: Financial Modeling, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Valuation Analysis, Data Presentation, Project Finance, Financial Analysis, Renewable Energy Finance, Bloomberg, S&P Capital IQ",
+   "new": "Finance: Project Finance, Renewable Energy Finance, Financial Modeling, Valuation Analysis, Financial Analysis, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Data Presentation, Bloomberg, S&P Capital IQ",
+   "why": "Posting: project finance and modeling first; reordered only"
+  },
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting: Excel-based financial modeling and long-term financial planning"
+  },
+  {
+   "old": "Managed financial operations and cash flow analysis, overseeing 80%+ of total inflows and improving working capital efficiency",
+   "new": "Ran cash flow analysis and financial operations covering 80%+ of total inflows, improving working capital efficiency",
+   "why": "Posting: lender and financing compliance work leans on cash flow tracking"
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Accuracy: JPMorgan work was marketing-channel budget allocation"
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy: marketing-channel budgets, not investment diligence"
+  },
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis and performance data to support senior leadership in budget allocation and planning",
+   "why": "Accuracy: briefs supported marketing budget decisions, not investing"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Cypress Creek Energy Capital Markets Team,",
+  "paragraphs": [
+   "I'm applying for the Associate, Capital Markets role in New York. I'm finishing an MBA in Finance (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. The role stood out because it sits on the financing side of a developer building solar, storage and data center infrastructure, which is exactly where I want to build my career.",
+   "My closest work is an MBA project. I built project- and portfolio-level models for a 6-project, 35.4 MW Illinois solar portfolio, covering DSCR, NPV and levered IRR, and compared senior debt, sustainability-linked loan and green loan + ABS structures. Before the MBA, I spent two years at Lenovo building forecasts and scenario models that improved capital efficiency by 15%, and at Thomson Reuters I ran cash flow analysis covering 80%+ of total inflows.",
+   "The solar work was coursework, not a live financing, and I haven't handled lender compliance yet. What I'd bring is solid Excel modeling, a working grasp of project finance structures, and a real interest in energy and data center infrastructure. I'd be glad to take the modeling test."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli applying for the Associate, Capital Markets role at Cypress Creek. For an MBA project I modeled a 6-project, 35.4 MW solar portfolio and compared green loan + ABS structures, and at Lenovo I built forecasts and scenario models. Would you have 15 minutes to tell me how the team works with Structured Finance? Thanks, Sam"
+}

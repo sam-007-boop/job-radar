@@ -1,0 +1,57 @@
+{
+ "company": "New York City Housing Development Corporation",
+ "role": "Strategic Operations Graduate Intern (School Year 2026-27)",
+ "variant": "data-analytics",
+ "job_url": "https://www.linkedin.com/jobs/view/4499899162/",
+ "edits": [
+  {
+   "old": "Technical: Excel, Tableau, Salesforce, Datorama, Python, SQL, CRM Systems, ETL Processes, SAP, PowerPoint, CRM, Financial Modeling, JIRA, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Financial Analysis & Research, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "new": "Technical: Python, SQL, Excel, Tableau, ETL Processes, Datorama, Salesforce, SAP, CRM Systems, CRM, PowerPoint, JIRA, Financial Modeling, Data Presentation, Market Analysis, Investment Research, Financial Analysis & Research, Due Diligence, Understanding of Financial Products, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "why": "Posting: analytics framework (R or Python) and programmatic database access; reordered only"
+  },
+  {
+   "old": "Synthesized large datasets into executive-level reporting and dashboards, translating complex data into actionable insights for senior leadership on capital allocation and strategic planning",
+   "new": "Organized large datasets into executive-level reporting and dashboards, turning complex data into clear insights for senior leadership on budget allocation and planning",
+   "why": "Posting: large-scale data analysis and reports for senior leaders"
+  },
+  {
+   "old": "Conducted variance, sensitivity, and trend analyses on budget reallocation strategies, translating findings into clear stakeholder recommendations across cross-functional teams",
+   "new": "Ran variance, sensitivity and trend analyses on budget reallocation, turning findings into clear recommendations for cross-functional teams",
+   "why": "Posting: identify trends and inform program design across disciplines"
+  },
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Ran performance analysis and peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains",
+   "why": "Accuracy: marketing-channel budgets, not investing"
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, automating data extraction and quantifying ROI",
+   "why": "Accuracy: marketing-channel budget allocation"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear HDC Data, Policy and Strategic Initiatives Team,",
+  "paragraphs": [
+   "I'm applying for the Strategic Operations Graduate Intern role for this school year. I'm in my final year of an MBA (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. The role caught my eye because it puts large-scale data analysis behind a real program, and affordable housing insurance is a problem where good analysis can lower costs for people.",
+   "Most of my work has been turning large data sets into decisions. At JPMorgan Asset Management I organized large datasets into executive reporting and dashboards and benchmarked budget allocations to find 30% in efficiency gains. At Lenovo I ran variance and trend analyses and built AI-powered dashboards that saved 4+ hours a week. As a decision scientist intern I improved data quality and automated extraction, saving 10 hours a week. I work in Python, SQL, Tableau and Excel.",
+   "I've used Python more than R, and formal causal inference would be new territory for me. My published research taught me to be careful about the difference between association and cause. I can work the part-time hours the role asks for around my classes, and I'd welcome a conversation."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA (STEM) student at Fordham Gabelli applying for HDC's Strategic Operations Graduate Intern role. At JPMorgan Asset Management I turned large datasets into executive reporting, and as a decision scientist intern I automated data extraction, saving 10 hours a week. Would you have 15 minutes to tell me about the insurance data project? Thanks, Sam"
+}
