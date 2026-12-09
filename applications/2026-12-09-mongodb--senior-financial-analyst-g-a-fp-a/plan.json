@@ -1,0 +1,62 @@
+{
+ "company": "MongoDB",
+ "role": "Senior Financial Analyst, G&A FP&A",
+ "variant": "finance-core",
+ "job_url": "https://www.builtinnyc.com/job/senior-financial-analyst/12977066",
+ "edits": [
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses for budget and capital allocation, improving capital efficiency by 15%",
+   "why": "Posting: build and maintain financial and operating models for stakeholder budgets"
+  },
+  {
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Ran variance and sensitivity analyses on budget reallocation to guide resource allocation and planning",
+   "why": "Posting: analyses that guide leaders toward efficient resource allocation"
+  },
+  {
+   "old": "Worked cross-functionally with finance teams to support monthly P&L forecasting, variance analysis, and closing activities for the ANZ region",
+   "new": "Worked with finance teams on monthly P&L forecasting, budget vs. actuals variance and month-end close for the ANZ region",
+   "why": "Posting: month-end close, accrual reviews and budget vs. actuals reporting"
+  },
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis and performance data to support senior leadership in budget allocation and planning",
+   "why": "Posting: clear support for management review; accurate JPMorgan framing"
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Accuracy: JPMorgan work was marketing-channel budget allocation"
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy: marketing-channel budgets, not investment diligence"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear MongoDB FP&A Team,",
+  "paragraphs": [
+   "I'm applying for the Senior Financial Analyst role on MongoDB's G&A FP&A team in New York. I'm finishing an MBA in Finance (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. One line in the posting stood out: helping leaders see what drives spend, including total token and AI spend across the company. That is a new kind of cost line, and I'd like to help build the way it gets planned and tracked.",
+   "At Lenovo I built forecasts and scenario analyses that improved capital efficiency by 15%, and ran variance and sensitivity work on budget reallocation for cross-functional stakeholders. At Thomson Reuters I supported monthly P&L forecasting, variance analysis and close for the ANZ region, and managed cash flow analysis covering 80%+ of inflows. At JPMorgan Asset Management I built models on $10M in marketing-channel budget scenarios and prepared briefs for senior leaders on where that budget should go.",
+   "That maps well to G&A business partnering: budgets and headcount plans, month-end close and budget vs. actuals, and ad hoc analysis on where spend is going. I haven't used Pigment, but I pick up planning tools quickly and like automating the manual parts of a cycle. I'd welcome a conversation."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli applying for the Senior Financial Analyst role on MongoDB's G&A FP&A team. At Lenovo I built forecasts and variance analyses on budget reallocation, and at Thomson Reuters I supported monthly P&L forecasting and close. I'm curious how the team is approaching AI and token spend planning. Would you have 15 minutes to chat? Thanks, Sam"
+}

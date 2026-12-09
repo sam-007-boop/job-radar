@@ -1,0 +1,57 @@
+{
+ "company": "Cohere Health",
+ "role": "Financial Analyst, Commercial",
+ "variant": "finance-core",
+ "job_url": "https://www.builtinnyc.com/job/financial-analyst-commercial/12937308",
+ "edits": [
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting: pricing models and scenario analysis for deals"
+  },
+  {
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Ran variance and sensitivity analyses on budget reallocation to guide resource deployment and planning",
+   "why": "Posting: budgets, forecasts and variance work on the FP&A side"
+  },
+  {
+   "old": "Worked cross-functionally with finance teams to support monthly P&L forecasting, variance analysis, and closing activities for the ANZ region",
+   "new": "Worked with finance teams on monthly P&L forecasting, variance analysis and closing activities for the ANZ region",
+   "why": "Posting: FP&A support for budgets and forecasts"
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Accuracy: JPMorgan work was marketing-channel budget allocation"
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy: marketing-channel budgets, not investment diligence"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Cohere Health Finance Team,",
+  "paragraphs": [
+   "I'm applying for the Financial Analyst, Commercial role at Cohere Health. I'm finishing an MBA in Finance (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. The mix of pricing work on deals and FP&A appeals to me because it puts finance right next to the commercial team's decisions.",
+   "At Lenovo I built forecasts and scenario analyses that improved capital efficiency by 15%, and ran sensitivity analysis on budget reallocation to show leaders the tradeoffs. At Thomson Reuters I worked in order-to-cash, managing cash flow analysis covering 80%+ of inflows, and supported monthly P&L forecasting and variance analysis for the ANZ region. At JPMorgan Asset Management I modeled $10M in marketing-channel budget scenarios and quantified ROI for each.",
+   "Pricing models and healthcare would be new for me, so I'd lean on the scenario and sensitivity work I already do and learn the deal structures quickly. On the FP&A side I'd be useful from the start. I'd welcome a conversation."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli applying for the Financial Analyst, Commercial role at Cohere Health. At Lenovo I built forecasts and sensitivity analyses for leadership, and at Thomson Reuters I worked in order-to-cash and P&L forecasting. Would you have 15 minutes to tell me how the team splits pricing and FP&A work? Thanks, Sam"
+}

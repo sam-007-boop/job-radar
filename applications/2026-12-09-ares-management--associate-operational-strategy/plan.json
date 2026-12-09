@@ -1,0 +1,57 @@
+{
+ "company": "Ares Management",
+ "role": "Associate, Operational Strategy",
+ "variant": "finance-core",
+ "job_url": "https://www.linkedin.com/comm/jobs/view/4496490807/",
+ "edits": [
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting: strategy and operational analysis"
+  },
+  {
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Ran variance and sensitivity analyses on budget reallocation, turning findings into recommendations for cross-functional teams",
+   "why": "Posting: operational transformation work across teams"
+  },
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis and performance data to support senior leadership in budget allocation and planning",
+   "why": "Posting: strategy support for senior leadership; accurate JPMorgan framing"
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Accuracy: JPMorgan work was marketing-channel budget allocation"
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy: marketing-channel budgets, not investment diligence"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Ares Operational Strategy Team,",
+  "paragraphs": [
+   "I'm applying for the Associate, Operational Strategy role at Ares in New York. I'm finishing an MBA in Finance (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. I'm interested in the operating side of an alternatives manager: how a firm growing as fast as Ares plans, measures and runs itself.",
+   "At JPMorgan Asset Management I built models on $10M in marketing-channel budget scenarios, benchmarked past allocations to find 30% efficiency gains, and prepared briefs for senior leaders. At Lenovo I built forecasts and scenario analyses that improved capital efficiency by 15%, and worked across teams to turn variance findings into recommendations. At Thomson Reuters I ran order-to-cash and cash flow work covering 80%+ of inflows, and helped cut the cash conversion cycle by 20% through automation.",
+   "My asset management experience is one year rather than three, so I'd be honest that I'm still building that depth. What I'd bring is structured analysis, comfort working across functions, and follow-through on operational projects. I'd welcome a conversation."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli applying for the Associate, Operational Strategy role at Ares. I spent a year at JPMorgan Asset Management on budget allocation analysis and two years at Lenovo building forecasts and scenario models. Would you have 15 minutes to tell me what the team's projects look like day to day? Thanks, Sam"
+}
