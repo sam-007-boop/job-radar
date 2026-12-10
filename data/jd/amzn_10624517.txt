@@ -1,0 +1,43 @@
+Amazon (incl. AWS data-center finance) — Senior Financial Analyst - FP&A, Amazon One Medical - Finance
+https://www.amazon.jobs/en/jobs/10624517/senior-financial-analyst-fp-a-amazon-one-medical-finance
+
+Amazon One Medical is seeking a Senior Financial Analyst to support Revenue and Forecasting within the Strategic Growth & Network Development (SGN) Finance team. This is a high-impact individual contributor role supporting One Medical for Business (OM4B), the enterprise sales engine behind One Medical's membership growth across 20+ geographies.
+
+You will partner directly with the SGN Finance team to build and maintain the membership and visits forecasts that drive One Medical's enterprise revenue plan. Working closely with finance leads and business partners across Sales, Client Success, and the Business Intelligence Engineering team, you will own recurring forecasting inputs, modeling refreshes, and data deliverables that feed guidance cycles, monthly and quarterly business reviews, and leadership goal submissions. Beyond revenue, you will also own the OM4B operating expense forecast and client-level reporting for the enterprise business, giving leadership a complete view of both the top line and the cost base. The ideal candidate brings strong financial modeling skills, comfort working with large and disparate datasets, and the curiosity to dig into the drivers behind the numbers. 
+
+This role offers a unique opportunity to develop deep expertise in healthcare revenue forecasting while building the modeling and reporting foundation that supports One Medical's continued enterprise growth.
+
+Key job responsibilities
+- Membership & Visits Forecasting: Build and maintain membership and visits forecast models, splitting data by In-MSA and Cross-MSA populations; determine baseline visits and support visit-per-member assumptions at the MSA level
+- Revenue Modeling Support: Maintain growth, churn, and activation assumptions based on historical data; translate the sales pipeline (closed/won and high-probability deals) into segment-level activation ramps and waterfalls
+- OpEx Ownership: Own the OM4B operating expense forecast and actuals, partnering with cost center owners to build and maintain the OpEx plan, track spend against guidance, explain variances, and surface risks and opportunities through the monthly and quarterly cycles
+- Account-Specific (Client-Level) Reporting: Own client-level reporting for the B2B enterprise business, producing recurring account-specific views of membership, revenue, and performance that give Sales, Client Success, and finance leadership visibility into results by enterprise client
+- Rate & Metric Tracking: Track and refresh key revenue drivers, including PEPM-based membership fees, HSP and FFS revenue, and MSA-level visit rates, providing insights back to the broader forecasting process
+- Reporting & Deliverables: Produce recurring FP&A deliverables, including bridges, narratives, and internal submissions to the Cost of Care and FP&A teams at the required level of detail
+
+About the team
+The Strategic Growth & Network Development (SGN) Finance team supports some of One Medical's most critical growth functions, including Network Development, One Medical for Business (OM4B), and Real Estate. We are a team of builders who thrive on simplifying complexity and innovating scalable financial frameworks for smart, data-driven investment decisions. We partner closely with operators, clinicians, and business leaders to ensure One Medical's growth is financially sound and strategically aligned.
+
+- 3+ years of finance, accounting, or related analytical field experience
+- Bachelor's degree in business, finance, accounting, tax, economics, or a related analytical field
+- Experience working with large-scale data mining and reporting tools (examples: SQL, MS Access, Essbase, Cognos) and other financial systems (examples: Oracle, SAP, Lawson, JD Edwards)
+- Can demonstrate proficiency in Microsoft Excel or equivalent spreadsheet tools
+- 3+ years of contributing to cross-functional initiatives that drive financial performance and strategy experience
+- 3+ years of dissecting financial data and identifying patterns that support business strategy experience
+
+- MBA, or CPA
+- Experience with advanced use of SQL for data mining and business intelligence
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
+
+Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+ The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . 
+
+USA, CA, San Francisco - 73,600.00 - 128,800.00 USD annually
+USA, NY, New York - 73,600.00 - 128,800.00 USD annually
+USA, WA, Seattle - 82,700.00 - 117,100.00 USD annually

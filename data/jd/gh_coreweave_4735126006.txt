@@ -1,0 +1,81 @@
+CoreWeave — Senior Revenue Operations Analyst
+https://coreweave.com/careers/job?4735126006&board=coreweave&gh_jid=4735126006
+
+CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines superior infrastructure performance with deep technical expertise to accelerate breakthroughs and turn compute into capability. Founded in 2017, CoreWeave became a publicly traded company (Nasdaq: CRWV) in March 2025. Learn more at  www.coreweave.com . 
+
+ What You'll Do: 
+ CoreWeave's Revenue Operations team runs the systems and processes that turn a signed contract into an accurate invoice and a renewable customer. Within it, the Field Process & Automation team owns the path from contract to invoice and the post-sale data that Sales, Finance, and leadership rely on for renewals, expansions, and account reviews. We work with GTM, Deal Desk, Commercial Accounting, Engineering, and Product every day. CoreWeave bills for AI infrastructure on usage-based, reserved, and fixed-fee terms, often inside one contract, so billing accuracy here is a design problem as much as an operations one. 
+ About the role: 
+ As a Senior Revenue Operations Analyst, you are the senior individual contributor who owns how a signed contract becomes an accurate invoice and how post-sale data reaches the leaders running renewals and expansion. Your time splits evenly between billing operations and bottom-of-funnel performance. You set the process and system standards other analysts work within, lead cross-functional projects without needing a manager to clear the path, and report to the Global Director, Field Process & Automation. In your first year, success means a faster and cleaner month-end billing cycle, fewer manual invoice corrections, and renewal and expansion reporting that leadership uses without a second check. 
+
+ Own the contract-to-invoice process end to end for usage-based, reserved, and fixed-fee contracts, and set the standard for how deal terms are captured so invoices are right the first time 
+ Lead the design of CoreWeave's billing automation platform with Engineering, Product, and Commercial Accounting: write the requirements, sequence the roadmap, and sign off on what ships 
+ Run month-end billing readiness, reconciling contract terms, pricing, deliveries, and exceptions against invoices before close, and reduce manual adjustments each quarter 
+ Own data integrity across Salesforce, NetSuite, Maxio, and Chargify: define the source of truth for each key field, monitor the integrations, and fix breaks at the root cause 
+ Serve as the operational lead for GTM teams on renewals, upsells, account management, and business reviews 
+ Build the dashboards and analysis GTM and RevOps leadership use to manage renewals, expansions, invoicing, and terminations, and bring a recommendation with every readout 
+ Find the largest sources of billing error and revenue leakage in the bottom of the funnel, size them, and lead the cross-functional fix through to adoption 
+ Document the processes you build and review the work of other analysts so the team's output holds up as volume grows 
+
+ Who You Are: 
+
+ 7+ years of experience in revenue operations, billing operations, or order-to-cash at a B2B technology company 
+ 2+ years owning billing for usage-based or consumption pricing, including contracts that combine committed and variable charges 
+ Hands-on experience owning process or configuration in Salesforce and an ERP such as NetSuite, plus a billing platform such as Maxio, Chargify, or Zuora 
+ Proficiency in SQL and a BI tool such as Tableau or Looker, demonstrated by reconciliations and dashboards you built yourself 
+ Led at least one billing or quote-to-cash automation or system integration project from requirements through launch 
+ Track record of owning month-end billing close steps for contracts with non-standard pricing and terms 
+ Built reporting or analysis that director-level and above leaders used to make renewal, pricing, or process decisions 
+
+ Preferred: 
+
+ Experience at a cloud infrastructure, AI, or consumption-priced SaaS company during rapid revenue growth 
+ Experience consolidating billing or CRM data across more than one Salesforce org, or after an acquisition 
+ Working knowledge of revenue recognition (ASC 606) from partnering with accounting on close 
+ Experience using scripting, workflow automation, or AI tools to remove manual reconciliation work 
+
+ Wondering if you're a good fit? We believe in investing in our people, and value candidates who can bring their own diversified experiences to our teams — even if you aren't a 100% skill or experience match. Here are a few qualities we've found compatible with our team. If some of this describes you, we'd love to talk. 
+
+ You love taking a process that runs on spreadsheets and heroics and rebuilding it so it runs on systems 
+ You're curious about how a GPU-hour becomes a line on an invoice, and where it can go wrong along the way 
+ You're an expert at earning the trust of Sales, Finance, and Engineering, and can explain a complex billing scenario to any of them 
+
+ Why CoreWeave? 
+ At CoreWeave, we work hard, have fun, and move fast! We're in an exciting stage of hyper-growth that you will not want to miss out on. We're not afraid of a little chaos, and we're constantly learning. Our team cares deeply about how we build our product and how we work together, which is represented through our core values: 
+
+ Be Curious at Your Core 
+ Act Like an Owner 
+ Empower Employees 
+ Deliver Best-in-Class Client Experiences 
+ Achieve More Together 
+
+ We support and encourage an entrepreneurial outlook and independent thinking. We foster an environment that encourages collaboration and enables the development of innovative solutions to complex problems. As we get set for takeoff, the organization's growth opportunities are constantly expanding. You will be surrounded by some of the best talent in the industry, who will want to learn from you, too. Come join us! 
+ The base salary range for this role is $149,000 to $198,000. The starting salary will be determined based on job-related knowledge, skills, experience, and market location. We strive for both market alignment and internal equity when determining compensation. In addition to base salary, our total rewards package includes a discretionary bonus, equity awards, and a comprehensive benefits program (all based on eligibility). 
+   What We Offer 
+ In addition to a competitive salary, we offer a variety of benefits to support your needs. The benefits below reflect our US-based offerings for full-time employees; for roles in other locations, benefits vary and are shared during the hiring process. These include: 
+
+ Medical, dental, and vision insurance - 100% paid for by CoreWeave 
+ Company-paid Life Insurance  
+ Voluntary supplemental life insurance  
+ Short and long-term disability insurance  
+ Flexible Spending Account 
+ Health Savings Account 
+ Tuition Reimbursement  
+ Ability to Participate in Employee Stock Purchase Program (ESPP) 
+ Mental Wellness Benefits through Spring Health  
+ Family-Forming support provided by Carrot 
+ Paid Parental Leave  
+ Flexible, full-service childcare support with Kinside 
+ 401(k) with a generous employer match 
+ Flexible PTO 
+ Catered lunch each day in our office and data center locations 
+ A casual work environment 
+ A work culture focused on innovative disruption 
+
+ California Applicants 
+ California Consumer Privacy Act  
+ Equal Opportunity & Accommodations 
+ CoreWeave is an equal opportunity employer, committed to fostering an inclusive and supportive workplace. All qualified applicants and candidates will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information. 
+ As part of this commitment and consistent with the Americans with Disabilities Act (ADA) , CoreWeave will ensure that qualified applicants and candidates with disabilities are provided reasonable accommodations for the hiring process, unless such accommodation would cause an undue hardship. If reasonable accommodation is needed, please contact: careers@coreweave.com . 
+ Export Control Compliance 
+ This position requires access to technology and/or source code subject to U.S. export control laws. Any such access will be provided only in compliance with applicable U.S. export control requirements. As part of the recruitment process, CoreWeave may request limited information reasonably necessary to assess applicable export-control requirements.
