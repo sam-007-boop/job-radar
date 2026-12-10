@@ -1,0 +1,47 @@
+{
+ "company": "Scale AI",
+ "role": "Growth Strategy & Operations Manager",
+ "variant": "data-analytics",
+ "job_url": "https://job-boards.greenhouse.io/scaleai/jobs/4761957005",
+ "edits": [
+  {
+   "old": "Designed and deployed AI-powered analytical dashboards integrating real-time metrics, automating reporting workflows and saving 4+ hours/week",
+   "new": "Designed and deployed AI-powered dashboards with real-time metrics, automating reporting workflows and saving 4+ hours/week",
+   "why": "Posting asks for someone who uses data to inform growth strategy."
+  },
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting asks for a robust analytical approach to growth decisions."
+  },
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Ran performance analysis and peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment",
+   "why": "Accuracy fix and posting fit: growth spend analysis, described as marketing-channel budget work."
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Accuracy fix: this was reconciliation, not diligence."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Scale AI Growth Team,",
+  "paragraphs": [
+   "I'm applying for the Growth Strategy & Operations Manager role in New York. I'm an MBA (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. Scale sits at the center of how AI systems get built and evaluated, and I want to work on the growth side of a business like that.",
+   "At JPMorgan Asset Management I built campaign analytics frameworks to track KPIs, which helped drive a 135% increase in engagements while cutting media spend by up to 83%. At Lenovo I designed AI powered dashboards with real-time metrics that saved 4+ hours a week in reporting, and built forecasts and scenario analyses that improved capital efficiency by 15%. I work in Excel, SQL, Python and Tableau.",
+   "That fits the data-driven growth work on your team: finding where the numbers point and turning it into a plan people act on. I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA (STEM) candidate at Fordham Gabelli applying for the Growth Strategy & Operations Manager role at Scale AI. At JPMorgan Asset Management I built KPI tracking for campaigns that drove a 135% lift in engagements while cutting media spend by up to 83%, and at Lenovo I built AI powered dashboards and forecasts. Would you have 15 minutes to share how the growth team works?"
+}
