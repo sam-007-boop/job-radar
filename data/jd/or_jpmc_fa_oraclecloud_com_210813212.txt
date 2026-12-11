@@ -1,0 +1,42 @@
+JPMorgan Chase — Strategic Analytics & Risk – Mortgage Servicing - Senior Associate
+https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813212
+
+Bring your expertise to JPMorgan Chase.  As part of Risk Management and Compliance, you are at the center of keeping JPMorgan Chase strong and resilient. You help the firm grow its business in a responsible way by anticipating new and emerging risks, and using your expert judgement to solve real-world challenges that impact our company, customers and communities. Our culture in Risk Management and Compliance is all about thinking outside the box, challenging the status quo and striving to be best-in-class.
+ Help shape how we understand and manage risk across a complex, evolving mortgage servicing business. As a trusted analytics partner, you’ll investigate emerging issues, connect data to business context, and turn findings into clear recommendations. Your work will inform decisions affecting the servicing portfolio, our customers, and the broader Home Lending business. You’ll also help modernize how the team works by automating reporting and using new tools to improve efficiency. 
+ As a  Senior Associate, Strategic Analytics & Risk – Mortgage Servicing  in  Home Lending Servicing , you will deliver analytics and a risk perspective on the servicing portfolio and the broader Home Lending environment. You’ll investigate business questions, monitor areas of concern, and develop connected, evidence-based analyses that help stakeholders understand what is happening, why it matters, and where action may be needed. 
+ This is an individual contributor role for a curious, analytically strong professional who can work with complex data and communicate findings clearly. You will partner with teams including Policy, Originations, Emerging Risk, Geo, and, as appropriate, first-line business partners. You’ll also contribute to recurring reporting, automate manual processes, and explore responsible uses of agentic coding tools—such as GitHub Copilot—to make the team’s work more efficient. 
+
+ Job Responsibilities 
+ - Perform ad hoc analyses of the Home Lending Servicing portfolio and provide a clear, evidence-based risk perspective. 
+- Monitor areas of potential concern, including insurance, tax and other escrow changes, adjustable-rate mortgage (ARM) resets, and related servicing trends. 
+- Build subject-matter expertise in assigned portfolio topics and explain their implications for the business. 
+- Produce recurring business-as-usual reporting and identify opportunities to automate legacy manual processes. 
+- Connect analytical findings to business context and present a clear, cohesive story for stakeholders. 
+- Collaborate with Policy, Originations, Emerging Risk, Geo, and other partners to investigate business challenges and develop comprehensive analyses. 
+- Identify trends, patterns, and potential emerging risks in complex datasets. 
+- Assess developments in the housing market, regulatory environment, and consumer behavior that may affect servicing risk. 
+- Translate analysis into practical recommendations, including potential strategy or process changes to help mitigate risk and support customers. 
+- Use SQL and Python to query, analyze, and interpret data; apply sound judgment to validate findings and conclusions. 
+- Explore agentic coding tools and other process improvements to increase efficiency, while applying appropriate review and quality controls. 
+
+ Required Qualifications, Capabilities, and Skills 
+ - Bachelor’s degree in a quantitative or analytical field, such as mathematics, physics, engineering, computer science, or finance. 
+- Minimum 3 years of experience in quantitative analytics, data analysis, risk analytics, or a related field. 
+- Minimum 3 years of hands-on experience using SQL and Python to query, transform, analyze, or automate data. 
+- Strong analytical, critical-thinking, and problem-solving skills, including the ability to assess data quality and interpret complex results. 
+- Ability to connect quantitative findings to business context and develop clear, actionable conclusions. 
+- Excellent written and verbal communication skills, including experience presenting analytical findings to varied audiences. 
+- Ability to manage multiple priorities, work independently, and deliver accurate analyses within agreed timelines. 
+- Demonstrated ability to collaborate effectively with cross-functional stakeholders. 
+- Strong attention to detail and commitment to producing reliable, well-supported analysis. 
+
+ Preferred Qualifications, Capabilities, and Skills 
+ - Experience with mortgage or home lending servicing. 
+- Experience with consumer credit strategy in a first- or second-line-of-defense role. 
+- Experience working in a risk oversight function. 
+- Experience with data visualization tools such as Tableau. 
+- Experience with data transformation or workflow automation tools such as Alteryx. 
+- Experience using agentic coding tools, such as GitHub Copilot, to support analytical work or improve processes. 
+- Familiarity with housing-market trends, mortgage servicing topics, or relevant regulatory developments. 
+
+ To be eligible for this role, you must be authorized to work in the United States. We do not offer any type of employment-based immigration sponsorship for this role. Likewise, JPMorgan Chase & Co., will not provide any assistance or sign any documentation in support of any other form of immigration sponsorship or benefit including optional practical training (OPT) or curricular practical training (CPT).

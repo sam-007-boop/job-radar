@@ -1,0 +1,45 @@
+Amazon (incl. AWS data-center finance) — Finance Manager, Fuse and MBD, Corp Dev Finance
+https://www.amazon.jobs/en/jobs/10625853/finance-manager-fuse-and-mbd-corp-dev-finance
+
+Amazon Fuse & Mobile Business Development (MBD) Finance Team is seeking an innovative, high business judgement, analytical and strategic finance leader, who is passionate about accelerating Amazon's growth. The Amazon Fuse & MBD team is a centralized corporate business development group chartered with distribution of Amazon's digital services through partnerships with Mobile Operators, MVPDs (video distributors) and OEMs worldwide.
+
+This business-partnering role serves as a Finance partner for Fuse Americas and supports some of Amazon's most high-impact commercial partnerships in the region. You will work collaboratively with internal teams to understand their business priorities and economics, develop research and analysis of industries, potential partners and competitors, and communicate findings and recommendations to senior management. 
+
+We dive deep and provide thoughtful and rigorous analysis, yet are creative, adaptable and action-oriented to drive growth by directly influencing leaders’ decision-making. This role also offers the opportunity to continuously improve the tools and processes that power our financial operations, including AI-enabled solutions. The ideal candidate is a first-principles thinker who enjoys solving complex problems, dealing with ambiguity, and working effectively with cross-functional teams in fast-paced settings. 
+
+Key job responsibilities
+• Own financial planning and reporting for North America and LATAM 3rd Party Fuse partnerships, ensuring accuracy and compliance with internal and external policies, and establishing audit processes to maintain data integrity.
+• Build and maintain financial models and analyses independently to support operational and strategic decisions on MBD partnerships, and share clear recommendations with senior leaders.
+• Identify and resolve complex data issues, propose improved controls to address emerging risks, and develop scalable, auditable data analysis processes that strengthen financial governance.
+• Lead individual projects end-to-end—managing timelines, setting priorities, and resolving conflicts—while collaborating across teams to implement large-scale financial solutions that simplify and automate processes.
+• Build AI-enabled tools and workflows that automate financial reporting, forecasting and modeling, and continuously improve the processes that power our financial operations.
+• Communicate financial topics with the right level of detail for each audience, articulate trade-offs to non-finance partners, and contribute to knowledge-sharing across the finance community.
+
+A day in the life
+You might start your morning reviewing the weekly business results an AI workflow has prepared for your partnerships. Using SQL, Excel or AI agents, you dive deep to explain variances and refine the narrative for leadership. By midday, you could be meeting with business development to evaluate a new partnership, modeling scenarios and pressure-testing commercial terms with the deal team. In the afternoon, you may partner with marketing on how to allocate budget for an existing partnership, or improve an AI workflow so its output ties to the source data. You may also lead a working session to design a new control process or mentor a teammate on reporting best practices. Throughout it all, you are connecting the dots between numbers and business outcomes.
+
+About the team
+The Fuse & MBD Finance team is committed to providing the insights and financial rigor that help Amazon make smarter, faster decisions on behalf of our customers. We are a small, tight-knit team that values strongly analytical individuals who also think creatively, quickly learn business dynamics and proactively seek out opportunities to advance the growth initiatives of Amazon's businesses. We are focused on building scalable processes, strengthening financial controls, and growing the capabilities of our people. If you want to be part of a team where your analysis directly shapes the path forward, this is the place for you.
+
+- 5+ years of finance, accounting, or related analytical field experience
+- 5+ years of leading cross-functional initiatives that drive financial performance and strategy experience
+- 5+ years of applying key financial performance indicators (KPIs) to analyses experience
+- 5+ years of dissecting financial data and identifying patterns that support business strategy experience
+- 5+ years of building financial and operational reports/data sets that inform business decision-making experience
+- Bachelor's degree in finance, accounting, business, economics, or a related analytical field (e.g., engineering, math, computer science)
+
+- 6+ years of identifying incomplete or inaccurate data, identifying the root cause and creating/implementing an escalation plan experience
+- 6+ years of solving complex business challenges by delivering accurate and timely financial models, analysis, and recommendations that have a proven impact on business (e.g., financial savings, operational improvements, or customer benefits) experience
+- MBA, or CPA
+- Knowledge of SQL/ETL
+- Experience working with large-scale data mining and reporting tools (examples: SQL, MS Access, Essbase, Cognos) and other financial systems (examples: Oracle, SAP, Lawson, JD Edwards)
+- Experience delivering forecasting, budgeting, and variance analysis, and data interpretation of results
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
+
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+ The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . 
+
+USA, FL, Miami - 95,400.00 - 163,200.00 USD annually
+USA, WA, SEATTLE - 95,400.00 - 163,200.00 USD annually

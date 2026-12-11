@@ -1,0 +1,39 @@
+JPMorgan Chase — Financial Analysis | PXT Infrastructure
+https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806501
+
+Financial Analysis is responsible for partnering across the firm to provide financial and strategic analysis, oversight, and coordination of budgeting and forecasting.
+ This role partners across the firm to deliver financial analysis, manage infrastructure and central expense programs, streamline processes through automation, and provide strategic insights to senior management within the Consumer & Community Banking (CCB) Product Experience Technology (PXT) Infrastructure Finance team.
+
+As a Financial Analyst within the Consumer & Community Banking (CCB) Product Experience Technology (PXT) Infrastructure Finance team, you will analyze, prepare, and reconcile accounting and technical data, as well as generate reports. You will proactively identify opportunities to streamline processes and reduce cycle times through automation and process improvement. Additionally, you will develop recommendations impacting business procedures and operations, maintain financial and reporting systems, and support the department and team members with special projects as needed. Your responsibilities will include managing infrastructure-related expenses and central expense programs across Consumer & Community Banking (CCB) Product Experience Technology (PXT).
+
+ Job Responsibilities: 
+ - Manage annual and ongoing financial planning activities for product areas, providing business rationale and decisions for all month-end financial performance and forecasting
+
+- Analyze large data sets, reviewing and assessing product financial performance, including consumption/demand planning, budgeting, billing, trends, and exception reports
+
+- Create and manage forecasts, executive reporting and reviews for infrastructure expense, including AI token and software expense
+
+- Lead efficiency reporting, analytics, and strategy initiatives—including location strategy, span of control, and related analytics
+
+- Collaborate with the CCB real estate strategy team and Financial teams to synthesize location strategy commitments
+
+- Perform variance analysis to identify key drivers of results and present commentary to senior managers, explaining changes from prior forecasts and budgets
+
+- Design new reports and dashboards to efficiently deliver financial results to senior management
+
+- Enhance controls and streamlining processes, introducing automation where possible
+
+ Required Qualifications, Capabilities and Skills: 
+ - Bachelor’s degree in accounting, finance, or a technical subject
+- 4+ years of experience in financial services, with a data or accounting background
+- Experience with Alteryx, Databricks, SQL, ThoughtSpot, or other automation tools
+- Advanced Excel and PowerPoint skills
+- Skilled in gathering, mining, and manipulating data sets
+- Curious, enthusiastic, diligent, and comfortable challenging peers
+- Strong verbal and written communication skills, including explaining complex issues clearly
+- Ability to create ad hoc reports for senior management
+- Proven ability to deliver special projects on short notice, even with limited information
+- Motivated to work well and think clearly under pressure and tight deadlines
+- Collaborative, trusted partner to business, finance, and financial planning and analysis teams; strong analytical and problem-solving skills, with the ability to analyze large data sets and present concise conclusions
+ Additional Information: 
+ To be eligible for this role, you must be authorized to work in the United States. We do not offer any type of employment-based immigration sponsorship for this role. Likewise, JPMorgan Chase & Co. will not provide any assistance or sign any documentation in support of any other form of immigration sponsorship or benefit, including optional practical training (OPT) or curricular practical training (CPT). This role is not eligible for relocation assistance.
