@@ -1,0 +1,136 @@
+Handshake — Pay Operations Manager
+https://jobs.ashbyhq.com/handshake/62a9e281-5362-4063-b3b1-9c368d6593e8
+
+ABOUT HANDSHAKE
+
+Handshake was founded on a simple belief that everyone deserves a path to a great career, regardless of where they went to school or who they know. Today, we power 25 million job seekers, 1 million+ employers, and 1,600 educational institutions.
+
+In 2025, we started Handshake AI and built the fastest-growing AI data business in history. We work directly with frontier AI lab researchers to create evaluations, publish benchmarks, and push the boundary of data. We’ve grown from $0 to ~$1B run rate and pay ~$60M to over 30K individuals every month.
+
+Why join Handshake now:
+
+ - Shape how every career evolves in the AI economy, at global scale, with impact your friends, family and peers can see and feel
+
+ - Partner hand-in-hand with world-class AI labs, Fortune 500 partners and the world’s top educational institutions
+
+ - Work together with engineers, scientists, operators, and more from Palantir, Meta, Scale AI, and former YC founders
+
+ - Build a massive, fast-growing business with billions in revenue
+
+About Handshake AI
+
+Human data is the core infrastructure to AI advancement. Frontier AI labs currently improve model capabilities with various data-intensive post-training techniques. We believe that data spend for AI training will increase by 3-5x in the next few years and continue for much longer as models take on new domains. Handshake AI supports all of the frontier AI labs, working on their most complex data at the largest scale.
+
+ABOUT THE ROLE
+
+Handshake AI is seeking a Pay Operations Manager to own and scale payment operations for our growing network of AI fellows. This role sits at the intersection of Operations, Finance, Product, and Engineering, ensuring that Fellows are paid accurately, reliably, and on time. Beyond day-to-day pay operations, this person will drive automation, reduce manual processes, and build scalable systems that support our rapidly growing business.
+
+DESIRED CAPABILITIES
+
+1. Own End-to-End Pay Operations
+
+ - Own the weekly payment operations cycle, ensuring accurate and timely payments across all projects and compensation structures.
+
+ - Oversee payment validation, reconciliation, adjustments, and operational readiness for weekly payment runs.
+
+ - Establish and maintain operational controls to ensure payment accuracy and reliability.
+
+ - Manage payment exceptions and escalations in coordination with relevant stakeholders.
+
+ - Partner with Finance to ensure payment data integrity, timely reconciliation, and alignment with reporting requirements.
+
+ - Continuously improve payment processes as transaction volumes and operational complexity grow.
+
+2. Drive Pay Automation with Product & Engineering
+
+ - Partner closely with Product and Engineering to define and execute a roadmap for automating payment operations.
+
+ - Identify opportunities to eliminate manual workflows, streamline processes, and improve scalability.
+
+ - Translate operational requirements and pain points into clear product and engineering requirements.
+
+ - Drive adoption of automated validation, reconciliation, and exception management capabilities.
+
+ - Collaborate on design, testing, and rollout of new payment features and internal tooling.
+
+ - Help build reliable payments infrastructure that supports new compensation models and evolving business needs.
+
+3. Cross-Functional Stakeholder Management
+
+ - Serve as the central operational point of contact for payments across Delivery Operations, Finance, Product, Engineering, and Fellow Experience.
+
+ - Partner with Delivery Operations to consistently implement payment processes and policies across projects.
+
+ - Coordinate with Engineering and Finance to execute payment cycles and resolve operational issues.
+
+ - Communicate payment-related process changes and requirements to stakeholders.
+
+ - Drive cross-functional alignment on priorities and operational dependencies.
+
+4. Process Governance & Continuous Improvement
+
+ - Develop and maintain standardized payment operating procedures, controls, and documentation.
+
+ - Establish clear ownership, accountability, and escalation processes across payment workflows.
+
+ - Improve payment accuracy, processing timelines, and operational efficiency.
+
+ - Identify and mitigate operational risks associated with payment processing.
+
+ - Develop reporting and operational metrics to monitor payment performance.
+
+ - Support rollout of new payment models, policies, and processes as the business scales.
+
+YOU HAVE
+
+ - 4+ years of experience in payments operations, financial operations, business operations, or a related field.
+
+ - Experience managing complex, high-volume processes in a fast-paced environment.
+
+ - Advanced SQL. You write complex multi-table queries and pull your own payout and reconciliation data without waiting on a data team.
+
+ - Strong analytical skills and proficiency in Excel, Google Sheets, or similar tools.
+
+ - Ability to work cross-functionally with Finance, Product, and Engineering.
+
+ - Strong financial judgment; you can connect pay decisions to margin and business impact.
+
+ - Strong project management, problem-solving, and stakeholder management skills.
+
+ - High attention to detail and ability to operate under tight deadlines.
+
+EXTRA CREDIT
+
+ - Experience in a high-growth technology company, marketplace, or gig-economy business.
+
+ - Experience implementing or improving payments infrastructure and operational tooling.
+
+ - Experience at a fintech or payments company, or with platforms like Stripe.
+
+ - Proficiency in SQL, business intelligence tools, or data analytics platforms.
+
+ - Experience translating business requirements into product and engineering initiatives
+
+ - Payout operations experience at a marketplace or gig-economy company.
+
+PERKS
+
+Handshake delivers benefits that help you feel supported—and thrive at work and in life.
+
+🎯 Ownership: Equity in a fast-growing company
+
+💰 Financial Wellness: 401(k) match, competitive compensation, financial coaching
+
+🍼 Family Support: Paid parental leave, fertility benefits, parental coaching
+
+💝 Wellbeing: Medical, dental, and vision, mental health support, wellness stipend
+
+📚 Growth: Learning stipend, ongoing development
+
+💻 Remote & Office: Internet, commuting, and free lunch/gym in our SF office
+
+🏝 Time Off: Flexible PTO, 15 holidays + 2 flex days
+
+🤝 Connection: Team outings & referral bonuses
+
+Explore our mission, values, and comprehensive US benefits at joinhandshake.com/careers http://joinhandshake.com/careers.

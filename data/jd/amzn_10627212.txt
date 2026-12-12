@@ -1,0 +1,44 @@
+Amazon (incl. AWS data-center finance) — Senior Financial Analyst, WW DSP Finance
+https://www.amazon.jobs/en/jobs/10627212/senior-financial-analyst-ww-dsp-finance
+
+Amazon's Delivery Service Partner (DSP) program is the backbone of last-mile delivery: thousands of independent small businesses hiring drivers, operating Amazon-branded vans and delivering millions of packages daily across North America, Europe and the rest of the world. Behind that network sits a large, fast-moving cost base, and the integrity of the month-end close, the master data that maps every cost to the right place, and the budget and purchase-order commitments that fund it is what every downstream report, plan and leadership decision depends on.
+
+The Senior Financial Analyst sits within the WW DSP Finance Central Team, reporting to the Senior Finance Manager, and owns four interconnected mandates. First, the role is the Finance reviewer and standard-setter for DSP month-end close across US carriers (AMZL and RSR): with execution sitting with Trans Controllership (Trans CS), the role builds and automates the review of accruals, reversals, mapping and reclasses before results are published, drives upstream defect resolution with Trans CS, S&A and Accounting, and extends the same review lens to other geographies. Second, the role owns the WW Pre Approved Spend (PAS) process as Finance Central: one intake, checks against the approved plan, a single Code List and WW Master Register, fixed approver chains, a P&L mapping gate before go-live and monthly reconciliation of Coupa and the MDM to plan and GL, alongside reporting on employee-facing expense lines. Third, the role is the dedicated Finance partner to ADX and DSPX, planning budgets across OP1, OP2 and guidance cycles, managing in-year spend and reporting actuals against budget with clear variance narratives. Fourth, the role partners on the single source of truth data layer behind WW DSP reporting, the mapping conventions in the Decipher MDM, the register that budgets and dashboards read from, and the standardized outputs built on it, so planning, commitments, actuals and reporting reconcile to one structure.
+
+The role runs on an AI-first operating model: every recurring review, reconciliation, PAS and reporting task is evaluated first for automation through Orcha/AI agents, data pipelines and Cognos, shifting Finance time from manual assembly to defect prevention, insight and business partnership. It suits a Finance professional who combines controllership instincts and accounting fluency with a builder mindset for process and data standardization, and who is equally comfortable challenging a close output with Trans CS, agreeing a mapping fix with Accounting, and walking a program leader through actuals against budget.
+
+Key job responsibilities
+- Build and own the review process for US DSP month-end close (AMZL and RSR): with Trans Controllership team executing the close, design checks on PO accruals and reversals, over and under accruals, GL and MDM mapping, SWA reclasses and ACE postings; standardize and automate the review across carriers; maintain the MEC review playbook and extend to other geographies
+- Drive upstream defect resolution with Trans CS, Standardization & Automation (S&A) team and Accounting: root-cause recurring mapping, accrual and reclass defects surfaced by the review and fix them at source; lead mapping standardization with S&A; track defect volume month over month as the progress measure
+- Own WW Pre Approved Spend (PAS) for WW DSP: one intake, checks against approved plan, single Code List and Master Register, second Finance approver and Budget Line Owner per PAS, P&L mapping confirmed pre go-live, monthly reconciliation of Coupa and MDM to plan and GL; single point of contact for PAS, building towards a live dashboard; also own employee-facing expense reporting with monthly variance commentary. Identify, scope and centralize similar process improvement opportunities across the DSP Finance workflow
+- Dedicated Finance partner to ADX and DSPX: own Total TPX cost planning across OP1, OP2 and guidance with stage-on-stage variance reporting; manage budgets, PAS, PO and project-code setup and cross-carrier allocation in-year; report monthly actuals by initiative; support cost per paid hour guidance and surface validated cost-out opportunities for the DSP Cost-Out MBR
+- Partner on single source of truth data layer: co-own project code, PAS, cost-centre and P&L mapping in Decipher MDM with WW Reporting, S&A and Trans CS so planning, commitments and actuals reconcile to one structure; make the Master Register the budget baseline for dashboards; standardize reports and LMDT WBR inputs for US and EU AMZL; automate data pulls and reporting using internal AI tools and Cognos
+
+A day in the life
+- Reviews the month-end close outputs for a US carrier delivered by Trans CS: checks accruals, reversals and reclasses against the tracker, clears exceptions flagged by agent-driven checks, reconciles pre-MEC expected against post-MEC actuals and signs off before results are published
+- Works a recurring mapping defect with Trans CS, S&A and Accounting, traces it to its upstream source, agrees the permanent fix in the MDM or the PAS setup, and documents the change in the review playbook so it does not recur next month
+- Clears the PAS batch dropped by Finance POCs: runs the fixed checks against plan, requests codes in FRAMES, updates the Master Register, sets the Coupa approver chain and confirms MDM mapping before marking a PAS live; then meets the ADX and DSPX program leads to review actuals against budget by initiative and shape the next planning-cycle submission
+- Advances standardization and automation: brings another geography's DSP MEC process under the same review lens, converts a manual report into a standardized agent-generated output, and extends the shared data structure so WW DSP consolidation and the PAS dashboard pull from one source
+
+About the team
+Our team is committed to delivering accurate, timely financial insights that help Amazon make smarter decisions. We value collaboration, continuous improvement, and a culture where every team member is encouraged to ask questions and challenge assumptions. As we look ahead, we are focused on expanding our analytical capabilities and building scalable tools that drive efficiency. If you are curious, resourceful, and excited about growing your career in finance at one of the world's most innovative companies, we would love to hear from you.
+
+- 3+ years of tax, finance or a related analytical field experience
+- 3+ years of dissecting financial data and identifying patterns that support business strategy experience
+- 3+ years of contributing to cross-functional initiatives that drive financial performance and strategy experience
+- Bachelor's degree in finance, accounting, business, economics, or a related analytical field (e.g., engineering, math, computer science)
+
+- 4+ years of participating in continuous improvement projects in your team to scale and improve controllership with measurable results experience
+- MBA, or CPA
+- Knowledge of of financial reporting tools (Cognos, Redshift)
+- Experience working with large-scale data mining and reporting tools (examples: SQL, MS Access, Essbase, Cognos) and other financial systems (examples: Oracle, SAP, Lawson, JD Edwards)
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
+
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+ The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . 
+
+USA, TN, Nashville - 60,200.00 - 105,400.00 USD annually
+USA, TX, Irving - 66,900.00 - 117,100.00 USD annually
+USA, WA, Bellevue - 82,700.00 - 117,100.00 USD annually
