@@ -1,0 +1,42 @@
+{
+ "company": "Anthropic",
+ "role": "Discovery Operations Analyst",
+ "variant": "data-analytics",
+ "job_url": "https://job-boards.greenhouse.io/anthropic/jobs/5507727008",
+ "edits": [
+  {
+   "old": "Designed and deployed AI-powered analytical dashboards integrating real-time metrics, automating reporting workflows and saving 4+ hours/week",
+   "new": "Built AI-powered dashboards with real-time metrics, mapping and QA'ing automated reporting workflows that saved 4+ hours/week",
+   "why": "Posting wants dashboards plus validating automated output; accuracy: he owned mapping and QA, not the build."
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Reconciled records across systems and resolved gaps, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Posting centers on reconciling records and resolving gaps between sources."
+  },
+  {
+   "old": "Defined audience segmentation strategies and documented business requirements for campaign initiatives, translating stakeholder needs into dashboards that improved campaign ROI by 20%",
+   "new": "Documented business requirements and translated stakeholder needs into dashboards and trackers, improving campaign ROI by 20%",
+   "why": "Posting asks to define tracker fields and inputs and document workflows."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Anthropic Litigation and Regulatory Team,",
+  "paragraphs": [
+   "I'm applying for the Discovery Operations Analyst role. I'm an MBA (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. I don't have a discovery background, and the posting says that's fine. What drew me in is the way the role is built: deciding what Claude works from, checking what it produces, and owning whether the records are right.",
+   "At Lenovo I built AI-powered dashboards and owned the mapping, QA and problem identification on automated reporting workflows, which saved 4+ hours a week. I also documented business requirements and turned stakeholder needs into dashboards. At Thomson Reuters I worked in order management, reconciling records across systems at 85%+ accuracy and managing cash flow analysis over 80%+ of inflows, where getting the details right mattered every day.",
+   "That maps to keeping hold rosters and trackers accurate, checking vendor invoices against agreed rates, and validating Claude's output before anyone relies on it. I use AI tools every day in my own work and I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA (STEM) candidate at Fordham Gabelli applying for the Discovery Operations Analyst role at Anthropic. At Lenovo I owned the mapping and QA on automated reporting workflows that saved 4+ hours a week, and at Thomson Reuters I reconciled records across systems at 85%+ accuracy. I'd love to hear how the team works with Claude day to day. Would you have 15 minutes for a quick chat?"
+}
