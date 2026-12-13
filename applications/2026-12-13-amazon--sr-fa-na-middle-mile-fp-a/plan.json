@@ -1,0 +1,47 @@
+{
+ "company": "Amazon",
+ "role": "Senior Financial Analyst, North America Middle Mile FP&A",
+ "variant": "finance-core",
+ "job_url": "https://www.amazon.jobs/en/jobs/10626991/senior-financial-analyst-north-america-middle-mile-fp-a",
+ "edits": [
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Built AI powered dashboards integrating predictive metrics and financial projections, giving leaders weekly insight for funding decisions",
+   "why": "Posting: weekly and monthly reports with actionable insight, AI-driven reporting."
+  },
+  {
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Conducted variance and sensitivity analyses on budget reallocation, tracing the drivers of gaps and turning findings into recommendations for leaders",
+   "why": "Posting: root-cause analysis and investigating variances."
+  },
+  {
+   "old": "Analyzed underperforming initiatives to reallocate funding toward higher-yield opportunities, improving overall capital productivity and driving a 1.5x increase in performance metrics",
+   "new": "Analyzed underperforming initiatives to shift funding toward higher-yield opportunities, improving capital productivity and driving a 1.5x lift in performance metrics",
+   "why": "Posting: quantify the impact of cost and performance initiatives."
+  },
+  {
+   "old": "Worked cross-functionally with finance teams to support monthly P&L forecasting, variance analysis, and closing activities for the ANZ region",
+   "new": "Supported monthly P&L forecasting, variance analysis and close activities with finance teams for the ANZ region",
+   "why": "Posting: own close, planning, forecasting and budgeting cycles."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Amazon Middle Mile Finance Team,",
+  "paragraphs": [
+   "I'm applying for the Senior Financial Analyst role on the North America Middle Mile FP&A team. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. The posting says the team is moving reporting and planning to AI-driven approaches, and that is exactly the mix of finance and tooling I want to work in.",
+   "At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%, built AI-powered dashboards for leaders, and ran variance and sensitivity analyses on budget reallocation. At JPMorgan I benchmarked past budget allocations across marketing channels and found 30% efficiency gains that guided where money went next. Before that, at Thomson Reuters, I supported monthly P&L forecasting, variance analysis and close for the ANZ region.",
+   "That maps to the weekly and monthly reporting, the root-cause work with operations teams and the cost models the role describes. I'd also be glad to help test the new AI tools as the team adopts them. I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) candidate at Fordham Gabelli applying for the Senior Financial Analyst, NA Middle Mile FP&A role at Amazon. At Lenovo my forecasting and scenario models improved capital efficiency by 15% and I built AI-powered dashboards for leaders; at Thomson Reuters I supported monthly P&L forecasting and close. I'd love to hear how the team is using AI in planning. Would you have 15 minutes for a quick chat?"
+}

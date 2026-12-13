@@ -1,0 +1,42 @@
+{
+ "company": "Uber",
+ "role": "Sr Strategic Finance Associate, Deal Desk",
+ "variant": "finance-core",
+ "job_url": "https://www.builtinnyc.com/job/sr-strategic-finance-associate-deal-desk/13214609",
+ "edits": [
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in capital deployment scenarios, quantifying ROI and trade-offs",
+   "why": "Posting: build models and scenarios that make commercial trade-offs clear."
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Built AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "why": "Posting asks for AI fluency in forecasting and finance workflows."
+  },
+  {
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Ran variance and sensitivity analyses on budget reallocation scenarios, testing assumptions and turning results into clear recommendations",
+   "why": "Posting: validate assumptions, test sensitivities, turn analysis into recommendations."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Uber Commercial Finance Team,",
+  "paragraphs": [
+   "I'm applying for the Sr Strategic Finance Associate role on the Deal Modeling team. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. What stood out to me is that the role doesn't stop at the signature: you rebuild the model after launch and check the deal against the original business case. That loop between a model and what actually happened is the part of finance work I like most.",
+   "At JPMorgan I built models to evaluate $10M in budget allocation across marketing channels, quantified ROI by scenario, and benchmarked past allocations to find 30% efficiency gains that guided where money went next. At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%, and ran variance and sensitivity analyses to explain what was driving results to stakeholders. I've also built a DCF, an LBO and a comps model for J.M. Smucker in my MBA coursework.",
+   "I haven't modeled merchant deals yet, but testing assumptions, showing the trade-offs and refreshing the numbers as things change is work I've done. I use AI tools daily in my analysis and would like to help build the AI-first finance team you describe. I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) candidate at Fordham Gabelli applying for the Sr Strategic Finance Associate, Deal Desk role at Uber. At JPMorgan I built models to evaluate $10M in budget allocation and quantify ROI by scenario, and at Lenovo my forecasting and scenario work improved capital efficiency by 15%. I'd love to hear how the Deal Modeling team works with Commercial. Would you have 15 minutes for a quick chat?"
+}

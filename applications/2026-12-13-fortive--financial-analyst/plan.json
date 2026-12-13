@@ -1,0 +1,47 @@
+{
+ "company": "Fortive",
+ "role": "Financial Analyst (FP&A, ASP)",
+ "variant": "finance-core",
+ "job_url": "https://www.builtinnyc.com/job/financial-analyst/13221997",
+ "edits": [
+  {
+   "old": "Worked cross-functionally with finance teams to support monthly P&L forecasting, variance analysis, and closing activities for the ANZ region",
+   "new": "Supported monthly P&L forecasting, variance analysis and close activities with finance teams for the ANZ region",
+   "why": "Posting: monthly forecasting, close materials and variance review."
+  },
+  {
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Conducted variance and sensitivity analyses on budget reallocation, explaining drivers to stakeholders and strengthening budgeting and forecasting",
+   "why": "Posting: investigate routine variances and explain results to business partners."
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Built AI powered dashboards integrating KPI metrics and financial projections to support management reporting and funding decisions",
+   "why": "Posting: KPI reporting and management reporting packages."
+  },
+  {
+   "old": "Technical: Excel, Tableau, Salesforce, Datorama, CRM Systems, SAP, PowerPoint, CRM, Python",
+   "new": "Technical: Excel, SAP, PowerPoint, Tableau, Python, Salesforce, Datorama, CRM Systems, CRM",
+   "why": "Posting prefers Excel and SAP; reordered only."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Fortive FP&A Team,",
+  "paragraphs": [
+   "I'm applying for the Financial Analyst role supporting FP&A for the IT, Legal and Facilities teams at ASP. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. The role is hands-on planning work: opex forecasts, capex inputs from project owners, close packages and variance reviews. That is the kind of finance work I want to do more of.",
+   "At Thomson Reuters I worked with finance teams on monthly P&L forecasting, variance analysis and close for the ANZ region, and handled cash flow analysis over 80%+ of total inflows with 85%+ accuracy in revenue reporting. At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%, and ran variance and sensitivity analyses on budget reallocation that I then explained to stakeholders across teams. I hold an SAP certification and work in Excel every day.",
+   "That maps to supporting the Manager, FP&A through the monthly forecast and close, collecting inputs from business partners, and checking ERP data before it goes into a report. I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) candidate at Fordham Gabelli applying for the Financial Analyst (FP&A) role at Fortive's ASP business. At Thomson Reuters I supported monthly P&L forecasting, variance analysis and close for the ANZ region, and at Lenovo my forecasting and scenario models improved capital efficiency by 15%. I'd love to hear how the team runs the monthly cycle. Would you have 15 minutes for a quick chat?"
+}

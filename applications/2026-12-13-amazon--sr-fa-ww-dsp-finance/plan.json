@@ -1,0 +1,47 @@
+{
+ "company": "Amazon",
+ "role": "Senior Financial Analyst, WW DSP Finance",
+ "variant": "finance-core",
+ "job_url": "https://www.amazon.jobs/en/jobs/10627212/senior-financial-analyst-ww-dsp-finance",
+ "edits": [
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Ran reconciliation and review of revenue records, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Posting centers on close review and monthly reconciliation to plan and GL."
+  },
+  {
+   "old": "Worked cross-functionally with finance teams to support monthly P&L forecasting, variance analysis, and closing activities for the ANZ region",
+   "new": "Supported monthly close, P&L forecasting and variance analysis with finance teams for the ANZ region",
+   "why": "Posting: month-end close review and actuals vs budget."
+  },
+  {
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Conducted variance and sensitivity analyses on budget reallocation, explaining spend drivers to stakeholders and strengthening financial planning",
+   "why": "Posting: report actuals against budget with clear variance narratives."
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Created AI powered dashboards integrating metrics and financial projections, giving leaders one consistent view for funding decisions",
+   "why": "Posting: single source of truth data layer behind reporting, AI-first operating model."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Amazon WW DSP Finance Team,",
+  "paragraphs": [
+   "I'm applying for the Senior Financial Analyst role on the WW DSP Finance Central Team. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. The role is about making sure the numbers everyone else relies on are right before they go out, and doing it with automation first. I like that kind of work.",
+   "At Thomson Reuters I worked in order management, handling cash flow analysis over 80%+ of total inflows, reconciling records at 85%+ accuracy in revenue recognition and reporting, and supporting monthly close, P&L forecasting and variance analysis for the ANZ region. At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%, built AI-powered dashboards, and explained budget variances to stakeholders across teams.",
+   "That maps to the close review, the reconciliations to plan and GL and the budget vs actuals reporting for program leaders. I haven't run a close review at Amazon's scale, but I know the detail it takes and I'd like to learn your playbook. I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) candidate at Fordham Gabelli applying for the Senior Financial Analyst, WW DSP Finance role at Amazon. At Thomson Reuters I reconciled records at 85%+ accuracy and supported monthly close and variance analysis for the ANZ region, and at Lenovo my forecasting models improved capital efficiency by 15%. I'd love to hear how the team is automating close review. Would you have 15 minutes for a quick chat?"
+}
