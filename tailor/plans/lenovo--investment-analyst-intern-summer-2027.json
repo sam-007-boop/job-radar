@@ -1,0 +1,42 @@
+{
+ "company": "Lenovo",
+ "role": "Investment Analyst Intern - Summer 2027",
+ "variant": "finance-core",
+ "job_url": "https://jobs.lenovo.com/en_US/careers/JobDetail/Investment-Analyst-Internship/84762",
+ "edits": [
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Performed peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy: JPMorgan work was marketing-channel budget allocation, not investment diligence."
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Created data-driven pitch materials and AI powered dashboards integrating predictive metrics and financial projections to support funding decisions",
+   "why": "Role covers deal analysis and preparing materials for investment decisions."
+  },
+  {
+   "old": "Finance: Financial Modeling, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Financial Analysis & Research, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "new": "Finance: Financial Modeling, Market Analysis, Investment Research, Corporate Finance, S&P Capital IQ, Bloomberg, Due Diligence, Understanding of Financial Products, Financial Analysis & Research, Data Presentation",
+   "why": "Role covers market research and deal analysis (reordered, nothing added)."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Lenovo Investment Team,",
+  "paragraphs": [
+   "I'm applying for the Investment Analyst Intern role for summer 2027. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and I spent two years at Lenovo as a Senior Business Analyst before business school, after which I worked at JPMorgan Asset Management. I know how Lenovo plans and funds its own work, and I'd like to see the other side of that: how Lenovo decides which outside companies to back.",
+   "At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%, and created pitch materials and dashboards with financial projections that supported funding decisions. At JPMorgan I built models to evaluate $10M in budget allocation across marketing channels and quantified ROI by scenario. In my MBA I valued J.M. Smucker with a DCF, an LBO and trading comps in Capital IQ, and checked the DCF against a sell-side model.",
+   "My valuation work so far has been coursework, so I'd come in with modeling, market research and a good sense of how Lenovo's businesses think about their markets. I'd be glad to support the team's research, deal analysis and fund work. I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) candidate at Fordham Gabelli and a former Lenovo Senior Business Analyst (2022-2024), applying for the Investment Analyst Intern role for summer 2027. At Lenovo my forecasting and scenario models improved capital efficiency by 15%, and in my MBA I built a DCF and LBO for J.M. Smucker. I'd love to hear how the investment team works. Would you have 15 minutes for a quick chat?"
+}

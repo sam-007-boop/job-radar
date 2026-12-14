@@ -1,0 +1,42 @@
+{
+ "company": "Truist Securities",
+ "role": "2027 Investment Banking Summer Associate Program (MBA Internship)",
+ "variant": "finance-core",
+ "job_url": "https://www.tealhq.com/job/investment-banking-summer-associate_7ea1a828a46eac84a0e2729d994123a245647",
+ "edits": [
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Performed peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy: JPMorgan work was marketing-channel budget allocation, not deal diligence."
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Created data-driven pitch materials and dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "why": "Banking summer associates build pitch materials and projections."
+  },
+  {
+   "old": "Finance: Financial Modeling, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Financial Analysis & Research, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "new": "Finance: Financial Modeling, Corporate Finance, S&P Capital IQ, Bloomberg, Market Analysis, Financial Analysis & Research, Investment Research, Due Diligence, Understanding of Financial Products, Data Presentation",
+   "why": "IB program: modeling, valuation and Capital IQ first (reordered, nothing added)."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Truist Securities Investment Banking Team,",
+  "paragraphs": [
+   "I'm applying for the 2027 Investment Banking Summer Associate Program. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. Truist's coverage of Energy and TMT is a big part of why I'm applying: data centers and the power behind them are where I want to build my career, and those groups sit right on that.",
+   "In my MBA I valued J.M. Smucker using a DCF with WACC and sensitivity work matched against a sell-side model, an LBO, and trading comps built in Capital IQ. At Lenovo I built forecasts and scenario models that improved capital efficiency by 15% and created pitch materials and dashboards with financial projections for funding decisions. At Thomson Reuters I managed cash flow analysis covering 80%+ of inflows and cut the cash conversion cycle by 20%.",
+   "I don't have banking experience yet, so the summer is exactly the training I'm looking for, and I'm used to long hours, tight deadlines and getting the numbers right. I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) candidate at Fordham Gabelli applying to Truist Securities' 2027 Investment Banking Summer Associate Program. I've built a DCF, LBO and comps for J.M. Smucker in Capital IQ, and at Lenovo my forecasting models improved capital efficiency by 15%. I'm most interested in Energy and TMT. Would you have 15 minutes for a quick chat about the program?"
+}

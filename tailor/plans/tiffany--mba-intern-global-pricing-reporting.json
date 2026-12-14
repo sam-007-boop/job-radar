@@ -1,0 +1,47 @@
+{
+ "company": "Tiffany & Co.",
+ "role": "MBA Internship - Global Pricing & Product Reporting Analytics",
+ "variant": "data-analytics",
+ "job_url": "https://www.linkedin.com/jobs/view/4499542798/",
+ "edits": [
+  {
+   "old": "Designed and deployed AI-powered analytical dashboards integrating real-time metrics, automating reporting workflows and saving 4+ hours/week",
+   "new": "Designed and deployed analytical dashboards integrating real-time KPIs, automating reporting workflows and saving 4+ hours/week",
+   "why": "Posting: build and maintain KPI dashboards."
+  },
+  {
+   "old": "Synthesized large datasets into executive-level reporting and dashboards, translating complex data into actionable insights for senior leadership on capital allocation and strategic planning",
+   "new": "Synthesized large datasets into executive-level reporting and dashboards, turning complex data into clear insights for senior leadership",
+   "why": "Posting: present findings and handle ad hoc reporting."
+  },
+  {
+   "old": "Conducted variance, sensitivity, and trend analyses on budget reallocation strategies, translating findings into clear stakeholder recommendations across cross-functional teams",
+   "new": "Conducted variance, sensitivity, and trend analyses on budget reallocation, translating findings into clear recommendations for cross-functional teams",
+   "why": "Posting: run analyses with Category Management and Zone leaders."
+  },
+  {
+   "old": "Technical: Excel, Tableau, Salesforce, Datorama, Python, SQL, CRM Systems, ETL Processes, SAP, PowerPoint, CRM, Financial Modeling, JIRA, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Financial Analysis & Research, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "new": "Technical: Excel, Tableau, SQL, Python, ETL Processes, Datorama, Salesforce, CRM Systems, SAP, PowerPoint, CRM, Financial Modeling, JIRA, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Financial Analysis & Research, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "why": "Posting: Power BI or similar BI tool, Excel, data transformation (reordered, nothing added)."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Tiffany & Co. Global Pricing Team,",
+  "paragraphs": [
+   "I'm applying for the MBA Internship in Global Pricing & Product Reporting Analytics. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. Luxury pricing is a topic I've cared about for a while: as an undergraduate I co-authored a published paper on how students in India make luxury goods buying decisions, and this role would let me look at the same question from the brand's side.",
+   "At Lenovo I designed dashboards that pulled in real-time metrics and automated reporting, saving 4+ hours a week, and turned stakeholder requirements into dashboards that improved campaign ROI by 20%. At JPMorgan I built KPI tracking across marketing channels and benchmarked past budget allocations against peers to find 30% efficiency gains, then presented the results to senior leadership.",
+   "Most of my dashboard work is in Tableau and Excel rather than Power BI, and I'm comfortable picking up a new BI tool quickly. I'd like to help the team keep pricing and product reporting clean and useful for Category Management and the Zones. I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) candidate at Fordham Gabelli applying for Tiffany's MBA Internship in Global Pricing & Product Reporting Analytics. At Lenovo I built dashboards that automated reporting and improved campaign ROI by 20%, and I co-authored a paper on luxury buying decisions in India. I'd love to hear how the pricing team works with Category Management. Would you have 15 minutes for a quick chat?"
+}

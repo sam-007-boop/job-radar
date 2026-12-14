@@ -1,0 +1,47 @@
+{
+ "company": "EliseAI",
+ "role": "GTM Strategy and Operations Senior Associate, Housing",
+ "variant": "data-analytics",
+ "job_url": "https://jobs.ashbyhq.com/EliseAI/7ff38370-865b-4c0a-802f-235bd87a74c3",
+ "edits": [
+  {
+   "old": "Conducted variance, sensitivity, and trend analyses on budget reallocation strategies, translating findings into clear stakeholder recommendations across cross-functional teams",
+   "new": "Ran variance, sensitivity, and trend analyses on budget reallocation, turning findings into clear recommendations for cross-functional teams",
+   "why": "Posting: analyze performance to find where we win and influence cross-functionally."
+  },
+  {
+   "old": "Synthesized large datasets into executive-level reporting and dashboards, translating complex data into actionable insights for senior leadership on capital allocation and strategic planning",
+   "new": "Synthesized large datasets into executive-level reporting and dashboards, turning complex data into clear insights for senior leadership on budget allocation and planning",
+   "why": "Posting: build operating rhythms (reporting, forecasting) for the GTM org."
+  },
+  {
+   "old": "Developed cross-platform campaign analytics frameworks to track KPIs, achieving 135% increase in engagements while reducing media spend by up to 83% maintaining a 0.47% CTR",
+   "new": "Built cross-platform campaign analytics frameworks to track KPIs, lifting engagements 135% while cutting media spend by up to 83% at a 0.47% CTR",
+   "why": "Posting: analyze sales performance and conversion to improve outcomes."
+  },
+  {
+   "old": "Technical: Excel, Tableau, Salesforce, Datorama, Python, SQL, CRM Systems, ETL Processes, SAP, PowerPoint, CRM, Financial Modeling, JIRA, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Financial Analysis & Research, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "new": "Technical: Excel, PowerPoint, SQL, Python, Tableau, Salesforce, Datorama, CRM Systems, ETL Processes, SAP, CRM, Financial Modeling, JIRA, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Financial Analysis & Research, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "why": "Posting: strong slide-builder, Excel/Sheets, SQL and scripting valued (reordered, nothing added)."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear EliseAI GTM Strategy & Operations Team,",
+  "paragraphs": [
+   "I'm applying for the GTM Strategy and Operations Senior Associate role on the Housing team. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before that I spent about five years at JPMorgan Asset Management, Lenovo and Thomson Reuters. The part of this role that stands out to me is that it owns outcomes, not just advice: enterprise pricing, sales performance and the forecasting rhythm that keeps a fast-growing GTM team on track.",
+   "At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%, ran variance and trend analyses on budget reallocation, and designed dashboards that automated reporting and saved 4+ hours a week. At JPMorgan I built KPI frameworks for marketing campaigns, analyzed budget allocation across channels, and found 30% efficiency gains by benchmarking past allocations; the reporting went to senior leadership. At Thomson Reuters I worked on order-to-cash and cut the cash conversion cycle by 20%, so I've seen how sales decisions show up in cash.",
+   "My background is in-house analytics and finance rather than a consulting firm, but structuring an unclear problem, getting the data and getting a cross-functional team to act on it is the work I've done for years. I'd like to do that for EliseAI's housing business, in the office every day. I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) candidate at Fordham Gabelli applying for the GTM Strategy and Operations Senior Associate role on EliseAI's Housing team. At Lenovo my forecasting and scenario models improved capital efficiency by 15%, and at JPMorgan I built KPI frameworks and reporting for senior leadership. I'd love to hear what the team's biggest GTM questions are right now. Would you have 15 minutes for a quick chat?"
+}
