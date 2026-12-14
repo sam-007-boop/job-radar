@@ -1,9 +1,6 @@
-# Fresh roles — 2026-12-12 21:14 ET
+# Fresh roles — 2026-12-13 21:08 ET
 
-5 new finance roles posted today or yesterday.
+2 new finance roles posted today or yesterday.
 
-- **JPMorgan Chase** — [Wholesale Credit Risk Strategy Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809740) · Jersey City, NJ, United States · posted 2026-12-11 · IB
-- **JPMorgan Chase** — [Stress Framework Implementation - Wholesale Credit Risk- Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813597) · Plano, TX, United States · posted 2026-12-11 · IB
-- **(see posting)** — [Financial Analyst](https://www.builtinnyc.com/job/financial-analyst/13221997) ·  · posted 2026-12-12 · Mixed · via Built In NYC
-- **(see posting)** — [Sr Strategic Finance Associate, Deal Desk](https://www.builtinnyc.com/job/sr-strategic-finance-associate-deal-desk/13214609) ·  · posted 2026-12-12 · Mixed · via Built In NYC
-- **Columbia University** — [Associate Controller Financial Operations Manhattanville New York United States](https://opportunities.columbia.edu/jobs/associate-controller-financial-operations-manhattanville-new-york-united-states) ·  · posted 2026-12-12 · University (cap-exempt)
+- **EliseAI** — [GTM Strategy and Operations Senior Associate | Housing ](https://jobs.ashbyhq.com/EliseAI/7ff38370-865b-4c0a-802f-235bd87a74c3) · New York City · posted 2026-12-13 · AI x finance
+- **EliseAI** — [GTM Strategy and Operations Associate | Housing ](https://jobs.ashbyhq.com/EliseAI/bec3a7d9-3ee0-4fdf-8918-81f7a36f08b9) · New York City · posted 2026-12-13 · AI x finance
