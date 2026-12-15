@@ -2,45 +2,61 @@
  "company": "Ramp",
  "role": "Associate, GTM Finance",
  "variant": "finance-core",
- "job_url": "https://jobs.ashbyhq.com/ramp/b5bd9c30-4bc3-435e-aec1-43405474d317",
+ "job_url": "https://www.linkedin.com/jobs/view/4493928838/",
  "edits": [
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting: build and own financial and operational models"
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Created AI-powered analytical dashboards integrating predictive metrics and financial projections to support planning and funding decisions",
+   "why": "Posting: KPIs and dashboards to monitor performance"
+  },
+  {
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Ran variance and sensitivity analyses on budget reallocation to improve resource deployment and forecasting",
+   "why": "Posting: planning analyses weighing growth, efficiency and resourcing"
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Posting: how to allocate time and resources; accurate JPMorgan framing"
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Posting: use data to inform resourcing decisions"
+  },
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis and performance data to support senior leadership in budget allocation and planning",
+   "why": "Posting: communicate insights to stakeholders"
+  },
+  {
+   "old": "Streamlined the OTC process with automation, reducing the cash conversion cycle by 20% and enhancing liquidity management",
+   "new": "Streamlined the order-to-cash process with automation, cutting the cash conversion cycle by 20% and improving liquidity",
+   "why": "Posting: build scalable financial and operational processes"
+  },
   {
    "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
    "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
-   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
   },
   {
    "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
    "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
-   "why": "Accuracy fix: a sponsorship deal, not a record label."
-  },
-  {
-   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
-   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
-   "why": "Accuracy fix: this was reconciliation, not diligence."
-  },
-  {
-   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
-   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
-   "why": "Posting leads with building and owning financial and operational models."
-  },
-  {
-   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
-   "new": "Ran variance and sensitivity analyses on budget reallocation to weigh resourcing tradeoffs and guide planning",
-   "why": "Posting: planning analyses evaluating tradeoffs across growth, efficiency and resourcing."
-  },
-  {
-   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
-   "new": "Benchmarked historical marketing-channel budget allocations against peers, identifying 30% efficiency gains to guide reinvestment decisions",
-   "why": "Accuracy fix (JPMorgan was marketing-channel budgets, not diligence); GTM spend allocation is the same muscle."
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
   }
  ],
  "cover_letter": {
   "greeting": "Dear Ramp GTM Finance Team,",
   "paragraphs": [
-   "I'm applying for the Associate, GTM Finance role in New York. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before school I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. What stands out to me is that your GTM Finance team owns how Ramp allocates time and resources, and that's the kind of work I've done and want to keep doing.",
-   "At Lenovo I spent two years as a Senior Business Analyst building forecasts, models and scenario analyses to evaluate capital allocation, which improved capital efficiency by 15%, and I ran variance and sensitivity analyses on budget reallocation to weigh resourcing tradeoffs. At JPMorgan Asset Management I worked on marketing-channel budget allocation, built models to evaluate $10M in spend, and benchmarked past allocations to find 30% efficiency gains.",
-   "Owning models, building KPIs and dashboards, and helping operators decide where the next dollar goes is a close match to that background. I also worked in Thomson Reuters' order-to-cash process, where automation cut the cash conversion cycle by 20%, so I care about processes that scale. I'd welcome the chance to talk."
+   "I'm applying for the Associate, GTM Finance role in New York. I'm finishing an MBA in Finance (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. The role appeals to me because GTM finance is about where to put people and money, and that's the question I've spent most of my career on.",
+   "At Lenovo I built forecasts and scenario models to evaluate capital allocation, improving capital efficiency by 15%, ran variance and sensitivity analysis on budget reallocation, and built AI-powered dashboards for planning. At JPMorgan Asset Management I modeled $10M in marketing-channel budget scenarios and benchmarked past allocations to find 30% in efficiency gains. At Thomson Reuters I helped automate the order-to-cash process, cutting the cash conversion cycle by 20%.",
+   "I haven't worked inside a high-growth startup, and my budget work was in marketing and commercial planning rather than sales capacity. What I'd bring is careful modeling, clear dashboards and a habit of turning analysis into a decision. I'd welcome a conversation."
   ]
- }
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli applying for Ramp's Associate, GTM Finance role. At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%, and at JPMorgan Asset Management I modeled $10M in marketing-channel budget scenarios. Would you have 15 minutes to tell me how the team plans GTM resourcing? Thanks, Sam"
 }
