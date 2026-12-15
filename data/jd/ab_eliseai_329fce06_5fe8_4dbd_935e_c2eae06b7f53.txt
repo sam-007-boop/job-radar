@@ -1,0 +1,122 @@
+EliseAI — Growth Strategy, Senior Associate | Healthcare
+https://jobs.ashbyhq.com/EliseAI/329fce06-5fe8-4dbd-935e-c2eae06b7f53
+
+About EliseAI
+
+At EliseAI, we're improving the industries that matter most: housing and healthcare. Everyone needs a place to live and access to quality healthcare, yet both are often harder to secure than they should be. 
+
+By integrating AI agents deeply into existing workflows, we make them more efficient, reduce costs, and improve the experience for everyone.
+
+ - Housing: We simplify how renters tour apartments, sign leases, submit maintenance requests, and stay connected with their property team—bringing everything they need for their home into one place.
+
+ - Healthcare: We make it easy to schedule appointments, complete intake forms, and we help patients communicate with providers, so everyone can focus on health instead of paperwork.
+
+With EliseAI, organizations reduce manual work, improve accessibility, and deliver a seamless experience across essential services. We recently raised a $350 million https://eliseai.com/blog/intelligence-is-getting-cheaper-life-should-too funding round at a $4 billion valuation led by Andreessen Horowitz (a16z) and Bessemer Venture Partners to accelerate this mission.
+
+Learn more about our Engineering, Product, and Research teams and how we build at EliseAI here https://eliseai.com/engineering.
+
+The Growth Strategy Team
+
+The Healthcare Growth Strategy team is responsible for defining how Healthcare Elise AI products are positioned, understood, and valued in the market. We own the positioning and identity of the platform and every product within it, and we design and execute the highest-leverage growth initiatives that drive the company forward and generate pipeline.
+
+Growth Strategy operates as a startup within a startup-run with the intensity and ownership of a founding team, but with the capital, market access, and product depth of a well-funded Series E. The mandate is zero to one: take products and platform capabilities from undefined to sharply positioned, then drive execution against that positioning across every surface that touches the market. Deep cross-functional involvement (Product, Sales, Engineering, Leadership) and founder-level ownership from day one.
+
+Roles on this team sit at the intersection that defines the best people at EliseAI: strategic thinking and deep context awareness, combined with technical ability and full ownership of execution. You will be expected to move fluidly between crafting a product narrative and building the automated systems that deliver it at scale-between shaping a go-to-market strategy and getting your hands into the data, tooling, and infrastructure to make it real.
+
+About The Role
+
+As a Senior Associate on the Growth Strategy team, you’ll own high-impact projects end-to-end-taking products and capabilities from undefined to sharply positioned, then building and executing the go-to-market programs that turn that positioning into pipeline and revenue.
+
+In a given week, you might develop the positioning and messaging for a product capability, architect an automated customer engagement program, build the enablement materials for a major launch, and dig into performance data to sharpen our approach. You’ll operate with a high degree of direction and support on strategic priorities, but you’ll be expected to own the execution fully-from strategy through delivery, including the technical build where needed.
+
+This role is ideal for someone with a strategy, consulting, or operational background who wants to apply that rigor to problems that directly determine how an AI company grows-and who is excited to get into the technical details of building the systems, not just defining the strategy.
+
+Key Responsibilities
+
+Growth Strategy & Demand Generation
+
+ - Execute Healthcare growth strategy across inbound, outbound, content, events, partnerships, and product launches, driving pipeline generation and customer acquisition
+
+ - Establish growth measurement frameworks, attribution models, and performance KPIs that inform investment decisions and optimize ROI
+
+ - Build scalable systems for lead generation, qualification, conversion, and lifecycle engagement in partnership with Marketing Operations
+
+Content, Events & Market Presence
+
+ - Support content creation and thought leadership, translating customer insights, product innovation, and market trends into programs that strengthen awareness and generate demand
+
+ - Execute conference and event strategy, including sponsorships, speaking opportunities, executive visibility, and post-event pipeline generation
+
+ - Develop repeatable content and event playbooks that drive measurable business impact and strengthen market position
+
+Sales Enablement & Go-to-Market Execution
+
+ - Support sales enablement strategy, ensuring teams have the positioning, messaging, collateral, training, and competitive intelligence needed to effectively sell the platform and new products
+
+ - Drive go-to-market strategy for major launches and initiatives, aligning Product, Marketing, Sales, and Customer Success around successful execution
+
+ - Continuously improve buyer journey messaging, sales processes, and enablement programs to increase conversion and sales efficiency
+
+Positioning, Insights & Strategic Leadership
+
+ - Help define healthcare product and platform positioning, ensuring EliseAI is differentiated, understood, and valued by the market
+
+ - Build feedback loops from customer conversations, win/loss analysis, performance data, and market dynamics to inform growth strategy and product direction
+
+ - Serve as a strategic partner to leadership on growth priorities, market expansion, investment decisions, and customer value creation
+
+Requirements
+
+We’re looking for intensely driven founder-minded people who combine analytical rigor, technical fluency, and executional intensity. You likely:
+
+ - Have 2-4 years of experience in management consulting, investment banking, strategy & operations, growth, or a generalist role at a high-growth startup
+
+ - Are biased toward action and comfortable making decisions with imperfect information
+
+ - Can structure ambiguous problems into clear plans and execute them independently
+
+ - Communicate with precision-whether you’re writing a product narrative, building a deck, or presenting to executives
+
+ - Are equally comfortable with strategic thinking and technical execution-you want to define the strategy and build the system that delivers it
+
+ - Naturally build relationships across functions and can influence without authority
+
+ - Willingness to work in person at our office 5 days a week
+
+Why Join
+
+Growth and impact. It’s not often that you can get in on the ground floor of a funded startup that’s scaling so fast. That means that instead of following a playbook, you’ll be writing it. Every single day you will be challenged to identify how we can scale and execute on it. You’ll learn what works when you succeed and what doesn’t when you fail. Either way, the rest of the team will be here to support you.
+
+Benefits
+
+In addition to the growth and impact you’ll have at EliseAI, we offer competitive salaries along with the following benefits:
+
+ - Equity in the company
+
+ - Medical, Dental and Vision premiums covered at 100%
+
+ - Fully paid parental leave
+
+ - Commuter benefits
+
+ - 401k benefits
+
+ - Fitness & home services stipend to cover part of your expenses so you can focus on what matters
+
+ - A collaborative in-office environment with an open floor plan, fully stocked kitchen, and all meals covered in the office
+
+ - Unlimited vacation and paid holidays
+
+ - We’ll cover relocation packages and make the move exciting, not painful!
+
+Job Compensation Range
+
+The salary range for this role is $130,000 - $180,000. EliseAI offers a competitive total rewards package which includes base salary, equity, and a comprehensive benefits & perks package. Exact compensation is determined based on a number of factors including experience, skill level, location and qualifications which are assessed during the interview process. Additional details about total compensation and benefits will be provided by our Recruiting Team during the hiring process.
+
+EliseAI provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any kind without regard to race, color, religion, age, sex, national origin, disability status, genetic information, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by applicable federal, state, or local law.
+
+Employment with EliseAI is on an “at-will” basis, meaning that either the employee or the company may terminate the employment relationship at any time, with or without cause or notice, subject to applicable law.
+
+Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. We will also consider qualified applicants in accordance with the Austin Fair Chance Hiring Ordinance.
+
+If you need assistance or a reasonable accommodation during the application or recruiting process due to a disability, please contact us at interview.accommodations@meetelise.com.

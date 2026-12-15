@@ -1,0 +1,41 @@
+Amazon (incl. AWS data-center finance) — Senior Financial Analyst, AWS Data Center Operations Finance, Data Center Operations Finance
+https://www.amazon.jobs/en/jobs/10628616/senior-financial-analyst-aws-data-center-operations-finance-data-center-operations-finance
+
+AWS Data Center Operations Finance supports the teams that run and maintain AWS data centers across the U.S. We provide financial planning, analysis and controllership so our partners can deliver reliable, secure cloud infrastructure at the lowest possible cost for customers.
+
+We are looking for a Senior Financial Analyst to own planning, forecasting and analysis for an assigned portfolio of data center operating expenses, such as maintenance, repairs, spares, fuel and contracted services. You will build bottoms-up models that connect what operations needs to do with what it should cost. To do that, you'll turn maintenance schedules, equipment needs and vendor services into clear, well-supported forecasts.
+
+You will work closely with Data Center Operations, Engineering, Procurement and Accounting. This role needs strong modeling skills and real curiosity about how operations work. You will need to build trust with partners and still be willing to challenge their assumptions. Success means a better forecast, earlier visibility into changes, and actionable insight for leaders into what drives spending and where it can improve.
+
+Key job responsibilities
+- Build and own bottoms-up forecasts for your expense portfolio, tied to the operational work behind the spend. Test assumptions against history and document them clearly.
+- Partner with operations teams to understand what work is coming and when, and turn it into repeatable models. Challenge proposed spending when the scope, timing or pricing doesn't hold up.
+- Own the annual operating plan, forecasts and monthly outlooks for your portfolio. Provide inputs and commentary to the finance teams that consolidate and report to leadership.
+- Explain variances to budget and forecast, separate timing from real cost changes, and update the outlook. Support month-end close and controls with Accounting, including accruals, GL coding and spend corrections.
+- Serve as the finance point of contact for your portfolio, reviewing purchase requests against plan and guiding requesters through procurement questions.
+- Identify risks and opportunities to the forecast early, size them, and drive mitigation before they show up as surprises in the actuals.
+- Partner with Operations and Procurement to find cost savings, set clear baselines and track what is actually realized.
+- Simplify and automate recurring reporting, including with AI tools, and communicate findings to leaders with a clear recommendation.
+
+A day in the life
+You might start the morning with a site operations lead, walking through next quarter's maintenance schedule and what it means for contracted services spend. Later you might trace why a site's spares accrual moved, then review a batch of purchase requests against plan. You might finish by building a short bridge for a leadership review. Data centers never stop, so the work moves fast. The job is to keep the numbers grounded in real operational activity so leaders can make good decisions.
+
+- Bachelor's degree in business, finance, accounting, tax, economics, or a related analytical field
+- 3+ years of finance, accounting, or related analytical field experience
+- 3+ years of dissecting financial data and identifying patterns that support business strategy experience
+- 3+ years of contributing to cross-functional initiatives that drive financial performance and strategy experience
+- 3+ years of creating process improvements with automation and analysis experience
+- Experience with advanced use of SQL for data mining and business intelligence
+
+- Experience in financial modeling
+- Experience in forecasting, budgeting, variance analysis, and interpreting financial results
+- Experience using financial models, KPIs, and data analysis to inform business decisions with proven business impact (e.g., financial savings, operational improvements, or customer benefits), or experience using financial models, KPIs, and data analysis to support business decisions
+- Experience planning or analyzing operating expenses such as maintenance, repairs, spares, fuel, or contracted services in data centers, infrastructure, manufacturing, logistics, or another asset-intensive environment
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
+
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+ The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . 
+
+USA, VA, Herndon - 66,900.00 - 117,100.00 USD annually

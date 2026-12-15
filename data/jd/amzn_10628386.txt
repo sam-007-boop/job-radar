@@ -1,0 +1,38 @@
+Amazon (incl. AWS data-center finance) — Finance Manager, AMXL FP&A, AMXL FP&A
+https://www.amazon.jobs/en/jobs/10628386/finance-manager-amxl-fp-a-amxl-fp-a
+
+Amazon Extra Large (AMXL) seeks a Finance Manager for North American AMXL Financial Planning and Analysis (FP&A) team. In this role, you will have the opportunity to change the way the finance organization at Amazon works. The successful candidate will lead company-wide finance transformation projects that change how Amazon consumes, stores, organizes, allocates, and analyzes financial data. This individual will lead the development and implementation of initiatives underlying the financial integrity of our external and internal reporting, including business and segment allocations and reporting infrastructure. Your job is to challenge the status quo – to think differently about how finance supports the business and how to grow the company. You will you work closely with business finance teams across AMXL to identify paint points in financial processes, such as in allocations and reporting, in order build recommendations and programs that will improve the efficiency and effectiveness of the finance organization. This person will need to understand business unit financials and anticipate the impact of finance transformation projects on other teams and processes. This role has exposure to the Operations VP and Directors for AMXL, the Finance VP and Director of Operations Finance, and will report to Senior Finance Manager owning NA AMXL FP&A Finance.
+
+As a Finance Manager, you are accountable for the integrity of financial reporting for AMXL, story-telling of the financials, and for delivering valuable insights that impact business results. You are able to effectively articulate insights to leadership and the impact to each specific business. You assess risk to financial systems and reporting. You lead the development of strategic financial analyses and models to solve complex challenges facing the business and bring a global perspective to your work and teach others how to identify global impacts. You are exceptional in deep dive, deliver results and are right a lot and demonstrate high judgment in decisions that have financial, business, operational, or customer impacts often in high-pressure situations with deadlines.
+
+Key job responsibilities
+• Prepare and review financial and operational performance on a weekly/monthly basis with business team and senior management including performing ad-hoc audits of the financial metrics used for data accuracy and writing commentaries for VP level leadership.
+• Develop predictive cost models, operational planning, financial and business forecasting using large-scale statistical and data mining tools, SQL, MS Access, Essbase, Cognos, and Excel spreadsheet modeling, and enforcing of financial controllership on operational activities for AMXL business;
+• Present ad hoc business analysis requiring detailed modeling to offer recommendations and drive the decision-making of senior leadership;
+• Working across various AMXL business and finance functions and across geographies to provide a clear understanding of the inputs driving the AMXL decision making;
+• Controllership over the tools and systems created by the AMXL team and drive continuous improvement and standardization of financial reporting processes including HC;
+• Drive adoption of automated reporting tools and perform deep-dive analyses in conjunction with the business team to understand variances to the operating plan
+
+About the team
+AMXL provides a unique opportunity to gain true end-to-end exposure of a P&L, and have direct involvement in improving business decision-making with close partnership with business owners. You'll be technically astute (intermediate SQL required), and curious to learn and share knowledge across both finance and non-finance partners. The role coordinates initiatives that span multiple organizations and stakeholders with high visibility to senior leadership. Experience in this team opens up several career opportunities across Amazon and access to making an impact to the broader end-to-end operational vertical.
+
+- 5+ years of finance, accounting, or related analytical field experience
+- Bachelor's degree in business, finance, accounting, tax, economics, or a related analytical field
+
+- 6+ years of identifying incomplete or inaccurate data, identifying the root cause and creating/implementing an escalation plan experience
+- 6+ years of solving complex business challenges by delivering accurate and timely financial models, analysis, and recommendations that have a proven impact on business (e.g., financial savings, operational improvements, or customer benefits) experience
+- MBA, or CPA
+- Knowledge of SQL/ETL
+- Experience working with large-scale data mining and reporting tools (examples: SQL, MS Access, Essbase, Cognos) and other financial systems (examples: Oracle, SAP, Lawson, JD Edwards)
+- Experience delivering forecasting, budgeting, and variance analysis, and data interpretation of results
+- Can meet export control requirements by being a U.S. citizen or national, U.S. permanent resident (i.e., current Green Card holder), or lawfully admitted into the U.S. as a refugee or granted asylum
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
+
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+ The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . 
+
+USA, TN, Nashville - 85,900.00 - 146,900.00 USD annually
+USA, TX, Irving - 95,400.00 - 163,200.00 USD annually
+USA, WA, Bellevue - 95,400.00 - 163,200.00 USD annually
