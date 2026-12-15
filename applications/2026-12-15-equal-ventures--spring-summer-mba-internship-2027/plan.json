@@ -1,0 +1,62 @@
+{
+ "company": "Equal Ventures",
+ "role": "Spring/Summer MBA Internships (2027)",
+ "variant": "project-finance-solar",
+ "job_url": "https://nextplay.so/companies/equal-ventures",
+ "edits": [
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis, sector trends, and performance data to support senior leadership in budget allocation and planning",
+   "why": "Past Equal internships centre on research deep-dives and written analysis; accurate JPMorgan framing."
+  },
+  {
+   "old": "Analyzed senior debt, sustainability-linked loan, and green loan + ABS structures to assess financing alternatives, tax incentive impacts, and downside sensitivities.",
+   "new": "Analyzed senior debt, sustainability-linked loan, and green loan + ABS structures, comparing financing options, tax incentive effects, and downside cases.",
+   "why": "Climate is one of Equal's sectors; plainer wording of the same solar project."
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Created AI-powered analytical dashboards integrating predictive metrics and financial projections to support planning and funding decisions",
+   "why": "Equal's past MBA postings list AI tools for research or automation as a plus."
+  },
+  {
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Ran variance and sensitivity analyses on budget reallocation, testing assumptions and explaining drivers to strengthen planning",
+   "why": "Thesis work needs testing assumptions."
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budget allocation."
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Benchmarked historical marketing-channel budget allocations against peers, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets, not diligence."
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Accuracy fix: this was reconciliation, not diligence."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Equal Ventures Team,",
+  "paragraphs": [
+   "I'm applying for the 2027 Spring/Summer MBA internship. I'm an MBA Finance (STEM) candidate at Fordham Gabelli in New York, and before school I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. Equal's focus on climate, insurance, retail and supply chain appeals to me because these are industries where you have to understand how the business runs before a startup's pitch makes sense.",
+   "Climate is where I've gone deepest. In an MBA project I built project and portfolio models for a 6-project, 35.4 MW Illinois solar portfolio, compared financing structures, and recommended a phased approach that reduced sponsor equity by $11.1M and moved levered IRR from 8.58% to 9.79%. On the operating side, I built forecasts and scenario models at Lenovo that improved capital efficiency by 15%, and at Thomson Reuters I worked inside order-to-cash, where I helped cut the cash conversion cycle by 20%.",
+   "I haven't worked in venture. What I'd bring is careful research, models that show which assumptions matter, and a few years inside large companies, which are the customers many startups need to win. I'm based in New York and would be glad to work from your office. I'd welcome a conversation about the themes you're looking at this spring."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) candidate at Fordham Gabelli applying for Equal's 2027 Spring/Summer MBA internship. For an MBA project I modeled a 6-project, 35.4 MW solar portfolio and compared its financing options, and before school I worked in forecasting at Lenovo and order-to-cash at Thomson Reuters. I'd love to hear which climate or supply chain themes the team is researching. Would you have 15 minutes for a quick chat? Thanks, Sam"
+}

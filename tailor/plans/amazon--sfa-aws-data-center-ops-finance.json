@@ -1,0 +1,67 @@
+{
+ "company": "Amazon",
+ "role": "Senior Financial Analyst, AWS Data Center Operations Finance",
+ "variant": "finance-core",
+ "job_url": "https://www.amazon.jobs/en/jobs/10628616/senior-financial-analyst-aws-data-center-operations-finance-data-center-operations-finance",
+ "edits": [
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting: build and own bottoms-up forecasts and test assumptions."
+  },
+  {
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Ran variance and sensitivity analyses on budget reallocation, explaining cost drivers and strengthening budgets and forecasts",
+   "why": "Posting: explain variances to budget and forecast."
+  },
+  {
+   "old": "Worked cross-functionally with finance teams to support monthly P&L forecasting, variance analysis, and closing activities for the ANZ region",
+   "new": "Supported monthly P&L forecasting, variance analysis, and month-end close with finance teams for the ANZ region",
+   "why": "Posting: support month-end close and controls with Accounting."
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Created AI-powered dashboards integrating predictive metrics and financial projections to support planning and funding decisions",
+   "why": "Posting: simplify and automate recurring reporting, including with AI tools."
+  },
+  {
+   "old": "Streamlined the OTC process with automation, reducing the cash conversion cycle by 20% and enhancing liquidity management",
+   "new": "Streamlined the order-to-cash process with automation, reducing the cash conversion cycle by 20% and improving liquidity",
+   "why": "Posting: process improvements with automation."
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budget allocation."
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Benchmarked historical marketing-channel budget allocations against peers, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets, not diligence."
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Accuracy fix: this was reconciliation, not diligence."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear AWS Data Center Operations Finance Team,",
+  "paragraphs": [
+   "I'm applying for the Senior Financial Analyst role in AWS Data Center Operations Finance. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before school I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. I'm focused on the finance side of data centers and energy, and this role sits where I want to learn: tying maintenance, spares, fuel and contracted services to what they should cost.",
+   "At Lenovo I built forecasts and scenario models that improved capital efficiency by 15% and ran variance and sensitivity analyses on budget reallocation, explaining the drivers to stakeholders. At Thomson Reuters I supported monthly P&L forecasting, variance analysis and close for the ANZ region, and helped streamline order-to-cash with automation, cutting the cash conversion cycle by 20%.",
+   "I haven't managed data center operating expenses before, so I'd start on the operations side: what work is coming, when, and why it costs what it does. From there I'd build a forecast that can be checked against history and be ready to ask when scope or pricing doesn't add up. I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) candidate at Fordham Gabelli applying for the Senior Financial Analyst role in AWS Data Center Operations Finance. At Lenovo my forecasting and scenario models improved capital efficiency by 15%, and at Thomson Reuters I supported monthly forecasting, variance analysis and close. I'd love to hear how the team ties maintenance schedules to its forecasts. Would you have 15 minutes for a quick chat? Thanks, Sam"
+}
