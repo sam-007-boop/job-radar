@@ -1,0 +1,72 @@
+CoreWeave — Senior Financial Analyst, Infrastructure
+https://coreweave.com/careers/job?4736347006&board=coreweave&gh_jid=4736347006
+
+CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines superior infrastructure performance with deep technical expertise to accelerate breakthroughs and turn compute into capability. Founded in 2017, CoreWeave became a publicly traded company (Nasdaq: CRWV) in March 2025. Learn more at  www.coreweave.com . 
+
+ About the Team 
+ The Supply Chain Finance team serves as a key strategic partner to the Supply Chain organization, shaping capital allocation decisions across the full lifecycle of our server infrastructure. The team provides financial insight and decision support for investments in GPUs, CPUs, storage and networking hardware, as well as the associated logistics, warranties and circularity programs. By connecting supply-chain strategy with financial outcomes, the team helps leaders balance capacity, cost, speed, risk and return ensuring capital is deployed efficiently while supporting the company’s growth and infrastructure needs.  
+ About the Role 
+ As a Senior Financial Analyst, Network Hardware Finance, you will be the finance partner for CoreWeave's networking hardware portfolio, including switches, optics and transceivers, cabling, and the related infrastructure that connects our GPU clusters. You will own the forecast and capital plan for network hardware, build the models that tie network spend to GPU deployments and data center builds, and partner closely with Supply Chain, Network Engineering, and Capacity Planning to make sure we buy the right hardware at the right time and cost. This is a hands-on role for someone who loves digging into the details, building strong models, and turning data into clear recommendations. 
+ Key Responsibilities: 
+
+ Capex Planning and Forecasting: Own the end-to-end capital forecast for network hardware, including switches, optics, transceivers, and cabling, across data center builds, expansions, and refreshes. 
+ Financial Modeling: Build and maintain driver-based models that connect network hardware requirements to GPU cluster deployments, network architecture, and site timing. 
+ Hardware Costing: Partner with Supply Chain and Network Engineering on bill of materials (BOM) costing, unit cost tracking, and rate card inputs for new network designs. 
+ Supply Chain Finance: Align capital commitments with delivery schedules, lead times, and vendor terms. Track supplier pricing, market trends, and cost volatility to inform the forecast. 
+ Budget and Variance Analysis: Drive monthly and quarterly forecast, budget, and actuals reviews for network hardware, and tie variances back to real business drivers. 
+ Cost Optimization: Identify savings opportunities across vendors, designs, and inventory, and support working capital decisions on deposits, payment terms, and inventory levels. 
+ Reporting and Insights: Prepare clear reporting and dashboards for finance and supply chain leadership, including S&OP, long-range plan, and capital approval materials. 
+ Process and Data: Improve data quality, SKU mapping, and forecasting processes so network hardware spend is accurate, consistent, and easy to analyze. 
+
+ Qualifications:  
+ Bachelor's degree in Finance, Accounting, Economics, Business or a related field 3–5+ years of experience in FP&A, corporate finance, or supply chain finance, preferably in a capital-intensive industry (e.g. hyperscale, cloud infrastructure, hardware, manufacturing). Experience supporting capital planning, hardware costing, or supply chain finance for networking hardware or other physical goods. Strong financial modeling skills; advanced Excel required. Experience working with large data sets and tools such as SQL, Tableau, or NetSuite. Demonstrated ability to work cross-functionally and influence stakeholders in a fast-paced environment. Excellent communication, organization, and problem-solving skills. Ability to operate effectively in a fast-growing, ambiguous and highly matrixed environment. 
+ Preferred Skills: 
+ MBA, CPA, CMA, or progress toward one. Cloud, data center, semiconductor, hardware or AI-compute experience. Familiarity with networking hardware (e.g. switches, optics, InfiniBand and Ethernet fabrics) and the vendor landscape. Vendor economics, contract evaluation and strategic sourcing. Experience with planning tools (e.g. Abacum, Anaplan, Adaptive). Experience using automation and AI tools to speed up analysis and reporting. 
+ Wondering if you’re a good fit? We believe in investing in our people, and value candidates who can bring their own diversified experiences to our teams – even if you aren't a 100% skill or experience match. Here are a few qualities we’ve found compatible with our team. If some of this describes you, we’d love to talk.  
+
+ You thrive on turning operational complexity, partial processes, and messy data into clear, well-controlled financial frameworks. 
+ You are energized by being embedded directly with Supply Chain and Engineering teams to understand how hardware actually gets planned, bought, and deployed. 
+ You are detail oriented and take pride in building models and numbers that leaders can trust. 
+ You are curious, learn fast, and are comfortable working through ambiguity. 
+ You translate complex financial topics into practical terms to influence and align with cross-functional business partners. 
+
+ Why CoreWeave? 
+ At CoreWeave, we work hard, have fun, and move fast!  We’re in an exciting stage of hyper-growth that you will not want to miss out on. We’re not afraid of a little chaos, and we’re constantly learning. Our team cares deeply about how we build our product and how we work together, which is represented through our core values:  
+
+ Be Curious at Your Core 
+ Act Like an Owner 
+ Empower Employees 
+ Deliver Best-in-Class Client Experiences 
+ Achieve More Together 
+
+ We support and encourage an entrepreneurial outlook and independent thinking. We foster an environment that encourages collaboration and enables the development of innovative solutions to complex problems. As we get set for takeoff, the organization's growth opportunities are constantly expanding. You will be surrounded by some of the best talent in the industry, who will want to learn from you, too. Come join us!   
+ The base salary range for this role is $108,000 to $143,000. The starting salary will be determined by job-related knowledge, skills, experience, and the market location. We strive for both market alignment and internal equity when determining compensation. In addition to base salary, our total rewards package includes a discretionary bonus, equity awards, and a comprehensive benefits program (all based on eligibility). 
+
+   What We Offer 
+ In addition to a competitive salary, we offer a variety of benefits to support your needs. The benefits below reflect our US-based offerings for full-time employees; for roles in other locations, benefits vary and are shared during the hiring process. These include: 
+
+ Medical, dental, and vision insurance - 100% paid for by CoreWeave 
+ Company-paid Life Insurance  
+ Voluntary supplemental life insurance  
+ Short and long-term disability insurance  
+ Flexible Spending Account 
+ Health Savings Account 
+ Tuition Reimbursement  
+ Ability to Participate in Employee Stock Purchase Program (ESPP) 
+ Mental Wellness Benefits through Spring Health  
+ Family-Forming support provided by Carrot 
+ Paid Parental Leave  
+ Flexible, full-service childcare support with Kinside 
+ 401(k) with a generous employer match 
+ Flexible PTO 
+ Catered lunch each day in our office and data center locations 
+ A casual work environment 
+ A work culture focused on innovative disruption 
+
+ California Applicants 
+ California Consumer Privacy Act  
+ Equal Opportunity & Accommodations 
+ CoreWeave is an equal opportunity employer, committed to fostering an inclusive and supportive workplace. All qualified applicants and candidates will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information. 
+ As part of this commitment and consistent with the Americans with Disabilities Act (ADA) , CoreWeave will ensure that qualified applicants and candidates with disabilities are provided reasonable accommodations for the hiring process, unless such accommodation would cause an undue hardship. If reasonable accommodation is needed, please contact: careers@coreweave.com . 
+ Export Control Compliance 
+ This position requires access to technology and/or source code subject to U.S. export control laws. Any such access will be provided only in compliance with applicable U.S. export control requirements. As part of the recruitment process, CoreWeave may request limited information reasonably necessary to assess applicable export-control requirements.

@@ -1,0 +1,96 @@
+Galaxy Digital (data centers) — Technical Operations Manager (Data Centers)
+https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6293761004
+
+Who We Are: 
+ Galaxy Digital Inc. (Nasdaq: GLXY) is a global leader in digital assets and data center infrastructure, growing the economy that runs on code. Galaxy delivers the onchain infrastructure that connects institutions to digital assets, including trading, advisory, asset management, staking, self-custody, and tokenization. Galaxy also develops and operates data center infrastructure to power AI and HPC workloads. Anchored by its Helios campus in Texas, Galaxy is building a multi-gigawatt pipeline of more than 5.7 GW of potential capacity, positioning it among the largest and fastest-growing data center developers in North America. 
+ The Company is headquartered in New York City, with offices across North America, Europe, the Middle East, and Asia. 
+ Additional information about Galaxy's businesses and products is available on www.galaxy.com . 
+ What We Value: 
+ We are a diverse team of free thinkers, and fast movers united to help investors and creators energize the global economy. We are looking for individuals who thrive in a culture of builders and overachievers and embrace high performance, transparent feedback, and a mission-first approach. Our culture shapes our way of working and gets us where we want to be. 
+
+ Seek Excellence. 
+ Be Selective To Be Effective. 
+ Be Highly Aligned, Loosely Coupled. 
+ Disagree Transparently. 
+ Encourage Independent Decision-Making. 
+ Build Dream Teams. 
+ Who You Are: 
+ The Technical Operations Manager (TOM) serves as Galaxy's primary quality assurance and quality control authority over third-party data center (3PDC) operators across assigned campuses. This role is the frontline owner of the 3PDC relationship, accountable for ensuring operators meet Galaxy's standards for safety, reliability, and operational excellence - and that Galaxy's interests are protected at every level of the engagement. The TOM leads a small, high-impact team responsible for MOP/SOP governance, SOW and budget oversight, KPI and SLA performance management, and critical event escalation. Working in close coordination with the Technical Program Manager through commissioning and turnover, the TOM assumes full operational oversight authority post-turnover and serves as the long-term steward of site health and operator performance. Where a tenant operates their own 3PDC, the TOM serves as Galaxy's bridge to that relationship, ensuring alignment and accountability flow in both directions. 
+ What You’ll Do: 
+ 3PDC Operator & Tenant Relationship Management 
+
+ Serve as Galaxy's primary point of contact and accountability owner for 3PDC operators across assigned sites 
+ Where applicable, act as the primary liaison between Galaxy and tenants who engage their own 3PDC operators, ensuring Galaxy's standards and interests are represented throughout 
+ Maintain structured engagement with operators and tenants to ensure alignment on priorities, performance, and emerging issues 
+ Protect Galaxy's contractual interests by ensuring operators adhere to agreed scopes, standards, and obligations 
+ Coordinate with the Technical Program Manager through commissioning and turnover to ensure a clean handoff to steady-state operations 
+ Maintain clear separation between governance and execution, ensuring Galaxy does not assume operator responsibilities while holding the operator fully accountable for performance. 
+
+ . QA/QC Oversight & Governance 
+
+ Own the review and approval of MOPs, SOPs, and EOPs executed by 3PDC operators on Galaxy campuses 
+ Ensure procedures reflect current site configuration, applicable standards, and Galaxy's operating model 
+ Establish and enforce a change management and document control process for all operational procedures 
+ Partner with Galaxy's internal Operations Compliance team to conduct regular operational audits of 3PDC sites - driving the audit process and outcomes while leveraging internal compliance resources for execution 
+ Identify gaps and hold operators accountable to corrective action plans through to resolution 
+
+ KPI, SLA & Site Health Management 
+
+ Define, track, and report on KPIs and SLAs covering operational performance, safety, reliability, and compliance for each 3PDC operator 
+ Maintain site health scorecards that provide visibility into operator performance and overall campus health 
+ Identify leading indicators of operational risk and escalate proactively 
+ Lead recurring operator performance reviews with documented outcomes and improvement commitments 
+
+ Critical Event Escalation & Response 
+
+ Serve as Galaxy's point of escalation during critical operational events, abnormal conditions, and emergencies at 3PDC-operated sites 
+ Ensure operators follow established EOPs and that Galaxy leadership is appropriately informed and engaged 
+ Participate in post-incident reviews and root cause analyses; ensure corrective actions are reflected in updated procedures and operator requirements 
+
+ SOW Execution & Budget Management 
+
+ Own the campus-level operational budget in partnership with Finance and the VP of Operational Readiness 
+ Review and validate SOW deliverables submitted by 3PDC operators, ensuring work performed aligns with contracted scope and quality expectations 
+ Identify scope gaps, change orders, and cost risks; escalate appropriately and manage to resolution 
+ Track budget performance against plan and provide regular variance reporting to leadership 
+
+ Team Leadership & Development 
+
+ Lead, mentor, and develop a small team of operations professionals 
+ Establish clear roles, responsibilities, and performance expectations within the team 
+ Foster a culture of accountability, technical rigor, and continuous improvement 
+ Partner with the Director of Training & Development to ensure team qualifications remain current and aligned to Galaxy standards 
+
+   What We’re Looking For: 
+
+ 8+ years of experience in data center operations, critical facilities, or mission-critical environments 
+ Demonstrated experience managing third-party operators, contractors, or service providers in a technical environment 
+ Strong technical foundation in electrical and mechanical systems common to data center environments 
+ Experience reviewing and governing MOPs, SOPs, and EOPs 
+ Proven ability to manage budgets, SOW execution, and vendor accountability 
+ Strong communication and relationship management skills with the ability to influence across organizational boundaries 
+
+   Bonus Points: 
+
+ Prior experience in hyperscale or large-scale data center environments 
+ Familiarity with OSHA, NFPA, NETA, and relevant IEC/IEEE standards 
+ Experience developing or managing KPI/SLA frameworks for operational performance 
+ Background in quality assurance, auditing, or compliance programs within critical infrastructure 
+ Military, utility, or industrial operations background 
+
+ What We Offer (US): 
+
+ Competitive base salary and discretionary bonus 
+ Paid Time Off 
+ Company paid Holidays (14) 
+ Company-paid health and protective benefits for employees, partners, and other dependents 
+ 3% 401(k) company contribution 
+ Generous paid Parental Leave 
+ Free coaching and counseling sessions through Headspace 
+ Free breakfast and lunch daily 
+ Smart, entrepreneurial, and fun colleagues 
+ Employee Resource Groups 
+
+ *Benefits may vary depending on location. 
+ Apply now and join us as we grow the economy that runs on code. Galaxy respects diversity and seeks to provide equal employment opportunities to all employees and job applicants for employment without regard to actual or perceived age, race, color, creed, religion, sex or gender (including pregnancy, childbirth, lactation and related medical conditions), gender identity or gender expression (including transgender status), sexual orientation, marital or partnership or caregiver status, ancestry, national origin, citizenship status, disability, military or veteran status, protected medical condition as defined by applicable state or local law, genetic information or predisposing genetic characteristic, or other characteristic protected by applicable federal, state, or local laws and ordinances. 
+ We will endeavor to make a reasonable accommodation to the known limitations of a qualified applicant with a disability unless the accommodation would impose an undue hardship on the operation of our business. If you believe you require such assistance to complete the application process or to participate in an interview, please contact careers@galaxy.com.
