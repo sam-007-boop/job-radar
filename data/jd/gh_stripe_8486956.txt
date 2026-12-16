@@ -1,0 +1,42 @@
+Stripe — GTM Business Operations, Manager
+https://stripe.com/jobs/search?gh_jid=8486956
+
+Who we are 
+ About Stripe 
+ Stripe is a financial infrastructure platform for businesses. Millions of companies—from the world’s largest enterprises to the most ambitious startups—use Stripe to accept payments, grow their revenue, and accelerate new business opportunities. Our mission is to increase the GDP of the internet, and we have a staggering amount of work ahead. That means you have an unprecedented opportunity to put the global economy within everyone’s reach while doing the most important work of your career. 
+ About the team 
+ Central Policy and Operations helps Stripe’s go-to-market teams plan for the year and adapt as the business changes. We partner with Sales, Strategy and Operations, Product, and technical teams to: 
+
+ Build tools and processes for the in-year administration and planning cycles. 
+ Put annual territory, target, and reporting foundations into operation. 
+ Manage in-year account, territory, and quota changes. 
+
+ What you’ll do 
+ You’ll lead the team that makes approved in-year territory, quota, target, and account attribution changes accurately and timely, from request through compensation handoff. You’ll manage and develop direct reports and oversee delivery by the offshore support team. You’ll improve how the service handles routine changes, catches issues before they affect sellers, and gives the team more time to resolve complex exceptions and prevent recurring problems. 
+ Responsibilities 
+
+ Own delivery of approved in-year territory, quota, target, and merchant-to-account attribution changes, from intake and validation through execution and compensation handoff 
+ Manage and develop three direct reports through goal-setting, coaching, and feedback; oversee offshore support delivery and set priorities, staffing needs, and backup coverage 
+ Set service goals and lead regular reviews of turnaround time, accuracy, exception trends, and handoff quality; own escalations and address risks before quarter close 
+ Provide excellent partnership with Sales, Sales Leadership, Policy, Territory Operations, Sales Operations, and Sales Compensation to put approved rules into practice and resolve or document material discrepancies before handoff 
+ Improve intake, controls, and automation with process and technical partners; define business requirements, validate changes, and drive adoption 
+
+ Who you are 
+ We’re looking for someone who meets the minimum requirements to be considered for the role. If you meet these requirements, you are encouraged to apply. The preferred qualifications are a bonus, not a requirement. 
+ Minimum requirements 
+
+ 9+ years of work experience in business or sales operations, finance, data science, or business analytics. 
+ Bachelor's degree in Business, Mathematics, Statistics, a relevant technical field, or equivalent practical experience. 
+ Intermediate SQL and Excel/Google Sheets modeling experience. 
+ 3+ years experience people management, developing direct reports, including setting goals, coaching, and providing performance feedback 
+ Experience running an operational service in sales operations or a related function, including setting service measures and allocating work to meet them 
+ Experience using operational data to identify recurring errors or delays and improving controls or workflows to prevent them 
+ Experience coordinating exceptions, escalations, and handoffs across teams with different decision and delivery responsibilities 
+
+ Preferred qualifications 
+
+ Experience with sales territory or quota adjustments, account attribution, or compensation operations 
+ Experience overseeing a distributed or offshore support operation 
+ Experience automating high-volume operational workflows with technical partners 
+ Experience with Agentic/Artificial Intelligence to drive insights, automation, actions, and support sales adjustments 
+ Experience working with data pipelines, Data Engineering, and Development teams

@@ -1,0 +1,39 @@
+Amazon (incl. AWS data-center finance) — Business Analyst II, SPS FP&A Vendor Management
+https://www.amazon.jobs/en/jobs/10631248/business-analyst-ii-sps-fp-a-vendor-management
+
+Are you passionate about turning data into actionable insights that shape business strategy? Amazon is looking for a Business Analyst II to join our team and help solve complex business problems through analytical rigor and creative thinking. In this role, you will partner with cross-functional stakeholders to analyze business processes, build reporting solutions, and generate insights that directly influence decision-making. You will work with large datasets, develop metrics and dashboards, and communicate findings to leaders across the organization. If you are a curious, self-motivated analyst who thrives in a fast-paced environment and enjoys translating ambiguity into clarity, we want to hear from you.
+
+Key job responsibilities
+- Analyze complex business data using SQL and other analytical tools to identify trends, root causes, and opportunities that inform team and organizational strategy.
+- Design, build and maintain automated reporting systems, dashboards, and key performance indicators that provide visibility into business performance and highlight areas for improvement.
+- Partner with stakeholders across multiple teams to define business requirements, scope analytical projects, and deliver high-quality insights that support strategic initiatives.
+- Apply diagnostic and root cause analysis techniques to understand business drivers, validate data integrity, and flag upstream data quality issues to ensure reliable decision-making.
+- Identify opportunities to streamline and optimize business processes and data methodologies, building scalable solutions that anticipate evolving business needs.
+
+A day in the life
+You will start your day building, reviewing key metrics and dashboards to stay connected to business performance, then pivot to a working session with stakeholders to scope an upcoming analytical project. After lunch, you might write SQL queries to investigate an anomaly you spotted in a report, then present your findings and recommendations to team leadership. You will regularly collaborate with partners in product, operations, and finance, and you will have the opportunity to contribute to your team's roadmap.
+
+About the team
+Our team is committed to using data-driven insights to improve how Amazon operates and serves its customers. We work collaboratively across functions, combining analytical expertise with deep business knowledge to tackle meaningful challenges at scale. We value intellectual curiosity, thoughtful problem-solving, and building inclusive teams where every voice contributes. As we continue to grow, you will have the opportunity to shape our analytical capabilities, influence strategy, and make a tangible impact on the business.
+
+- 3+ years of tax, finance or a related analytical field experience
+- 5+ years of Excel (including VBA, pivot tables, array functions, power pivots, etc.) and data visualization tools such as Tableau experience
+- 3+ years of business or financial analysis experience
+- Bachelor's degree or equivalent
+- Experience defining requirements and using data and metrics to draw business insights
+- Experience with Excel
+- Experience with SQL
+- Experience making business recommendations and influencing stakeholders
+
+- Master's degree in business or analytical discipline
+
+Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status.
+
+Los Angeles County applicants: Job duties for this position include: work safely and cooperatively with other employees, supervisors, and staff; adhere to standards of excellence despite stressful conditions; communicate effectively and respectfully with employees, supervisors, and staff to ensure exceptional customer service; and follow all federal, state, and local laws and Company policies. Criminal history may have a direct, adverse, and negative relationship with some of the material job duties of this position. These include the duties and responsibilities listed above, as well as the abilities to adhere to company policies, exercise sound judgment, effectively manage stress and work safely and respectfully with others, exhibit trustworthiness and professionalism, and safeguard business operations and the Company’s reputation. Pursuant to the Los Angeles County Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records.
+
+Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.
+
+ The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . 
+
+USA, CA, Sunnyvale - 81,700.00 - 143,100.00 USD annually
+USA, WA, Seattle - 82,700.00 - 130,100.00 USD annually
