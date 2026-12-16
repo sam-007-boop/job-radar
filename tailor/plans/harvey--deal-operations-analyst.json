@@ -1,0 +1,57 @@
+{
+ "company": "Harvey",
+ "role": "Deal Operations Analyst",
+ "variant": "data-analytics",
+ "job_url": "https://jobs.ashbyhq.com/harvey/16b67976-02a3-4179-9eca-afc86c551b8a",
+ "edits": [
+  {
+   "old": "Streamlined the OTC process with automation, reducing the cash conversion cycle by 20% and enhancing liquidity management",
+   "new": "Streamlined the order-to-cash process with automation, cutting the cash conversion cycle by 20% and improving liquidity",
+   "why": "Posting: identify inefficiencies in quote-to-cash and recommend improvements."
+  },
+  {
+   "old": "Worked cross-functionally with finance teams to support monthly P&L forecasting, variance analysis, and closing activities for the ANZ region",
+   "new": "Worked with finance teams on monthly P&L forecasting, variance analysis, and month-end close for the ANZ region",
+   "why": "Posting: communicate clearly with Finance and Operations stakeholders."
+  },
+  {
+   "old": "Defined audience segmentation strategies and documented business requirements for campaign initiatives, translating stakeholder needs into dashboards that improved campaign ROI by 20%",
+   "new": "Documented business requirements for campaign initiatives and audience segments, translating stakeholder needs into dashboards that improved campaign ROI by 20%",
+   "why": "Posting: gather and draft business requirements."
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, automating data extraction and quantifying ROI",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budget allocation."
+  },
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Analyzed and benchmarked historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets."
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Accuracy fix: this was reconciliation, not diligence."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Harvey Deal Operations Team,",
+  "paragraphs": [
+   "I'm applying for the Deal Operations Analyst role at Harvey. I'm an MBA (STEM) candidate at Fordham Gabelli, and before school I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. I started in order management at a company that sells to law firms and finance teams, so a role that gets deals accurately structured, approved and closed for a legal AI company makes sense to me.",
+   "At Thomson Reuters I was an Order Management Associate from 2019 to 2022. I ran reconciliations with 85%+ accuracy in revenue recognition and reporting, and helped streamline order-to-cash, which cut the cash conversion cycle by 20%. At Lenovo I documented business requirements and turned what stakeholders asked for into dashboards, which improved campaign ROI by 20%.",
+   "That covers a good part of the job: checking orders before they reach billing, working with Finance, and writing down what a process needs before anyone changes the system. I know Salesforce but I haven't worked in a CPQ tool, so that's what I'd learn first. I'm careful with detail and I answer people quickly. I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA (STEM) candidate at Fordham Gabelli applying for the Deal Operations Analyst role at Harvey. I spent over two years in order management at Thomson Reuters, where I helped streamline order-to-cash and cut the cash conversion cycle by 20%, and I documented business requirements at Lenovo. I'd love to hear how the team handles quote-to-cash as deal volume grows. Would you have 15 minutes for a quick chat? Thanks, Sam"
+}

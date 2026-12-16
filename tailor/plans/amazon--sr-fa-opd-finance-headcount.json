@@ -1,0 +1,72 @@
+{
+ "company": "Amazon",
+ "role": "Sr Financial Analyst, OPD Finance (Headcount)",
+ "variant": "finance-core",
+ "job_url": "https://www.amazon.jobs/en/jobs/10628996/sr-financial-analyst-opd-finance-opd-finance-headcount",
+ "edits": [
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting: develop and maintain financial models for operating plan cycles."
+  },
+  {
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Ran variance and sensitivity analyses on budget reallocation and explained the key drivers to support financial planning",
+   "why": "Posting: deep variance analysis with commentary for senior leadership."
+  },
+  {
+   "old": "Worked cross-functionally with finance teams to support monthly P&L forecasting, variance analysis, and closing activities for the ANZ region",
+   "new": "Supported monthly P&L forecasting, variance analysis, and month-end close with finance teams for the ANZ region",
+   "why": "Posting: month-end close processes and variance explanations."
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Created AI-powered dashboards integrating predictive metrics and financial projections to support planning and funding decisions",
+   "why": "Posting: metrics and scorecards; streamline reporting."
+  },
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis, sector trends, and performance data to support senior leadership in budget allocation",
+   "why": "Posting: financial narratives for senior leadership; accurate JPMorgan framing."
+  },
+  {
+   "old": "Technical: Excel, Tableau, Salesforce, Datorama, CRM Systems, SAP, PowerPoint, CRM, Python",
+   "new": "Technical: Excel, Tableau, SAP, Python, PowerPoint, Salesforce, Datorama, CRM Systems, CRM",
+   "why": "Posting: Tableau and SAP are named (reordered, nothing added)."
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budget allocation."
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Benchmarked historical marketing-channel budget allocations against peers, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets, not diligence."
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Accuracy fix: this was reconciliation, not diligence."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Amazon Devices OPD Finance Team,",
+  "paragraphs": [
+   "I'm applying for the Senior Financial Analyst role in OPD Finance. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before school I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. What drew me to this role is that headcount is usually the biggest decision an engineering team makes, and you want someone who can measure what it costs and what it returns.",
+   "At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%, ran variance and sensitivity analyses on budget reallocation, and created dashboards that combined predictive metrics with financial projections. At Thomson Reuters I supported monthly P&L forecasting, variance analysis and close for the ANZ region, and helped streamline order-to-cash, which cut the cash conversion cycle by 20%.",
+   "That lines up with the month-end close, the operating plan cycles and the variance commentary in this role. At JPMorgan I also built models to evaluate $10M in marketing-channel budget scenarios and quantify ROI, so I'm used to asking whether spending paid off. I haven't owned a headcount model for an engineering group, and I'd want to learn early how your product teams plan their hiring. I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) candidate at Fordham Gabelli applying for the Senior Financial Analyst role in OPD Finance at Amazon Devices. At Lenovo my forecasting and scenario models improved capital efficiency by 15%, and at Thomson Reuters I supported monthly forecasting, variance analysis and close. I'd love to hear how the team measures return on engineering headcount. Would you have 15 minutes for a quick chat? Thanks, Sam"
+}
