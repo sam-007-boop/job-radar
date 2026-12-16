@@ -1,0 +1,62 @@
+{
+ "company": "Planet",
+ "role": "Intern, Financial Planning & Analysis (Summer 2027)",
+ "variant": "finance-core",
+ "job_url": "https://job-boards.greenhouse.io/planetlabs/jobs/8460730",
+ "edits": [
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting: build and maintain models for expense forecasting and planning."
+  },
+  {
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Ran variance, trend and sensitivity analyses on budget reallocation, turning results into clear takeaways for financial planning",
+   "why": "Posting: monthly reporting with variance analysis and trend insights."
+  },
+  {
+   "old": "Worked cross-functionally with finance teams to support monthly P&L forecasting, variance analysis, and closing activities for the ANZ region",
+   "new": "Supported monthly P&L forecasting, variance analysis, and month-end close with finance teams for the ANZ region",
+   "why": "Posting: monthly reporting deliverables and variance reporting."
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Created AI-powered dashboards integrating predictive metrics and financial projections to support planning and funding decisions",
+   "why": "Posting: interest in AI tools; improve forecasting and reporting processes."
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budget allocation."
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Benchmarked historical marketing-channel budget allocations against peers, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets, not diligence."
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Accuracy fix: this was reconciliation, not diligence."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Planet FP&A Team,",
+  "paragraphs": [
+   "I'm applying for the Summer 2027 Financial Planning & Analysis internship at Planet. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before school I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. The R&D finance focus is what caught my attention: headcount, contractors and cloud costs are where a data company like Planet decides what it can build next.",
+   "At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%, and ran variance and sensitivity analyses on budget reallocation. At Thomson Reuters I supported monthly P&L forecasting, variance analysis and close for the ANZ region, so I know the rhythm of a monthly reporting cycle and how often the real work is finding out why a number moved.",
+   "I could help with the monthly reporting quickly and spend the rest of the summer on the expense models and on making the process easier to run. I've built dashboards with AI tools and I check the output before I share it. I haven't worked with an engineering organization's budget before, and I'd like to learn how your teams plan theirs. I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) candidate at Fordham Gabelli interested in the Summer 2027 FP&A internship at Planet. At Lenovo my forecasting and scenario models improved capital efficiency by 15%, and at Thomson Reuters I supported monthly forecasting, variance analysis and close. I graduate in spring 2027, so I wanted to check that graduating students can apply and how the export-control clause works for international students. Would you have 15 minutes for a quick chat? Thanks, Sam"
+}

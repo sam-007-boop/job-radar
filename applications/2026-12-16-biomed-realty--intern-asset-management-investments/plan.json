@@ -1,0 +1,57 @@
+{
+ "company": "BioMed Realty",
+ "role": "Internship - Asset Management & Investments, Cambridge (Summer 2027)",
+ "variant": "project-finance-solar",
+ "job_url": "https://job-boards.greenhouse.io/biomedrealty/jobs/4734102006",
+ "edits": [
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting: the teams evaluate capital allocation and revenue decisions."
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Created AI-powered analytical dashboards integrating predictive metrics and financial projections to support funding decisions",
+   "why": "Posting: evaluate AI tools; generative AI knowledge preferred."
+  },
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis, sector trends, and performance data to support senior leadership in budget allocation",
+   "why": "Posting: presentation materials for executives; accurate JPMorgan framing."
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budget allocation."
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Benchmarked historical marketing-channel budget allocations against peers, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets, not diligence."
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Accuracy fix: this was reconciliation, not diligence."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear BioMed Realty Asset Management & Investments Team,",
+  "paragraphs": [
+   "I'm applying for the Summer 2027 Asset Management & Investments internship in Cambridge. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before school I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. I'm interested in real assets where the building matters to the tenant's work, and lab space for life science companies is a clear case of that.",
+   "In my MBA coursework I built project- and portfolio-level models for a 6-project, 35.4 MW solar portfolio, looking at capital structure, DSCR, NPV and levered IRR, and recommended a financing structure that improved levered IRR from 8.58% to 9.79% in the model. I also valued J.M. Smucker with a DCF, comps and an LBO. At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%.",
+   "That gives me a base for asset-level underwriting, tenant credit analysis and committee materials. I've also built AI-powered dashboards at work, so I'd enjoy helping the team test which AI tools are worth using. I haven't underwritten a property or used Argus, and I'd put in the time early to learn how you look at a lease and a market. I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) candidate at Fordham Gabelli applying for the Summer 2027 Asset Management & Investments internship in Cambridge. In my coursework I modeled NPV and levered IRR for a 35.4 MW solar portfolio, and at Lenovo I built forecasts and AI-powered dashboards. I'd love to hear how the team underwrites lab space, and whether students graduating in spring 2027 can apply. Would you have 15 minutes for a quick chat? Thanks, Sam"
+}
