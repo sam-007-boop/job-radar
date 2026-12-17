@@ -1,0 +1,72 @@
+ClickHouse — Commercial Operations Analyst 
+https://jobs.ashbyhq.com/clickhouse/685848f9-336f-4331-bfab-31b6acaf2a9f
+
+About the Role:
+
+We are looking for a Commercial Operations Analyst to help run the transactional engine of the commercial function inside Revenue Operations, on our Go-To-Market team. ClickHouse runs on a usage-based pricing model, and every deal – direct, marketplace, or partner – has to be quoted against the right rules, ordered against the right contract structure, and booked cleanly enough that Accounting can bill and recognize it without rework. In this role you will work inside the quote-to-order path every day: processing quotes, order forms, and bookings to SLA, resolving exceptions, and helping reconcile marketplace transactions across AWS, GCP, and Azure. You will also help improve the process, spotting where deals slow down or break and helping build the validation, automation, and reporting that make the standard deal self-service for the field. You will partner closely with Sales, Accounting, Finance, Legal, and Revenue Engineering.
+
+What You Will Be Doing:
+
+ - Process quotes, order forms, and bookings to defined SLAs, including through quarter-end peaks, and keep orders accurate and complete as they move into billing and revenue.
+
+ - Review deals against pricing, discount, and contract-structure rules, route exceptions to the right approver, and flag structures that do not fit the standard path.
+
+ - Help maintain the integrity of the commercial record in Salesforce (products, SKUs, pricing, contract terms, and booking attributes) by running data checks and fixing issues at the source.
+
+ - Support marketplace transaction operations across AWS, GCP, and Azure, including private offers and CSP transactions, and help reconcile bookings across the marketplace, Salesforce, and billing.
+
+ - Partner with Accounting on the handoff into billing and revenue, resolving questions and rework quickly and identifying the upstream fixes that prevent them.
+
+ - Help improve the quote-to-order flow by documenting the process, identifying manual steps, and contributing to requirements, testing, and UAT for CPQ, validation, and automation changes alongside Revenue Engineering.
+
+ - Build and maintain reporting on cycle time, touch count, SLA attainment, exception and discount volumes, and error and rework rates, and share what the data shows with the team.
+
+ - Support reps and deal desk partners with clear answers on commercial rules and quoting questions, with a focus on making the experience of transacting simpler.
+
+What You Bring Along:
+
+ - 3+ years in commercial operations, deal desk, order management, sales operations, revenue operations, or a similar analytical or transactional role.
+
+ - Working knowledge of Salesforce, and ideally Salesforce CPQ; you are comfortable navigating quotes, opportunities, and orders and learning to configure and test changes.
+
+ - Strong analytical skills and AI usage and comfort in spreadsheets.
+
+ - Attention to detail and a sense of ownership: you catch errors before they reach billing and follow issues through to resolution.
+
+ - Process-improvement instincts: you notice where a manual step could be automated or a control added, and can describe a process you made faster or cleaner.
+
+ - Familiarity with quote-to-cash, and an interest in usage-based or consumption-based contracts (metering, commits, overages) and their billing and revenue implications.
+
+ - Exposure to AWS, GCP, or Azure marketplace operations (private offers, CSP transactions, reconciliation) is a plus, but not required.
+
+ - Clear written and verbal communication, and the ability to work well with Sales, Accounting, Finance, and Legal under quarter-end deadlines.
+
+ - Bachelor's degree, quantitative or technical field preferred.
+
+If this sounds interesting, we would love to hear from you! Please include whatever info you believe is relevant: CV, LinkedIn profile, examples of processes you have improved or reporting you have built, etc.
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.

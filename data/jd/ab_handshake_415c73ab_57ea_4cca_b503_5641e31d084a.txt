@@ -1,0 +1,101 @@
+Handshake — Economist, Atlas Benchmarks
+https://jobs.ashbyhq.com/handshake/415c73ab-57ea-4cca-b503-5641e31d084a
+
+ABOUT HANDSHAKE
+
+Handshake was founded on a simple belief that everyone deserves a path to a great career, regardless of where they went to school or who they know. Today, we power 25 million job seekers, 1 million+ employers, and 1,600 educational institutions.
+
+In 2025, we started Handshake AI and built the fastest-growing AI data business in history. We work directly with frontier AI lab researchers to create evaluations, publish benchmarks, and push the boundary of data. We’ve grown from $0 to ~$1B run rate and pay ~$60M to over 30K individuals every month.
+
+Why join Handshake now:
+
+ - Shape how every career evolves in the AI economy, at global scale, with impact your friends, family and peers can see and feel
+
+ - Partner hand-in-hand with world-class AI labs, Fortune 500 partners and the world’s top educational institutions
+
+ - Work together with engineers, scientists, operators, and more from Palantir, Meta, Scale AI, and former YC founders
+
+ - Build a massive, fast-growing business with billions in revenue
+
+About Handshake AI
+
+Human data is the core infrastructure to AI advancement. Frontier AI labs currently improve model capabilities with various data-intensive post-training techniques. We believe that data spend for AI training will increase by 3-5x in the next few years and continue for much longer as models take on new domains. Handshake AI supports all of the frontier AI labs, working on their most complex data at the largest scale.
+
+The Role
+As Lead Economist for ATLAS, Handshake AI's benchmarks on professional work, you’ll shape what we measure and ensure our benchmarks reflect economically valuable work.
+
+You’ll report to Handshake AI’s Chief Strategy & Innovation Officer and partner with the ATLAS team to build and launch benchmarks across industries. This is a senior, high-ownership role for someone who brings an economist’s rigor, a strategist’s vision, and an operator’s speed.
+
+What you'll do:
+
+ - Map industries and their work. Develop reports for each profession outlining their core workflows, breaking down those workflows into component steps, and highlighting where AI can have the greatest impact
+
+ - Define how we assess workflows. Build a consistent framework to evaluate their economic value, suitability for AI, and real-world complexity - and importantly, use it to guide benchmark development
+
+ - Translate workflows into operating procedures. Break down the workflows in each domain into step-by-step processes to help identify AI disruption opportunities
+
+ - Shape the benchmark roadmap. Research upcoming domains while current benchmarks are in production, informing which benchmark we should build
+
+ - Measure real-world impact. Develop measures to assess how benchmark performance translates to practical value
+
+ - Publish and present findings. Produce reports, abstracts, and launch materials that bring ATLAS to frontier AI researchers, and present findings to research and executive audiences
+
+You Have
+
+ - A PhD or master's degree in economics.
+
+ - 2+ years of professional experience, with at least one of these backgrounds:
+
+ - Private equity due diligence at a top consulting firm, such as Bain's Private Equity Group
+
+ - Measuring productivity effects of AI introduced in real workflows in one or more industries
+
+ - Deployment strategist or forward-deployed work at an AI or software company, after time in management consulting
+
+ - A track record of industry research that decision-makers acted on: diligence reports, industry studies, or published economic research.
+
+ - Forms a defensible point of view on an unfamiliar industry in days, with incomplete data.
+
+ - Builds frameworks that other people can apply consistently across domains.
+
+ - Writes publication-quality reports for technical and executive readers.
+
+ - Builds trusted relationships with senior stakeholders, including AI researchers, executives, and investors.
+
+ - Uses AI agents or code (Python, R, Stata, or SQL) in day-to-day work.
+
+Bonus Points
+
+ - Research in labor economics, productivity, or the economics of AI and automation
+
+ - Experience mapping occupations to tasks with labor market data, such as O*NET or job postings
+
+ - Exposure to AI benchmarks, model evaluation, or AI data
+
+ - Published papers, reports, or commentary that give the work outside credibility
+
+ - Experience managing consultants, contractors, or a research team
+
+PERKS 
+
+Handshake delivers benefits that help you feel supported—and thrive at work and in life.
+
+The below benefits are for full-time US employees.
+
+🎯 Ownership: Equity in a fast-growing company
+
+💰 Financial Wellness: 401(k) match, competitive compensation, financial coaching
+
+🍼 Family Support: Paid parental leave, fertility benefits, parental coaching
+
+💝 Wellbeing: Medical, dental, and vision, mental health support, wellness stipend
+
+📚 Growth: Learning stipend, ongoing development
+
+💻 Remote & Office: Internet, commuting, and free lunch/gym in our SF office
+
+🏝 Time Off: Flexible PTO, 15 holidays + 2 flex days
+
+🤝 Connection: Team outings & referral bonuses
+
+Explore our mission, values, and comprehensive US benefits at joinhandshake.com/careers http://joinhandshake.com/careers.

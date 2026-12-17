@@ -1,0 +1,49 @@
+Databricks — Technical Insider Risk Investigator
+https://databricks.com/company/careers/open-positions/job?gh_jid=8987604002
+
+GAQ128R145 
+ While candidates in the listed location(s) are encouraged for this role, candidates in other locations will be considered. 
+ We are seeking an experienced technical investigator with a creative builder’s mindset to join our Corporate Security team—a multidisciplinary group blending technical, HUMINT, OSINT, and physical security talent—to help shape the next generation of insider risk capabilities. In this role, you will play a central part in safeguarding our proprietary technology, intellectual property, critical data, and people. This position intentionally pairs digital forensics and cyber threat detection with behavioral analysis, human-centric inquiry, and cross-functional problem-solving. You will partner closely with Information Security, Engineering, Legal, HR, and Physical Security teams to mature and scale our existing Insider Risk program—taking it to the next level by advancing our technical tooling and detection capabilities. By developing and harnessing new and existing telemetry across endpoints, cloud environments, and internal systems—and pairing those technical insights with strong communication skills and investigative tradecraft—you will uncover complex risks, conduct high-stakes investigations, and translate investigative findings into durable detections and preventative safeguards. 
+ The impact you’ll have 
+
+ Lead end-to-end investigations into suspected insider risks, intellectual property theft, data exfiltration, unauthorized access, and malicious or negligent policy violations. 
+ Plan, coordinate, and execute sensitive subject, witness, and fact-finding interviews. Apply strong interpersonal skills to navigate difficult conversations and present technical evidence with fairness, empathy, and procedural rigor to establish timelines and determine intent. 
+ Reconstruct digital actions across enterprise systems to build cohesive, evidence-backed narratives. 
+ Maintain rigorous, end-to-end case management documentation while delivering concise, decision-ready case memos and risk readouts. Translate complex technical artifacts and investigative findings into clear, actionable insights for executive leadership, Legal, and HR partners. 
+ Partner with Information Security, Legal, HR, and Privacy to manage cross-functional workflows, navigate nuanced employee relations dynamics, and coordinate discreet, holistic incident response strategies that protect the enterprise while upholding strict employee privacy standards. 
+ Partner with engineering, IT, and Information Security to build custom insider risk tooling, agentic AI systems, and analytical workflows that modernize investigations. 
+
+ What we look for: 
+
+ 7+ years of investigative experience focused on insider risk, digital forensics, incident response, or cybersecurity investigations. 
+ Bachelor’s degree in Computer Science, Cybersecurity, Digital Forensics, or an equivalent combination of education and practical experience. 
+ Demonstrated technical experience investigating data exfiltration and misuse across diverse vectors, including cloud infrastructure, SaaS applications, developer/source code environments (e.g., Git), API interactions, and removable media. 
+ Strong hands-on proficiency analyzing raw endpoint telemetry and logs across multiple operating systems (macOS, Linux, Windows) using enterprise detection, SIEM, SOAR, DLP, and UEBA platforms. 
+ Solid grasp of insider risk Tactics, Techniques, and Procedures (TTPs), behavioral risk indicators, threat modeling, and counterintelligence or operational security (OPSEC) methodologies. 
+ Exceptional written and verbal communication skills, with experience presenting complex technical findings to non-technical stakeholders. 
+ Uncompromising discretion, ethics, and integrity, with a track record of handling legally privileged, highly confidential, and privacy-sensitive data. 
+
+ Preferred Qualifications 
+ 3+ years of direct experience conducting formal investigative and fact-finding interviews of subjects and witnesses in sensitive corporate, legal, or governmental contexts.  
+
+ Experience operating within high-growth technology companies, AI/ML research environments, or critical infrastructure/defense technology sectors. 
+ Hands-on experience building, tuning, or leveraging Large Language Models (LLMs) and agentic AI frameworks to automate security operations, synthesize digital evidence, or accelerate investigative triage. 
+ Working knowledge of scripting languages and querying tools (e.g., Python, SQL, Splunk/KQL, Bash) to independently extract, parse, and analyze large, structured and unstructured datasets. 
+ Proven ability to navigate cross-cutting organizational dynamics, build trust across varied internal teams, and exercise sound judgment under conditions of ambiguity or incomplete information. 
+ Relevant certifications such as GCFA, GCFE, GCIH, EnCE, or CISSP. 
+ Active U.S. security clearance (Secret, Top Secret, or equivalent) or eligibility to obtain one. 
+
+ Pay Range Transparency 
+ Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.  Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here . 
+   Zone 1 Pay Range $148,600 — $204,250 USD   
+ Pay Range Transparency 
+ Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.  Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here . 
+   Zone 2 Pay Range $133,700 — $183,800 USD   
+ Pay Range Transparency 
+ Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.  Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here . 
+   Zone 3 Pay Range $126,200 — $173,600 USD About Databricks 
+ Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn , X , YouTube , and Instagram . Benefits At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here . 
+ Our Commitment to Diversity and Inclusion 
+ At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics. 
+ Compliance 
+ If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.

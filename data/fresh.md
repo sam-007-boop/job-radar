@@ -1,20 +1,30 @@
-# Fresh roles — 2026-12-16 15:04 ET
+# Fresh roles — 2026-12-17 11:54 ET
 
-16 new finance roles posted today or yesterday.
+26 new finance roles posted today or yesterday.
 
-- **Amazon (incl. AWS data-center finance)** — [Business Analyst II, SPS FP&A Vendor Management](https://www.amazon.jobs/en/jobs/10631248/business-analyst-ii-sps-fp-a-vendor-management) · Seattle, Washington, USA · posted 2026-12-16 · AI x finance
-- **Anduril** — [Manufacturing Operations Manager ](https://boards.greenhouse.io/andurilindustries/jobs/5328875007?gh_jid=5328875007) · Hudson, New Hampshire, United States · posted 2026-12-16 · AI x finance
-- **Anthropic** — [Corporate Finance & Strategy, Applied Research](https://job-boards.greenhouse.io/anthropic/jobs/5506181008) · San Francisco, CA · posted 2026-12-16 · AI x finance
-- **Anthropic** — [Corporate Finance & Strategy, Equity FP&A](https://job-boards.greenhouse.io/anthropic/jobs/5512232008) · New York City, NY; San Francisco, CA; Seattle, WA · posted 2026-12-16 · AI x finance
-- **Anthropic** — [Finance & Strategy Compute, Non-Accelerator](https://job-boards.greenhouse.io/anthropic/jobs/5509049008) · New York City, NY; San Francisco, CA · posted 2026-12-16 · AI x finance
-- **Anthropic** — [Product Finance, Enterprise  & Verticals](https://job-boards.greenhouse.io/anthropic/jobs/5506765008) · New York City, NY; San Francisco, CA · posted 2026-12-16 · AI x finance
-- **Anthropic** — [SOX and Internal Audit, Order-to-Cash](https://job-boards.greenhouse.io/anthropic/jobs/5512234008) · San Francisco, CA · posted 2026-12-16 · AI x finance
-- **Cognition** — [Outcomes Strategist](https://jobs.ashbyhq.com/cognition/78204508-6888-4a3f-b293-cfed7a079e1f) · San Francisco · posted 2026-12-16 · AI x finance
-- **Fluidstack** — [Strategic Transactions, Portfolio Manager](https://jobs.ashbyhq.com/fluidstack/0b241534-14b2-4b39-b86a-7c5f1cfa6cf2) · New York, NY · posted 2026-12-16 · AI x finance
-- **Stripe** — [Deal Strategist](https://stripe.com/jobs/search?gh_jid=8387814) · US Remote · posted 2026-12-16 · AI x finance
-- **Stripe** — [GTM Business Operations, Manager](https://stripe.com/jobs/search?gh_jid=8486956) · Chicago, Remote · posted 2026-12-16 · AI x finance
-- **Chime** — [Senior Capital Markets Associate](https://boards.greenhouse.io/chime/jobs/8985589002?gh_jid=8985589002) · New York, NY, USA; San Francisco, CA, USA · posted 2026-12-16 · Analytics
-- **Plaid** — [Senior Financial Analyst, Corporate Finance & Strategy](https://jobs.ashbyhq.com/plaid/e872aa15-c768-40be-8986-2f1fa2a686f3) · San Francisco HQ · posted 2026-12-16 · Analytics
-- **Plaid** — [Strategic Finance, GTM & Revenue](https://jobs.ashbyhq.com/plaid/a342fecf-4607-42bb-9dce-2952cfa6ad33) · New York City Office · posted 2026-12-16 · Analytics
-- **(see posting)** — [Senior Associate, Strategic Finance - Retail](https://www.builtinnyc.com/job/senior-associate-strategic-finance-retail/13624932) ·  · posted 2026-12-16 · Mixed · via Built In NYC
-- **(see posting)** — [FP&A Manager](https://www.builtinnyc.com/job/fp-manager/13626383) ·  · posted 2026-12-16 · Mixed · via Built In NYC
+- **Amazon (incl. AWS data-center finance)** — [Financial Analyst III, Satellite Manufacturing, Amazon Leo Finance](https://www.amazon.jobs/en/jobs/10631961/financial-analyst-iii-satellite-manufacturing-amazon-leo-finance) · Bellevue, Washington, USA · posted 2026-12-17 · AI x finance
+- **Amazon (incl. AWS data-center finance)** — [Senior Financial Analyst, Inbound Transportation](https://www.amazon.jobs/en/jobs/10632029/senior-financial-analyst-inbound-transportation) · Bellevue, Washington, USA · posted 2026-12-17 · AI x finance
+- **Anduril** — [Senior Strategic Supply Chain, Business Operations](https://boards.greenhouse.io/andurilindustries/jobs/5329465007?gh_jid=5329465007) · Costa Mesa, California, United States · posted 2026-12-16 · AI x finance
+- **Anduril** — [Staff Strategic Supply Chain, Business Operations](https://boards.greenhouse.io/andurilindustries/jobs/5329466007?gh_jid=5329466007) · Costa Mesa, California, United States · posted 2026-12-16 · AI x finance
+- **Anduril** — [Strategic Supply Chain, Business Operations](https://boards.greenhouse.io/andurilindustries/jobs/5329475007?gh_jid=5329475007) · Costa Mesa, California, United States · posted 2026-12-16 · AI x finance
+- **ClickHouse** — [Commercial Operations Analyst ](https://jobs.ashbyhq.com/clickhouse/685848f9-336f-4331-bfab-31b6acaf2a9f) · United States · posted 2026-12-17 · AI x finance
+- **Databricks** — [Staff Business System Analyst, FP&A](https://databricks.com/company/careers/open-positions/job?gh_jid=8980040002) · Mountain View, California; San Francisco, California · posted 2026-12-16 · AI x finance
+- **Databricks** — [Technical Insider Risk Investigator](https://databricks.com/company/careers/open-positions/job?gh_jid=8987604002) · San Francisco, California · posted 2026-12-16 · AI x finance
+- **EliseAI** — [Strategy and Operations, Senior Associate | Healthcare](https://jobs.ashbyhq.com/EliseAI/7893a621-612e-4f59-b3f5-3df62a8d3455) · New York City · posted 2026-12-16 · AI x finance
+- **EliseAI** — [Strategy and Operations Manager | Healthcare](https://jobs.ashbyhq.com/EliseAI/39653b5a-226b-4cb3-93db-7791d965ecee) · New York City · posted 2026-12-16 · AI x finance
+- **Handshake** — [Economist, Atlas Benchmarks](https://jobs.ashbyhq.com/handshake/415c73ab-57ea-4cca-b503-5641e31d084a) · San Francisco, CA · posted 2026-12-16 · AI x finance
+- **Nebius** — [Revenue Operations Manager - Tavily](https://careers.nebius.com/?gh_jid=5082009101) · United States · posted 2026-12-17 · AI x finance
+- **OpenAI** — [Investigations Manager, Misalignment](https://jobs.ashbyhq.com/openai/6d8203cd-f7eb-41cb-bd40-b91148e29d56) · San Francisco · posted 2026-12-16 · AI x finance
+- **Saronic** — [People Operations Manager ](https://jobs.ashbyhq.com/saronic/f8b0eb49-b24a-48b9-b051-a82829180573) · Austin, TX · posted 2026-12-17 · AI x finance
+- **DoorDash** — [Associate Manager, DashPass Strategy & Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8496942) · San Francisco, CA; New York, NY; Seattle, WA; Miami, FL; Los Angeles, CA; Denver, CO; Washington, DC; Tempe, AZ; Chicago, IL · posted 2026-12-17 · Analytics
+- **DoorDash** — [Associate Manager, Integrations Strategy & Operations ](https://job-boards.greenhouse.io/doordashusa/jobs/8496954) · Atlanta, GA; New York, NY; San Francisco, CA; Phoenix, AZ · posted 2026-12-17 · Analytics
+- **DoorDash** — [Senior Associate, GTM Growth - Strategy and Operations](https://job-boards.greenhouse.io/doordashusa/jobs/8497577) · United States - Remote · posted 2026-12-17 · Analytics
+- **Securitize** — [Senior Associate, Investor Services Operations ](https://job-boards.greenhouse.io/securitize/jobs/4557255009) · United States · posted 2026-12-16 · Analytics
+- **(see posting)** — [Financial Analyst](https://www.builtinnyc.com/job/financial-analyst/13697147) ·  · posted 2026-12-17 · Mixed · via Built In NYC
+- **(see posting)** — [Financial Analyst, Data Management & Reporting - Nucleus Advisors](https://www.builtinnyc.com/job/financial-analyst-data-management-reporting-nucleus-advisors/13689479) ·  · posted 2026-12-17 · Mixed · via Built In NYC
+- **(see posting)** — [FP&A Business Intelligence Associate](https://www.builtinnyc.com/job/fp-business-intelligence-associate/13718493) ·  · posted 2026-12-17 · Mixed · via Built In NYC
+- **(see posting)** — [Analyst - FP&A Operations, Bid Check Estimating](https://www.builtinnyc.com/job/analyst-fp-operations-bid-check-estimating/13682996) ·  · posted 2026-12-17 · Mixed · via Built In NYC
+- **(see posting)** — [Corporate Finance & Strategy, Equity FP&A](https://www.builtinnyc.com/job/corporate-finance-strategy-equity-fp/13660498) ·  · posted 2026-12-17 · Mixed · via Built In NYC
+- **(see posting)** — [Senior Associate, Strategic Finance (GTM)](https://www.builtinnyc.com/job/senior-associate-strategic-finance-gtm/13672419) ·  · posted 2026-12-17 · Mixed · via Built In NYC
+- **Columbia University** — [Financial Analyst Columbia University Medical Center New York United States 43Cb984C 8182 4A37 892B Db37Cd72745D](https://opportunities.columbia.edu/jobs/financial-analyst-columbia-university-medical-center-new-york-united-states-43cb984c-8182-4a37-892b-db37cd72745d) ·  · posted 2026-12-17 · University (cap-exempt)
+- **Rutgers University** — [Background Investigator (Part-time)](https://jobs.rutgers.edu/postings/285994) ·  · posted 2026-12-17 · University (cap-exempt)

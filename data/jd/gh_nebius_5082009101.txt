@@ -1,0 +1,65 @@
+Nebius — Revenue Operations Manager - Tavily
+https://careers.nebius.com/?gh_jid=5082009101
+
+About Nebius: 
+ Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. 
+ Built by engineers, for engineers. From large-scale GPU orchestration to inference optimization, we own the hard problems across compute, storage, networking and applied AI. 
+ Listed on Nasdaq (NBIS) and headquartered in Amsterdam, we have a global footprint with R&D hubs across Europe, the UK, North America and Israel. Our team of 1,500+ includes hundreds of engineers with deep expertise across hardware, software and AI R&D. About Tavily 
+ Tavily provides the search and retrieval infrastructure powering AI applications and agents. Backed by Nebius, we're helping enterprises and developers connect AI systems to trusted, real-time information. 
+ The role 
+ Tavily is the web access layer for AI agents — over 3 million developers build on our API, and our customers include Fortune 500 companies running agents in production.  The sales team behind that is growing fast, and we’re looking for a  Revenue Operations Manager to run the operating layer underneath it: rules of engagement, territories and routing, pipeline standards, data quality, and the queue of day-to-day asks from Sales, Partnerships, and Marketing. 
+ You’ll be the first call for reps when something needs a ruling or a fix, and the person who turns our SalesOps processes from design into practice. You’ll report to the Head of GTM Operations on a small RevOps team with real ownership from day one. Tavily is now part of Nebius, so you’ll also be the one making sure Tavily’s processes and Nebius’s processes fit together as we move into a shared Salesforce org in January. 
+ You’re welcome to work remotely from the United States . 
+ Your responsibilities will include:   
+
+ Rules of Engagement & Territories: Own Tavily’s Rules of Engagement end to end — account classification, ownership and credit, rep disputes, and the rulings that come with them. Run territory carving and named-account assignment each planning cycle, and keep inbound, contact-sales, and partner-sourced routing aligned to the current rules. 
+ Pipeline Standards & Forecasting: Define and enforce stage definitions, exit criteria, and required fields. Run the weekly pipeline inspection and forecast cadence with Sales leadership in Salesforce and our forecast model, own the closed-lost process, and keep bookings data consistent with Finance’s definitions. 
+ GTM Request Queue: Build and run the intake queue for Sales, Partnerships, and Marketing requests — triage, priorities, SLAs, and a visible backlog so reps know where their ask stands and leadership knows where RevOps time goes. 
+ Data Quality & CRM Hygiene: Own CRM health across Salesforce and HubSpot: account hierarchies, duplicates and merges, ownership, deal-to-account associations, and the weekly hygiene cycles (missing fields, stale pipeline, champion and org ID coverage) that keep forecasting and comp trustworthy. 
+ Rep & Territory Changes: Run every rep change through the CRM: onboarding and offboarding, territory book and pod reassignment, deal and account moves per the Rules of Engagement, and the routing fixes that follow. You’ll own the runbook so these happen the same way every time. 
+ Marketing & Partner Ops Support: Partner with Marketing on lifecycle, MQL/SQL/SAL definitions and handoffs, attribution, and list management; partner with Partnerships on marketplace deals (AWS), partner-sourced routing, and co-sell tracking. We don’t have dedicated ops headcount for either, so this seat carries a real share of both. 
+ Lead Qualification & Routing Operations: Operate the lead qualification and routing engines in HubSpot day to day: the weekly junk-domain and exclusion review, routing exceptions, hand-raiser and MQL rules, and enrichment ownership. When a rule needs to change, you write the ruling and the Business Systems Engineer changes the code — you own whether it’s right, they own whether it runs. 
+ Nebius Integration: Be Tavily’s RevOps counterpart to Nebius Sales Ops, Finance, and Data. Align account models, field definitions, sharing rules, enrichment ownership, and bookings definitions across the shared Salesforce org, and represent Tavily’s needs when Nebius-wide process changes land. 
+ Reporting & AI Toolkit: Build and maintain the GTM reporting the team runs on (Salesforce, HubSpot, Omni), and own the RevOps AI toolkit — Claude, Clay, and whatever comes next — for enrichment, audits, rulings, and reporting, helping the wider GTM team work the same way. 
+
+ We expect you to have:   
+
+ RevOps or Sales Ops Experience: 4–6 years in Revenue Operations, Sales Operations, or GTM Operations at a SaaS company. You’ve run ROE, territories, or routing yourself, not just advised on them. 
+ SaaS Fluency: You know what ARR, pipeline coverage, MQL/SQL/SAL, and quota attainment mean, how they’re calculated, and what breaks them. 
+ CRM Depth: Hands-on administration in Salesforce and HubSpot — fields, flows, routing, lists, reports, dashboards. You can read an automation and tell whether it’s doing what it should, and explain to an engineer what to change. 
+ Cross-Org Coordination: Experience in a post-acquisition or startup-within-a-larger-company environment, or another setting where you had to make two teams’ processes work together. 
+ Operator Mindset: You’re comfortable being the person reps come to, saying no with a reason, and holding a line on process while being someone sales wants to work with. 
+ AI Proficiency: You already use AI tools in your daily work and can show the output. 
+ US-based, US hours, with regular overlap with teams in Israel and Amsterdam. 
+
+ It will be an added bonus if you have:   
+
+ Marketing Ops Exposure: Time in a marketing ops seat or owning the Marketing→Sales handoff. 
+ Territory or Comp Experience: You’ve run a territory planning cycle or administered a sales comp plan. 
+ Migration Experience: You’ve been through a CRM migration or consolidation into a parent company’s instance. 
+ Usage-Based Models: Familiarity with API or consumption-based pricing and the pipeline and bookings questions that come with it. 
+ Tool Familiarity: ZoomInfo, Clay, Ironclad, Fireflies, Omni, Snowflake, or Linear. 
+
+ Key employee benefits in the US: 
+
+ Health insurance:  100% company-paid medical, dental, and vision coverage for employees and families. 
+ 401(k) plan:  Up to 4% company match with immediate vesting. 
+ Parental leave: Up to 12 weeks of paid bonding leave is available to all parents, with birthing parents eligible for an additional 8 weeks of paid recovery leave (up to 20 weeks total). 
+ Remote work reimbursement:  Up to $85/month for mobile and internet. 
+ Disability & life insurance : Company-paid short-term, long-term and life insurance coverage. 
+ Pay Transparency 
+ We offer competitive compensation and benefits packages. Actual compensation will be determined based on job-related factors, including experience, skills, qualifications, the level at which the candidate is hired, and geographic location, consistent with applicable law. Base Compensation Range $110,000 — $135,000 USD Benefits & Perks: 
+
+ Competitive compensation 
+ Career growth and learning opportunities 
+ Flexibility and ownership 
+ Collaborative and innovative culture 
+ Opportunity to work on impactful AI projects 
+ International environment and talented teams 
+
+ What's it like to work at Nebius: 
+ Fast moving - Bold thinking - Constant growth - Meaningful impact - Trust and real ownership - Opportunity to shape the future of AI  
+ Equal Opportunity Statement: 
+ Nebius is an equal opportunity employer. We are committed to fostering an inclusive and diverse workplace and to providing equal employment opportunities in all aspects of employment. We do not discriminate on the basis of race, color, religion, sex (including pregnancy), national origin, ancestry, age, disability, genetic information, marital status, veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by applicable law. 
+ Applicants must be authorized to work in the country in which they apply and will be required to provide proof of employment eligibility as a condition of hire.  
+ If you need accommodations during the application process, please let us know.

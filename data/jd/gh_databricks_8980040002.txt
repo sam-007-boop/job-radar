@@ -1,0 +1,33 @@
+Databricks — Staff Business System Analyst, FP&A
+https://databricks.com/company/careers/open-positions/job?gh_jid=8980040002
+
+GAQ128R109 
+ Databricks is seeking a highly analytical, strategic, and experienced Staff Business System Analyst to join our Finance Business Systems Team. You will play a key role in engaging with our cross functional partners to deliver best in class Finance and Headcount planning systems.  
+ The ideal candidate possesses deep functional knowledge of financial forecasting and Headcount planning process paired with hands-on technical expertise in Anaplan and execution excellence.  
+ The impact you will have 
+
+ Model & Deploy : Lead the design, build, and deployment of models for financial forecasting, headcount planning and scenario analysis use cases. 
+ Collaborate & Partner : Collaborating with cross-functional teams to design and implement Anaplan or other enterprise performance management solutions 
+ Integrate & Maintain : Oversee integration, maintenance and support of the planning systems (Anaplan) ensuring performance, accuracy, reliability and security. 
+ Lead & Manage : Manage project workstreams, delivery timelines and reviews across cross-functional teams and stakeholder groups. 
+ Automate and Scale : Leverage AI and Databricks tools to automate manual data entry, optimize planning processes and enhance modeling capabilities. Identify opportunities to integrate AI-driven insights into everyday finance and headcount workflows. 
+
+ What we look for 
+
+ Bachelor’s degree in Finance, Business Administration, Information Systems, Computer Science, or a related field. 
+ 5 or more years of hands-on experience architecting, building and maintaining models in Anaplan. Preferably a Master Anaplaner.  
+ Demonstrable experience in translating complex business requirements into scalable, enterprise-level Anaplan solutions in financial planning and workforce planning domain 
+ Deep understanding of Anaplan model architecture and best practices in model optimization and deployment. 
+ Hands-on experience with Anaplan Data Orchestrator (ADO), Workflows and polaris.  
+ Strong analytical problem-solving skills with the ability to navigate ambiguity and translate complex financial concepts into intuitive models. 
+ Self-motivated, collaborative, and committed to continuous skill development and learning 
+ Excellent verbal and written communication skills; capable of effectively presenting technical concepts to non-technical stakeholders. 
+
+ Pay Range Transparency 
+ Databricks is committed to fair and equitable compensation practices. The pay range(s) for this role is listed below and represents the expected salary range for non-commissionable roles or on-target earnings for commissionable roles.  Actual compensation packages are based on several factors that are unique to each candidate, including but not limited to job-related skills, depth of experience, relevant certifications and training, and specific work location. Based on the factors above, Databricks anticipates utilizing the full width of the range. The total compensation package for this position may also include eligibility for annual performance bonus, equity, and the benefits listed above. For more information regarding which range your location is in visit our page here . 
+   Zone 1 Pay Range $181,500 — $249,600 USD About Databricks 
+ Databricks is the Data and AI company. More than 20,000 organizations worldwide — including adidas, AT&T, Bayer, Block, Mastercard, Rivian, Unilever, and 70% of the Fortune 500 — rely on the Databricks Data + AI Platform to build and scale data and AI apps, analytics and agents. Headquartered in San Francisco with 30+ offices around the globe, Databricks offers a unified platform that includes Genie, Lakebase, Agent Bricks, Lakeflow, Lakehouse, and Unity Catalog. To learn more, follow Databricks on LinkedIn , X , YouTube , and Instagram . Benefits At Databricks, we strive to provide comprehensive benefits and perks that meet the needs of all of our employees. For specific details on the benefits offered in your region click here . 
+ Our Commitment to Diversity and Inclusion 
+ At Databricks, we are committed to fostering a diverse and inclusive culture where everyone can excel. We take great care to ensure that our hiring practices are inclusive and meet equal employment opportunity standards. Individuals looking for employment at Databricks are considered without regard to age, color, disability, ethnicity, family or marital status, gender identity or expression, language, national origin, physical and mental ability, political affiliation, race, religion, sexual orientation, socio-economic status, veteran status, and other protected characteristics. 
+ Compliance 
+ If access to export-controlled technology or source code is required for performance of job duties, it is within Employer's discretion whether to apply for a U.S. government license for such positions, and Employer may decline to proceed with an applicant on this basis alone.
