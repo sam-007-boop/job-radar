@@ -1,0 +1,67 @@
+{
+ "company": "MongoDB",
+ "role": "Senior Business Operations & Strategy Analyst",
+ "variant": "data-analytics",
+ "job_url": "https://www.linkedin.com/jobs/view/4503022063/",
+ "edits": [
+  {
+   "old": "Synthesized large datasets into executive-level reporting and dashboards, translating complex data into actionable insights for senior leadership on capital allocation and strategic planning",
+   "new": "Organized large datasets into executive-level reporting and dashboards, turning complex data into clear insights for senior leadership on budget allocation and planning",
+   "why": "Posting: decision-useful analysis and presenting to executives"
+  },
+  {
+   "old": "Conducted variance, sensitivity, and trend analyses on budget reallocation strategies, translating findings into clear stakeholder recommendations across cross-functional teams",
+   "new": "Ran variance, sensitivity and trend analyses on budget reallocation, turning findings into clear recommendations for cross-functional teams",
+   "why": "Posting: turn open-ended questions into recommendations leaders act on"
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, automating data extraction and quantifying ROI",
+   "why": "Accuracy: marketing-channel budget allocation"
+  },
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Ran performance analysis and peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains",
+   "why": "Accuracy: marketing-channel budgets, not investing"
+  },
+  {
+   "old": "Technical: Excel, Tableau, Salesforce, Datorama, Python, SQL, CRM Systems, ETL Processes, SAP, PowerPoint, CRM, Financial Modeling, JIRA, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Financial Analysis & Research, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "new": "Technical: Excel, PowerPoint, SQL, Python, Tableau, Financial Modeling, ETL Processes, Datorama, Salesforce, SAP, CRM Systems, CRM, JIRA, Data Presentation, Market Analysis, Investment Research, Financial Analysis & Research, Due Diligence, Understanding of Financial Products, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "why": "Posting: advanced Excel and PowerPoint, SQL a plus; reordered only"
+  },
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting: own a major analytical workstream; capital allocation"
+  },
+  {
+   "old": "Managed financial operations and cash flow analysis, overseeing 80%+ of total inflows and improving working capital efficiency",
+   "new": "Ran cash flow analysis and financial operations covering 80%+ of total inflows, improving working capital efficiency",
+   "why": "Posting: cash flow forecasts and 13-week cash work"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear MongoDB Business Operations Team,",
+  "paragraphs": [
+   "I'm applying for the Senior Business Operations & Strategy Analyst role. I'm finishing an MBA in Finance (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. The work on MongoDB's cloud provider commitments caught my eye: I've been researching cloud and AI spend economics on my own, and this is that question at real scale.",
+   "At Lenovo, as a senior business analyst, I built forecasts and scenario models to evaluate capital allocation, improving capital efficiency by 15%, and ran variance and trend analyses that turned into recommendations for cross-functional teams. At JPMorgan Asset Management I built models for $10M+ in marketing-channel budget scenarios and organized large datasets into executive reporting. I work in Excel, PowerPoint, SQL and Python.",
+   "I haven't worked in consulting, and I haven't supported a cloud contract negotiation. What I'd bring is structured analysis, clear executive materials and a genuine interest in infrastructure spend. I'd welcome a conversation."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli applying for MongoDB's Senior Business Operations & Strategy Analyst role. At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%, and I've been researching cloud and AI spend economics. Would you have 15 minutes to tell me how the team supports the cloud provider work? Thanks, Sam"
+}

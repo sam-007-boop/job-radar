@@ -1,0 +1,62 @@
+{
+ "company": "Anthropic",
+ "role": "Product Finance, Enterprise & Verticals",
+ "variant": "finance-core",
+ "job_url": "https://www.linkedin.com/jobs/view/4502193533/",
+ "edits": [
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting: financial models and scenario analyses for pricing and packaging"
+  },
+  {
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Ran variance and sensitivity analyses on budget reallocation to improve resource deployment and forecasting",
+   "why": "Posting: evaluate pricing changes and commitment structures"
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Created AI-powered analytical dashboards integrating predictive metrics and financial projections to support planning and funding decisions",
+   "why": "Posting: track whether commercial decisions are working"
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Posting: shape investment decisions with analysis; accurate JPMorgan framing"
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Posting: analysis behind business decisions"
+  },
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis and performance data to support senior leadership in budget allocation and planning",
+   "why": "Posting: explain financial tradeoffs clearly in writing"
+  },
+  {
+   "old": "Worked cross-functionally with finance teams to support monthly P&L forecasting, variance analysis, and closing activities for the ANZ region",
+   "new": "Worked with finance teams on monthly P&L forecasting, variance analysis and month-end close for the ANZ region",
+   "why": "Posting: revenue forecasting and analysis"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Anthropic Product Finance & Strategy Team,",
+  "paragraphs": [
+   "I'm applying for the Product Finance role covering Claude Enterprise and verticals. I'm finishing an MBA in Finance (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. On my own time I've been researching and writing about the economics of enterprise AI, including how compute costs flow into unit economics, so this role is close to the questions I already spend my evenings on.",
+   "At Lenovo I built forecasts and scenario models to evaluate capital allocation, improving capital efficiency by 15%, and built AI-powered dashboards for planning. At JPMorgan Asset Management I modeled $10M in marketing-channel budget scenarios, benchmarked past allocations to find 30% in efficiency gains, and wrote briefs for senior leaders. At Thomson Reuters I supported monthly P&L forecasting and variance analysis.",
+   "I haven't owned pricing or packaging for a software product, and usage-based revenue forecasting would be new to me in a working role. What I'd bring is careful scenario modeling, clear writing about tradeoffs and a real interest in how enterprise AI is priced and bought. I'd welcome a conversation."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli applying for the Product Finance role on Claude Enterprise. At Lenovo I built scenario models that improved capital efficiency by 15%, and I've been researching how compute costs shape enterprise AI unit economics. Would you have 15 minutes to tell me how the team approaches pricing decisions? Thanks, Sam"
+}

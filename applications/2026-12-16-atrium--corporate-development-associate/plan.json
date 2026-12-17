@@ -1,0 +1,57 @@
+{
+ "company": "Atrium",
+ "role": "Corporate Development Associate",
+ "variant": "finance-core",
+ "job_url": "https://www.linkedin.com/jobs/view/4503230851/",
+ "edits": [
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting: strategic finance and investment analysis backgrounds welcome"
+  },
+  {
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Ran variance and sensitivity analyses on budget reallocation to improve resource deployment and forecasting",
+   "why": "Posting: analytical ability and problem solving"
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Posting: financial models; accurate JPMorgan framing"
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Posting: analysis to support decisions"
+  },
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis and performance data to support senior leadership in budget allocation and planning",
+   "why": "Posting: materials for senior leaders"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Atrium Recruiting Team,",
+  "paragraphs": [
+   "I'm applying for the Corporate Development Associate role you're recruiting for in New York. I'm finishing an MBA in Finance (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. I was glad to see the posting welcomes people from strategic finance and investment analysis backgrounds, not only banking.",
+   "At Lenovo I built forecasts and scenario models to evaluate capital allocation, improving capital efficiency by 15%. At JPMorgan Asset Management I modeled $10M in marketing-channel budget scenarios, benchmarked past allocations to find 30% in efficiency gains, and wrote briefs for senior leaders. In my MBA I've built DCF, LBO and trading comps models and a project finance model for a solar portfolio.",
+   "I don't have banking or transaction experience, and I have more years of work than the posting's range, so I'd like to understand whether the firm would consider a post-MBA candidate. What I'd bring is solid modeling, clear writing and steady judgment. I'd welcome a conversation."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli interested in the Corporate Development Associate role you're recruiting for. At Lenovo I built scenario models that improved capital efficiency by 15%, and at JPMorgan Asset Management I modeled $10M in marketing-channel budget scenarios. Would the client consider a post-MBA candidate? Happy to talk for 15 minutes. Thanks, Sam"
+}
