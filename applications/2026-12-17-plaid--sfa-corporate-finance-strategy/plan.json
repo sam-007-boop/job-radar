@@ -1,0 +1,67 @@
+{
+ "company": "Plaid",
+ "role": "Senior Financial Analyst, Corporate Finance & Strategy",
+ "variant": "finance-core",
+ "job_url": "https://jobs.ashbyhq.com/plaid/e872aa15-c768-40be-8986-2f1fa2a686f3",
+ "edits": [
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to evaluate capital allocation, improving capital efficiency by 15%",
+   "why": "Posting: long range, scenario and sensitivity models."
+  },
+  {
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Ran variance and sensitivity analyses on budget reallocation to improve resource deployment and strengthen financial planning",
+   "why": "Posting: company forecast reviews against targets."
+  },
+  {
+   "old": "Managed financial operations and cash flow analysis, overseeing 80%+ of total inflows and improving working capital efficiency",
+   "new": "Ran cash flow analysis and financial operations covering 80%+ of total inflows, improving working capital efficiency",
+   "why": "Posting: consolidated cash flow forecasting."
+  },
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis, sector trends, and performance data to support senior leadership in budget allocation",
+   "why": "Posting: executive-level narrative; accurate JPMorgan framing."
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Created AI-powered dashboards integrating predictive metrics and financial projections to support planning and funding decisions",
+   "why": "Posting: AI and automation in planning and decision reporting."
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Ran peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Posting: external benchmarking against peers; accurate JPMorgan framing."
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios, quantifying ROI",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budget allocation."
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Accuracy fix: this was reconciliation, not diligence."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Plaid Corporate Finance Team,",
+  "paragraphs": [
+   "I'm applying for the Senior Financial Analyst role in Corporate Finance & Strategy. I'm finishing an MBA in Finance (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. The mix in this role is what interests me: the long range plan, cash forecasting and peer benchmarking all feeding one story for the CFO and the Board.",
+   "At Lenovo I built forecasts and scenario models to evaluate capital allocation, improving capital efficiency by 15%, and ran variance and sensitivity analyses for planning. At Thomson Reuters I worked on cash flow analysis covering 80%+ of total inflows and supported monthly P&L forecasting and close. At JPMorgan Asset Management I benchmarked marketing-channel budgets against peers and wrote briefs for senior leaders.",
+   "In my MBA coursework I built DCF, comps and LBO models on J.M. Smucker, so I'm comfortable moving between valuation detail and a short summary of what it means. I haven't modeled stock-based compensation or run a Board process, and those are two things I'd be glad to learn here. I'd welcome the chance to talk about the team's plans."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) candidate at Fordham Gabelli applying for the Senior Financial Analyst role in Corporate Finance & Strategy at Plaid. At Lenovo I built forecasts and scenario models that improved capital efficiency by 15%, and at Thomson Reuters I worked on cash flow analysis covering 80%+ of inflows. I'd love to hear how the team builds the long range plan. Would you have 15 minutes for a quick chat? Thanks, Sam"
+}

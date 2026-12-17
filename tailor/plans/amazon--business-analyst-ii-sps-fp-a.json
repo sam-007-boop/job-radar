@@ -1,0 +1,57 @@
+{
+ "company": "Amazon",
+ "role": "Business Analyst II, SPS FP&A Vendor Management",
+ "variant": "data-analytics",
+ "job_url": "https://www.amazon.jobs/en/jobs/10631248/business-analyst-ii-sps-fp-a-vendor-management",
+ "edits": [
+  {
+   "old": "Synthesized large datasets into executive-level reporting and dashboards, translating complex data into actionable insights for senior leadership on capital allocation and strategic planning",
+   "new": "Organized large datasets into executive-level reporting and dashboards, turning complex data into clear insights for senior leadership on budget allocation and planning",
+   "why": "Posting: develop metrics and dashboards and communicate findings to leaders."
+  },
+  {
+   "old": "Conducted variance, sensitivity, and trend analyses on budget reallocation strategies, translating findings into clear stakeholder recommendations across cross-functional teams",
+   "new": "Ran variance, sensitivity and trend analyses on budget reallocation, turning findings into clear recommendations for cross-functional teams",
+   "why": "Posting: root causes, business drivers and recommendations to stakeholders."
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, automating data extraction and quantifying ROI",
+   "why": "Accuracy fix: marketing-channel budget allocation."
+  },
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Ran performance analysis and peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains",
+   "why": "Accuracy fix: marketing-channel budgets, not investing."
+  },
+  {
+   "old": "Technical: Excel, Tableau, Salesforce, Datorama, Python, SQL, CRM Systems, ETL Processes, SAP, PowerPoint, CRM, Financial Modeling, JIRA, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Financial Analysis & Research, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "new": "Technical: Excel, SQL, Tableau, Python, ETL Processes, Financial Modeling, Datorama, Salesforce, SAP, PowerPoint, CRM Systems, CRM, JIRA, Data Presentation, Market Analysis, Investment Research, Financial Analysis & Research, Due Diligence, Understanding of Financial Products, Corporate Finance, Bloomberg, S&P Capital IQ",
+   "why": "Posting: Excel, SQL and Tableau are named (reordered, nothing added)."
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Accuracy fix: this was reconciliation, not diligence."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Amazon SPS FP&A Team,",
+  "paragraphs": [
+   "I'm applying for the Business Analyst II role in SPS FP&A Vendor Management. I'm finishing an MBA in Finance (STEM) at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. Your description of the day, checking metrics in the morning and then tracking down an anomaly someone spotted in a report, is close to the reporting work I did at Lenovo.",
+   "At Lenovo, as a Senior Business Analyst, I designed dashboards that automated reporting and saved 4+ hours a week, documented business requirements with stakeholders, and built forecasts and scenario models that improved capital efficiency by 15%. At JPMorgan Asset Management I organized large datasets into executive reporting and benchmarked marketing-channel budgets, which surfaced 30% in efficiency gains.",
+   "Data quality is the part I'd pay most attention to. At Thomson Reuters I worked on reconciliation and on streamlining order-to-cash, which cut the cash conversion cycle by 20%, and both taught me to check the source before trusting the report. I haven't worked in vendor management, so I'd want to learn how your team measures it. I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) candidate at Fordham Gabelli applying for the Business Analyst II role in SPS FP&A Vendor Management. At Lenovo I designed dashboards that automated reporting and saved 4+ hours a week, and built forecasts that improved capital efficiency by 15%. I'd love to hear which vendor metrics the team cares about most. Would you have 15 minutes for a quick chat? Thanks, Sam"
+}
