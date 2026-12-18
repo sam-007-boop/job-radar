@@ -1,0 +1,57 @@
+{
+ "company": "DoorDash",
+ "role": "Associate Manager, DashPass Strategy & Operations",
+ "variant": "data-analytics",
+ "job_url": "https://job-boards.greenhouse.io/doordashusa/jobs/8496942",
+ "edits": [
+  {
+   "old": "Defined audience segmentation strategies and documented business requirements for campaign initiatives, translating stakeholder needs into dashboards that improved campaign ROI by 20%",
+   "new": "Defined audience segmentation and documented business requirements, turning stakeholder needs into dashboards that improved campaign ROI by 20%",
+   "why": "Posting: member experience and retention across partner teams"
+  },
+  {
+   "old": "Synthesized large datasets into executive-level reporting and dashboards, translating complex data into actionable insights for senior leadership on capital allocation and strategic planning",
+   "new": "Organized large datasets into executive reporting and dashboards, turning complex data into clear recommendations for senior leadership",
+   "why": "Posting: defend conclusions to executives"
+  },
+  {
+   "old": "Conducted variance, sensitivity, and trend analyses on budget reallocation strategies, translating findings into clear stakeholder recommendations across cross-functional teams",
+   "new": "Ran variance, sensitivity and trend analyses on budget reallocation, turning findings into clear recommendations for cross-functional teams",
+   "why": "Posting: sits between Merchant and Customer Support teams"
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, automating data extraction and quantifying ROI",
+   "why": "Accuracy: JPMorgan work was marketing-channel budget allocation"
+  },
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Ran performance analysis and peer benchmarking on historical marketing-channel budget allocations, identifying 30% efficiency gains",
+   "why": "Accuracy: marketing-channel budgets, not investment work"
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Drops 'due diligence' so it isn't read as deal work"
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy: the sample was about 466, so the 1000+ figure comes out"
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy: he negotiated and managed a sponsorship deal; he did not found a record label"
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear DoorDash DashPass Team,",
+  "paragraphs": [
+   "I'm applying for the Associate Manager, DashPass Strategy & Operations role. I'm finishing an MBA in Finance (STEM) at Fordham Gabelli, after working at JPMorgan Asset Management, Lenovo and Thomson Reuters. Keeping members subscribed by fixing what they actually run into, missing stores or a bad support experience, is a concrete problem with clear numbers behind it, and that's why this role stood out to me.",
+   "At Lenovo, as a senior business analyst, I defined audience segments and wrote business requirements that became dashboards, which helped improve campaign ROI by 20%, and I ran variance and trend analyses for cross-functional teams. At JPMorgan Asset Management I benchmarked past marketing-channel budget allocations and found 30% efficiency gains, then wrote briefs for senior leaders. At Thomson Reuters I handled order management and cash flow analysis across more than 80% of inflows.",
+   "I'd bring that mix of data work and cross-team follow-through to the merchant selection and support sides of DashPass. I'm used to taking an open question, sizing it and turning it into a recommendation people can act on. I'd welcome a conversation."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA Finance (STEM) student at Fordham Gabelli applying for the Associate Manager, DashPass Strategy & Operations role. At Lenovo I turned segmentation and requirements work into dashboards that helped lift campaign ROI by 20%. Would you have 15 minutes to tell me what drives DashPass retention most today? Thanks, Sam"
+}
