@@ -1,0 +1,90 @@
+Fluidstack — Tax Operations Manager
+https://jobs.ashbyhq.com/fluidstack/9c631946-c98f-4436-9952-513c7f93716d
+
+ABOUT FLUIDSTACK
+
+We exist to make humanity more free. For most of human history, you farmed or you starved. Technology gave people more time for the things they wanted to do, instead of things they had to do. Powerful AI will be the biggest lever for human choice we've ever built - but only if models are aligned with what humanity actually wants. There are groups building AI who don't share these goals. Whoever deploys frontier compute infrastructure fastest will decide whether AI expands human freedom or shrinks it. 
+
+We're singularly focused on delivering 10 to 100s of GWs of compute faster than anyone else, rethinking every layer of the stack. We acquire power, design and build data centers, and operate them - with teams spanning hardware and software. Speed and scale are our key differentiators. Come be a part of building civilization-scale infrastructure for AI.
+
+We hire people who care deeply about this problem space. If that is you, please apply!
+
+HOW WE OPERATE
+
+ - Be a barrel. Full autonomy. Own things end to end, take on scope without being asked, no permission required to operate outside your core role.
+
+ - Insane urgency. We drive everything forward as fast as possible.
+
+ - Reason from first principles. Challenge every assumption. Zero analogy thinking, no egos, the best idea wins.
+
+ - Love of the game. The frontier of AI is the most interesting problem of our time. We put in long hours at high intensity to push the frontier forward.
+
+ - Build something that actually matters. If you're going to spend your time, spend it on something that matters to the world.
+
+THE TAX TEAM
+
+Examples of key problems the team is working on
+
+ - Build a tax function for a company scaling to tens of gigawatts. Provision, compliance, planning, and transfer pricing all get designed at once, with the appropriate controls built in from day one rather than bolted on.
+
+ - Structure deals at the speed the Commercial team signs them. Every site, power deal, and JV carries federal, state, and cross-jurisdiction tax consequences, and the structure must be settled at the LOI, not discovered after signing.
+
+ - Run a multinational group across seven countries and a growing list of US states. Entity structure, intercompany pricing, and cash movement across the US, UK, and Europe must hold up under audit while the footprint doubles.
+
+ - Make tax a design input to the business, not a year-end reconciliation. Site selection, financing, and entity decisions get modeled for tax before they're made, so the answer shapes the deal instead of reacting to it.
+
+ROLE SCOPE
+
+ - Prepare the quarterly and annual ASC 740 provision workpapers with the Controller, the close team and FP&A, including the rate reconciliation, deferred inventory, valuation allowance analysis, and return-to-provision true-ups.
+
+ - Run the global compliance calendar across US federal, consolidated and separate-company state, and foreign entities, managing the outside provider's data requests, review cycles, and sign-off trackers so no return goes to extension by accident.
+
+ - Automate the data pipeline from NetSuite into the provision and the returns: trial balance pulls, book-tax difference schedules, fixed asset tax depreciation ties, and intercompany true-up entries, replacing manual workpapers with queries, scripts, and AI tools wherever a step is done twice.
+
+ - Stand up the tax side of every new legal entity with Legal, and keep the information reporting cycle clean with AP: SS-4 EIN applications, Form 8832 classification elections, W-9s, and annual 1099 filings across the vendor base.
+
+ - Operate and document tax control activities, keeping evidence audit-ready and closing the gaps the external auditors flag.
+
+ - Clear tax notices, registrations, estimated payments, and tax authority information requests end to end across every jurisdiction we file in, escalating only the positions that need a judgment call.
+
+WHAT WE'RE LOOKING FOR
+
+The below is a starting point. We always make space for exceptional people, so if you don't fit this role exactly, tell us where you would. https://jobs.ashbyhq.com/fluidstack/05c2e69c-42f9-4fcb-9cf0-a467aaf98f1c
+
+ - 5+ years of progressive tax experience at a national accounting firm or scrappy in-house tax department.
+
+ - You've prepared public company ASC 740 provision workpapers end to end, quarter after quarter, from the rate reconciliation through deferreds and valuation allowance, and they held up under a Big Four audit and a 10-Q or 10-K review.
+
+ - You've worked the Subchapter C side of a consolidated group: consolidated return mechanics, E&P and stock basis, intercompany transactions, and the state separate-company overlay.
+
+ - You've run a multi-entity compliance calendar with an outside provider, including the data requests, the review cycle, and the sign-offs, and hit every deadline without an unplanned extension.
+
+ - You've pulled tax data out of an ERP yourself (trial balances, fixed asset registers, intercompany detail) and automated the schedules on top of it, with queries, scripts, or AI tools, rather than rebuilding them by hand each quarter.
+
+ - You've handled entity formation and information reporting end to end, SS-4s, Form 8832 elections, W-9s, and the annual 1099 cycle, and cleared the notices that followed without the issue coming back.
+
+ - You've maintained SOX control evidence for a tax function, or written a control narrative that an auditor then tested.
+
+ - You write a workpaper or memo that a lead can review and sign in one pass, with the support attached and the open questions named.
+
+ - Bonus: Advanced tax credentials (CPA, Master's in Taxation). Provision and compliance software (OneSource, Corptax). ERP data work (NetSuite, SuiteQL). Scripting and data tooling (Python, SQL). International compliance coordination (UK, Luxembourg, France).
+
+SALARY & BENEFITS
+
+ - Competitive total compensation package (salary + equity).
+
+ - Retirement or pension plan, in line with local norms.
+
+ - Health, dental, and vision insurance.
+
+ - Generous PTO policy, in line with local norms.
+
+We are committed to pay equity and transparency.
+
+Fluidstack is an Equal Employment Opportunity Employer. All qualified applicants will receive consideration for employment without regard to race, color, religion, sex, national origin, sexual orientation, gender identity, disability and protected veterans’ status, or any other characteristic protected by law. Fluidstack will consider for employment qualified applicants with arrest and conviction records pursuant to applicable law.
+
+Applicant Privacy Notice https://fluidstack.io/legal/applicant-privacy-notice
+AI Screening Notice https://fluidstack.io/legal/ai-screening-notice
+Ashby Bias Audit https://fluidstack.io/legal/ashby-bias-audit
+
+You will receive a confirmation email once your application has successfully been accepted. If there is an error with your submission and you did not receive a confirmation email, please email careers@fluidstack.io with your resume/CV, the role you've applied for, and the date you submitted your application-- someone from our recruiting team will be in touch.
