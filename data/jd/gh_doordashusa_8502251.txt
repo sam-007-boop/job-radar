@@ -1,0 +1,41 @@
+DoorDash — Operations Manager, Inventory
+https://job-boards.greenhouse.io/doordashusa/jobs/8502251
+
+About the Team 
+ DoorDash Labs is an independent team within DoorDash. We explore robotics and automation to transform last-mile logistics in the long term. If you have a passion for applying robotics solutions in a service used by millions of people, then we want to talk to you! 
+ Our Technical Operations team keeps that fleet on the road, running the depots and service hubs in our operating markets where robots are maintained, repaired, and returned to service. As we open new markets and bring new platforms online, we are building the parts and inventory function the whole service operation runs on. 
+ About the Role 
+ Keeping robots productive and out on the road is our number one goal. Waiting on parts is one of the single biggest reasons a robot stays off the road, and this role is dedicated to solving that problem statement end to end. You will own how we forecast, stock, and position every part across our service network, resolve shortages, and make our inventory records something the team can trust. You will also lead the material handlers and inventory specialists who run our inventory operation today, and grow that team as the fleet expands into new markets. 
+ You will report to the Senior Manager, Technical Operations. We expect this role to be primarily onsite at a service hub, with regular travel between sites. 
+ You’re excited about this opportunity because you will… 
+
+ Own parts strategy end to end, from setting stocking levels across a wide-spanning direct/indirect bill-of-materials to planning inventory for a new robot platform ahead of its launch. 
+ Partner with sourcing and suppliers on a daily shortage burn-down that directly shortens how long a robot waits for repair, and own the “Parts Hold” metric and its impact on overall fleet uptime. 
+ Partner closely with Reliability engineering teams to understand the root cause of part failures, translate those into reliability improvements, and coordinate the logistics behind the rollout of those fixes fleet-wide. 
+ Build the inventory data foundation the service operation depends on, including accurate on-hand counts, cycle counts, and part compatibility records. 
+ Design a standard hub inventory layout that repeats across new sites, and build the business case for third-party warehousing as we scale. 
+ Manage and grow a team of material handlers and logistics specialists, and own the cross-functional work with sourcing, hardware engineering, and finance. 
+
+ We’re excited about you because… 
+
+ You have 6+ years of experience in service parts, spare parts planning, or inventory management supporting a field service, manufacturing, or hardware operation. 
+ You have managed a team, including hourly warehouse or material handling staff, and have grown one as an operation scaled. 
+ You have set stocking levels, reorder points, and critical part tiers, and can point to the reduction in downtime or shortages that followed. 
+ You are comfortable owning inventory data in a system of record, including cycle counts, bill of materials changes, and part revision control. 
+ You have worked directly with suppliers and third-party logistics providers on lead times, escalations, and returns of failed parts. 
+ Experience in robotics, autonomous systems, electric vehicles, aircraft, or similar complex systems (preferred) 
+ Mobile/field service background (preferred) 
+ Familiarity with service platforms like MaintainX, JIRA, or similar (preferred) 
+ Exposure to technical environments (diagnostics, APIs, scripting, Python, GitHub) (nice to have) 
+ Believe in 1% improvement every day 
+ Valid U.S. drivers license required and a successful completion of MVR required 
+ About DoorDash 
+ At DoorDash, our mission to empower local economies shapes how our team members move quickly, learn, and reiterate in order to make impactful decisions that display empathy for our range of users—from Dashers to merchant partners to consumers. We are a technology and logistics company that started by enabling door-to-door delivery, and we are looking for team members who can help us go from a company that is known as the place you order food to a company that people turn to for any and all goods. DoorDash is growing rapidly and changing constantly, which gives our team members the opportunity to share their unique perspectives, solve new challenges, and own their careers. We're committed to supporting employees’ happiness, healthiness, and overall well-being by providing comprehensive benefits and perks including premium healthcare, wellness expense reimbursement, paid parental leave and more. 
+ Our Commitment to Diversity and Inclusion 
+ We’re committed to growing and empowering a more inclusive community within our company, industry, and cities. That’s why we hire and cultivate diverse teams of people from all backgrounds, experiences, and perspectives. We believe that true innovation happens when everyone has room at the table and the tools, resources, and opportunity to excel. 
+ Statement of Non-Discrimination: In keeping with our beliefs and goals, no employee or applicant will face discrimination or harassment based on: race, color, ancestry, national origin, religion, age, gender, marital/domestic partner status, sexual orientation, gender identity or expression, disability status, or veteran status. Above and beyond discrimination and harassment based on “protected categories,” we also strive to prevent other subtler forms of inappropriate behavior (i.e., stereotyping) from ever gaining a foothold in our office. Whether blatant or hidden, barriers to success have no place at DoorDash. We value a diverse workforce – people who identify as women, non-binary or gender non-conforming, LGBTQIA+, American Indian or Native Alaskan, Black or African American, Hispanic or Latinx, Native Hawaiian or Other Pacific Islander, differently-abled, caretakers and parents, and veterans are strongly encouraged to apply. Thank you to the Level Playing Field Institute for this statement of non-discrimination. 
+ Pursuant to the San Francisco Fair Chance Ordinance, Los Angeles Fair Chance Initiative for Hiring Ordinance, and any other state or local hiring regulations, we will consider for employment any qualified applicant, including those with arrest and conviction records, in a manner consistent with the applicable regulation. 
+ If you need any accommodations, please inform your recruiting contact upon initial connection. 
+ Notice Regarding Use of AI and Automated Tools: To streamline our hiring process, DoorDash utilizes an automated recruitment tool called Metaview. 
+ How it works:  Metaview assists our recruiting team by evaluating job related qualifications and characteristics in connection with hiring. The tool is designed and used to support - rather than replace - human decision-making; trained personnel make final decisions with meaningful human review and oversight, and DoorDash does not use Metaview or other AI-enabled tool  in a manner that has the effect of subjecting applicants or employees to discrimination based on any protected characteristic or proxy or for engaging in any protected activity under applicable law. 
+ Data Retention, Privacy & Bias Audit: Data collected during this process is retained in accordance with our Candidate Privacy Policy https://help.doordash.com/en-us/legal/article/ax-privacy-notice and applicable state laws. In compliance with New York City Local Law 144, the independent bias audit summary for Metaview is publicly available for review at https://trust.warden-ai.com/metaview/application-review .

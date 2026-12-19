@@ -1,20 +1,28 @@
-# Fresh roles — 2026-12-18 11:34 ET
+# Fresh roles — 2026-12-19 07:18 ET
 
-16 new finance roles posted today or yesterday.
+24 new finance roles posted today or yesterday.
 
-- **Amazon (incl. AWS data-center finance)** — [Finance Manager, AWS Supply Chain Finance, AWS Supply Chain Finance](https://www.amazon.jobs/en/jobs/10632688/finance-manager-aws-supply-chain-finance-aws-supply-chain-finance) · Seattle, Washington, USA · posted 2026-12-17 · AI x finance
-- **Anduril** — [Senior Kitchen Operations Manager](https://boards.greenhouse.io/andurilindustries/jobs/5329593007?gh_jid=5329593007) · Costa Mesa, California, United States · posted 2026-12-17 · AI x finance
-- **Anthropic** — [Incentive Operations Manager](https://job-boards.greenhouse.io/anthropic/jobs/5491596008) · San Francisco, CA | New York City, NY · posted 2026-12-17 · AI x finance
-- **Crusoe** — [Senior Financial Analyst, Cloud Product Finance](https://jobs.ashbyhq.com/Crusoe/361a5ead-f053-41f5-b233-428ba80cb17b) · Denver, CO - US · posted 2026-12-17 · AI x finance
-- **EliseAI** — [Revenue Operations Associate](https://jobs.ashbyhq.com/EliseAI/a9f880a6-6dfd-4e12-91a4-87ae2d491285) · New York City · posted 2026-12-17 · AI x finance
-- **Fluidstack** — [Tax Operations Manager](https://jobs.ashbyhq.com/fluidstack/9c631946-c98f-4436-9952-513c7f93716d) · Austin, TX · posted 2026-12-17 · AI x finance
-- **Glean** — [Manager, AIOL (Financial Services)](https://job-boards.greenhouse.io/gleanwork/jobs/4765701005) · Remote - US · posted 2026-12-17 · AI x finance
-- **Grafana** — [Deal Manager, Commercialization & Pricing | United States | Remote](https://job-boards.greenhouse.io/grafanalabs/jobs/6298184004) · United States (Remote) · posted 2026-12-18 · AI x finance
-- **OpenAI** — [Forward Deployment Strategy & Operations](https://jobs.ashbyhq.com/openai/e86c5c00-30b7-4f96-a757-bf85629902b9) · San Francisco · posted 2026-12-17 · AI x finance
-- **Stripe** — [Finance & Strategy Analyst Rotational Program](https://stripe.com/jobs/search?gh_jid=8325189) · San Francisco · posted 2026-12-17 · AI x finance
-- **Stripe** — [Finance & Strategy Intern](https://stripe.com/jobs/search?gh_jid=8496305) · San Francisco, New York · posted 2026-12-17 · AI x finance
-- **(see posting)** — [2028 Summer Financial Analyst - Power, Utilities & Renewables (Class of 2029) - New York](https://www.builtinnyc.com/job/2028-summer-financial-analyst-power-utilities-renewables-class-2029-new-york/13758926) ·  · posted 2026-12-18 · Mixed · via Built In NYC
-- **(see posting)** — [Financial Analyst](https://www.builtinnyc.com/job/financial-analyst/13742713) ·  · posted 2026-12-18 · Mixed · via Built In NYC
-- **(see posting)** — [Manager, FP&A](https://www.builtinnyc.com/job/senior-manager-product-finance/12077894) ·  · posted 2026-12-18 · Mixed · via Built In NYC
-- **Commonwealth Fusion Systems** — [Senior Power Business Research and Analytics Manager](https://jobs.lever.co/cfsenergy/724fff62-e850-4342-94a5-6d3768bb0993) · Devens, MA · posted 2026-12-17 · PE / infra
-- **Weill Cornell Medicine** — [Accountant II, Financial Reporting (Hybrid)](https://jobs.weill.cornell.edu/NY/job/New-York-Accountant-II%2C-Financial-Reporting-%28Hybrid%29-NY-10022/1454914000/) ·  · posted 2026-12-18 · University (cap-exempt)
+- **Anduril** — [Financial Analyst II, Production](https://boards.greenhouse.io/andurilindustries/jobs/5330726007?gh_jid=5330726007) · Costa Mesa, California, United States · posted 2026-12-18 · AI x finance
+- **Anthropic** — [Financial Controls & Governance, Corporate Controllership](https://job-boards.greenhouse.io/anthropic/jobs/5514347008) · San Francisco, CA; Seattle, WA · posted 2026-12-18 · AI x finance
+- **Microsoft (incl. datacenter finance)** — [Regional Workplace Strategist](https://apply.careers.microsoft.com/careers/job/1970393557137697) · United States, Washington, Redmond · posted 2026-12-18 · AI x finance
+- **Microsoft (incl. datacenter finance)** — [Senior Finance Manager, Frontier Industry Advisory - Microsoft Frontier Company](https://apply.careers.microsoft.com/careers/job/1970393557055357) · United States, Washington, Redmond; United States, Georgia, Atlanta · posted 2026-12-18 · AI x finance
+- **Affirm** — [Staff Product Manager, Open Banking](https://job-boards.greenhouse.io/affirm/jobs/8237469003) · Remote US · posted 2026-12-18 · Analytics
+- **Coinbase** — [People Operations Associate Generalist](https://www.coinbase.com/careers/positions/8501912?gh_jid=8501912) · Remote - USA · posted 2026-12-18 · Analytics
+- **DoorDash** — [Manager, Strategy & Operations - Drive](https://job-boards.greenhouse.io/doordashusa/jobs/8500316) · New York City, NY; United States - Remote · posted 2026-12-18 · Analytics
+- **DoorDash** — [Operations Manager, Inventory](https://job-boards.greenhouse.io/doordashusa/jobs/8502251) · Mesa, AZ · posted 2026-12-18 · Analytics
+- **Gusto** — [Credit Operations Analyst](https://job-boards.greenhouse.io/gusto/jobs/8477513) · Denver, CO - Hybrid · posted 2026-12-18 · Analytics
+- **Gusto** — [Risk Operations Specialist, SMB Banking](https://job-boards.greenhouse.io/gusto/jobs/8477517) · Denver, CO - Hybrid · posted 2026-12-18 · Analytics
+- **JPMorgan Chase** — [Senior Associate, Product Manager – Open Banking](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210787803) · New York, NY, United States · posted 2026-12-18 · IB
+- **JPMorgan Chase** — [JPM Wealth Management -Business Operations Analyst, Self Directed Investing](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817031) · NY, United States · posted 2026-12-18 · IB
+- **JPMorgan Chase** — [Time Series Analytics - Market Risk - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817076) · Jersey City, NJ, United States · posted 2026-12-18 · IB
+- **JPMorgan Chase** — [Consumer & Community Banking Strategy - Senior Associate](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210817140) · New York, NY, United States · posted 2026-12-18 · IB
+- **JPMorgan Chase** — [Public Finance - Digital Products - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818458) · San Francisco, CA, United States · posted 2026-12-18 · IB
+- **JPMorgan Chase** — [Public Finance – Real Estate Infrastructure Development Team - Analyst](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818470) · New York, NY, United States · posted 2026-12-18 · IB
+- **(see posting)** — [Cloud Financial Analyst (FinOps)](https://www.builtinnyc.com/job/cloud-financial-analyst-finops/13780413) ·  · posted 2026-12-19 · Mixed · via Built In NYC
+- **(see posting)** — [Financial Analyst, Corporate FP&A](https://www.builtinnyc.com/job/financial-analyst-corporate-fp/13797728) ·  · posted 2026-12-19 · Mixed · via Built In NYC
+- **(see posting)** — [Financial Analyst, G&A](https://www.builtinnyc.com/job/financial-analyst-g/13797727) ·  · posted 2026-12-19 · Mixed · via Built In NYC
+- **(see posting)** — [Financial Analyst](https://www.builtinnyc.com/job/financial-analyst/13787822) ·  · posted 2026-12-19 · Mixed · via Built In NYC
+- **(see posting)** — [Associate Director, Financial Planning - FP&A (Hybrid)](https://www.builtinnyc.com/job/associate-director-financial-planning-fp-hybrid/13776781) ·  · posted 2026-12-19 · Mixed · via Built In NYC
+- **(see posting)** — [Strategic Finance Associate](https://www.builtinnyc.com/job/strategic-finance-associate/13799852) ·  · posted 2026-12-19 · Mixed · via Built In NYC
+- **(see posting)** — [Senior Finance Analyst, Strategic Planning](https://www.builtinnyc.com/job/senior-finance-analyst-strategic-planning/13770111) ·  · posted 2026-12-19 · Mixed · via Built In NYC
+- **Rutgers University** — [Associate Data Analyst](https://jobs.rutgers.edu/postings/286114) ·  · posted 2026-12-19 · University (cap-exempt)

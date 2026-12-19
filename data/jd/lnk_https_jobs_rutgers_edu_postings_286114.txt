@@ -1,0 +1,359 @@
+Rutgers University — Associate Data Analyst
+https://jobs.rutgers.edu/postings/286114
+
+Rutgers University Employment Opportunities | Associate Data Analyst 
+
+- 
+
+- 
+
+ - 
+ - 
+ - 
+ - 
+ - 
+ - 
+ - 
+ - 
+ - 
+
+ - 
+ - 
+
+ Skip to Main Content 
+
+ Universitywide | New Brunswick | Newark | Camden | RBHS 
+
+ University Search 
+
+ University Human Resources Home 
+
+ Employment Opportunities 
+
+ - 
+ Home 
+
+ - 
+ Search Jobs 
+
+ - 
+ Job Alerts 
+
+ - 
+ Log In /Create Account 
+
+ - 
+ Help 
+
+ - Why Work at Rutgers? 
+
+ - Rutgers Edge 
+
+ - The RU Commitment 
+
+ - Benefits Information 
+
+ - Information for New Employees 
+
+ - URA-AFT Job Postings 
+
+ - Rutgers University Foundation Job Postings 
+
+ Associate Data Analyst
+
+ Below you will find the details for the position including any supplementary documentation and questions you should review before applying for the opening.  To apply for the position, please click the Apply for this Job link/button.
+
+ If you would like to bookmark this position for later review, click on the Bookmark link.  If you would like to print a copy of this position for your records, click on the Print Preview link.
+
+ Bookmark this Posting 
+ Print Preview |
+ Apply for this Job 
+
+ Position Details
+
+ Position Information
+
+ Recruitment/Posting Title 
+ Associate Data Analyst 
+
+ Job Category 
+ Staff & Executive - Information Technology 
+
+ Department 
+ University Ethics & Compliance 
+
+ Overview 
+ Rutgers, The State University of New Jersey, is a leading national research university and the State of New Jersey’s preeminent, comprehensive public institution of higher education. As one of the largest employers in the State of New Jersey, Rutgers University is committed not only to the students and the State that we serve, but also to the faculty and staff who work on our campuses. 
+
+ For two consecutive years, Rutgers is ranked on Forbes’ list of America’s Best Large Employers. Rutgers holds #64 of 500 employers and is the #1 New Jersey employer on the publication’s 2023 list. Rutgers’ commitment to its employees includes maintaining and fostering a safe, diverse, and respectful workplace environment, creating employment opportunities for our nation’s military veterans, and ensuring accessibility and accommodation for individuals with disabilities. 
+
+ Posting Summary 
+ Rutgers, The State University of New Jersey is seeking an Associate Data Analyst for University Ethics and Compliance. Reporting to the Senior Vice President and University Chief Risk Officer, the Associate Data Analyst develops and maintains data systems, workflows, and analytics that support compliance and risk management across the university. Using Microsoft Power Platform and related tools, the analyst manages compliance inventories, risk matrices, assessment workflows, corrective action tracking, dashboards, and reports. The role gathers and validates data, identifies, trends and gaps, and coordinates projects and process improvements. Working independently within established policies, the analyst uses professional judgement to develop reliable solutions and supports university wide visibility and decision making within an R1 research university environment. 
+
+ Among the key duties of this position are the following: 
+- Defines analytics and reporting requirements.
+
+- Partners with compliance stakeholders to translate reporting needs into clear metrics, data definitions, analytical methods, and reporting specifications.
+
+- Documents assumptions and identify appropriate data sources to support consistent university-wide compliance monitoring, risk assessment, reporting, and decision-making.
+
+- Coordinates and validates compliance data.
+
+- Coordinates the collection and integration of compliance and risk data from relevant offices and systems.
+
+- Checks data for completeness and consistency, resolves discrepancies with data owners, and documents data sources, definitions, and the validation process.
+
+- Develops and maintains analytics tools.
+
+- Builds and maintain data models, dashboards, reports, and related workflows using Dataverse, Power BI, Power Apps, Power Automate, and other approved applications.
+
+- Analyzes trends, exceptions, and data-quality issues; recommends improvements to reporting processes and system functionality.
+
+- Serves as a functional administrator for compliance and risk management matrix. 
+
+- Communicates findings to stakeholders.
+
+- Prepares and presents clear reports, visualizations, and briefings for university leadership, compliance staff, and operational owners.
+
+- Explain key findings, limitations, and emerging issues, and support stakeholders using the information to inform decisions and follow up.
+
+- Identifies automation opportunities.
+
+- Coordinates analytical projects.
+
+- Coordinates discrete analytical projects from planning through delivery, including organizing stakeholder input, managing timelines, coordinating validation, and communicating completion.
+
+- Standardizes analytical processes.
+
+- Develops and documents repeatable analytical processes, data definitions, and reporting standards to improve the consistency, quality, and repeatability of compliance reporting.
+
+- Identifies automation opportunities.
+
+- Identifies opportunities to automate data collection, validation, and reporting workflows.
+
+- Coordinates with data partners on implementation and provides guidance to stakeholders on analytical methods and tools.
+
+- Ensures data governance, security, and integrity.
+
+- Implements and maintains appropriate data access controls, confidentiality safeguards, and data handling procedures for compliance analytics and reporting systems.
+
+- Reviews data access and sharing practices to ensure adherence to university privacy, security, and records management requirements.
+
+- Identifies potential data security and confidentiality risks and recommends appropriate corrective measures.
+
+- Performs other duties assigned.
+
+- Participates in departmental and university-wide initiatives, contributes to continuous process improvement, maintains current knowledge of emerging technologies and industry best practices, and performs other related duties and special projects as assigned, including but not limited to developing data matrices for the University community, in consultation with UEC and OCR leadership, Office of General Counsel, Office of Labor Relations, Office of Academic Labor Relations, and Office of Employment Equity, on a variety of topics, such as federal and state law, University policies, and collective negotiations agreements.
+
+ FLSA 
+ Exempt 
+
+ Grade 
+ 05 
+
+ Salary Details 
+
+ Minimum Salary 
+ 71447.000 
+
+ Mid Range Salary 
+ 90435.000 
+
+ Maximum Salary 
+ 109422.000 
+
+ Offer Information 
+ The final salary offer may be determined by several factors, including, but not limited to, the candidate’s qualifications, experience, and expertise, and availability of department or grant funds to support the position. We also take into consideration market benchmarks, if and when appropriate, and internal equity to ensure fair compensation relative to the university’s broader compensation structure. We are committed to offering competitive and flexible compensation packages to attract and retain top talent. 
+
+ Benefits 
+ Rutgers provides a comprehensive benefits package to eligible employees. The specific benefits vary based on the position and may include: 
+- Medical, prescription drug, and dental coverage
+
+- Paid vacation, holidays, and various leave programs
+
+- Competitive retirement benefits, including defined contribution plans and voluntary tax-deferred savings options
+
+- Employee and dependent educational benefits (when applicable)
+
+- Life insurance coverage
+
+- Employee discount programs
+
+ Position Status 
+ Full Time 
+
+ Working Hours 
+
+ Standard Hours 
+ 37.50 
+
+ Daily Work Shift 
+
+ Work Arrangement 
+ Consistent with the current application of Rutgers Policy 60.3.22 or the applicable provisions of relevant collective negotiations agreements, this position may be eligible for a hybrid work arrangement. Flexible work arrangements are not permanent, subject to change or discontinuation, and contingent on the employee receiving approval in the FlexWork@RU Application System. 
+
+ Union Description 
+ Administrators Confidential 
+
+ Payroll Designation 
+ PeopleSoft 
+
+ Seniority Unit 
+
+ Terms of Appointment 
+ Staff - 12 month 
+
+ Position Pension Eligibility 
+ ABP 
+
+ Qualifications
+
+ Minimum Education and Experience 
+
+- Bachelor’s degree in a related field, or an equivalent combination of education and relevant experience in data analysis, data management, and business intelligence principles and practices.
+
+- Two years of relevant experience in data analysis, reporting, and data management, to include at least one year of experience supporting compliance, risk, audit, or governance at an R1 higher education institution.
+
+ Certifications/Licenses 
+
+ Required Knowledge, Skills, and Abilities 
+
+- Demonstrated experience with data validation, dashboards, and communicating findings.
+
+- Demonstrated proficiency developing solutions in Power BI or comparable business intelligence software, along with Excel and SQL or equivalent tools.
+
+- Demonstrated experience and proficiency with Microsoft Power Platform and related applications, including:
+
+- Power Apps (applications and forms)
+
+- Power Automate (workflow automation)
+
+- Power BI (reporting and dashboards)
+
+- Dynamics 365 applications
+
+- Dataverse (data management and integration)
+
+- Knowledge of data modeling, Power Query, DAX , or comparable capabilities is expected where relevant to assigned responsibilities.
+
+- Analytical methods and business requirements analysis to develop analytical approaches that address business objectives.
+
+- Data modeling, data validation, and business intelligence tools to develop reliable, validated data models and reporting solutions.
+
+- Data interpretation, visualization, and communication techniques to clearly communicate findings and actionable recommendations.
+
+- Data standardization, analytical methodologies, and technical documentation to establish consistent measures and documented, reproducible methodologies.
+
+- Analytical project management and prioritization techniques to complete analytical projects completed within established priorities and time frames.
+
+- Process improvement, workflow automation, and reporting optimization techniques to improve reporting quality, efficiency, and usefulness.
+
+ Preferred Qualifications 
+ - Five or more years of progressively responsible experience in data analytics, business intelligence, or related functions.
+
+ Equipment Utilized 
+
+- Power Apps (applications and forms).
+
+- Power Automate (workflow automation).
+
+- Power BI (reporting and dashboards).
+
+- Dynamics 365 applications.
+
+- Dataverse (Microsoft Power Platform).
+
+ Physical Demands and Work Environment 
+ - The position operates in a standard office environment and involves extended periods of computer use while sitting or standing.
+
+ Special Conditions 
+
+ Posting Details
+
+ Posting Number 
+ 26ST2401 
+
+ Posting Open Date 
+ 12/18/2026 
+
+ Special Instructions to Applicants 
+
+ Regional Campus 
+ Rutgers University-New Brunswick 
+
+ Home Location Campus 
+ Downtown New Brunswick 
+
+ City 
+ New Brunswick 
+
+ State 
+ NJ 
+
+ Location Details 
+
+ Pre-employment Screenings
+ All offers of employment are contingent upon successful completion of all pre-employment screenings. 
+
+ Immunization Requirements
+ Under Policy 100.3.1 Immunization Policy for Covered Individuals , if employment will commence during Flu Season, Rutgers University may require certain prospective employees to provide proof that they are vaccinated against Seasonal Influenza for the current Flu Season, unless the University has granted the individual a medical or religious exemption. Additional infection control and safety policies may apply. Prospective employees should speak with their hiring manager to determine which policies apply to the role or position for which they are applying. Failure to provide proof of vaccination for any required vaccines or obtain a medical or religious exemption from the University will result in rescission of a candidate’s offer of employment or disciplinary action up to and including termination.
+
+ Equal Employment Opportunity Statement
+
+It is university policy to provide equal employment opportunity to all its employees and applicants for employment regardless of their race, creed, color, national origin, age, ancestry, nationality, marital or domestic partnership or civil union status, sex, pregnancy, gender identity or expression, disability status, liability for military service, protected veteran status, affectional or sexual orientation, atypical cellular or blood trait, genetic information (including the refusal to submit to genetic testing), or any other category protected by law. As an institution, we encourage all qualified applicants to apply. For additional information please see the Non-Discrimination Statement at the following web address: http://uhr.rutgers.edu/non-discrimination-statement 
+
+ Supplemental Questions
+
+ Required fields are indicated with an asterisk (*). 
+
+ - * 
+ Do you have a Bachelor’s degree in a related field, or an equivalent combination of education and relevant experience in data analysis, data management, and business intelligence principles and practices?
+
+ - Yes
+
+ - No
+
+ - * 
+ Do you have at least two years of relevant experience in data analysis, reporting, and data management, to include at least one year of experience supporting compliance, risk, audit, or governance at an R1 higher education institution?
+
+ - Yes
+
+ - No
+
+ Applicant Documents
+
+ Required Documents 
+
+ - Resume/CV
+
+ - Cover Letter/Letter of Application 
+
+ - List of Professional References (contact Info)
+
+ Optional Documents 
+
+ It is university policy to provide equal employment opportunity to all its employees and applicants for employment regardless of their race, creed, color, national origin, age, ancestry, nationality, marital or domestic partnership or civil union status, sex, pregnancy, gender identity or expression, disability status, liability for military service, protected veteran status, affectional or sexual orientation, atypical cellular or blood trait, genetic information (including the refusal to submit to genetic testing), or any other category protected by law. As an institution, we encourage all qualified applicants to apply. For additional information please see the Non-Discrimination Statement at the following web address: Non-Discrimination-Statement .
+
+In compliance with the Americans with Disabilities Act (ADA) and the New Jersey Law Against Discrimination (NJLAD), if you have a disability and would like to request an accommodation with regard to your access to and/or your participation in the application and selection processes (for example, the online application process or interviews), please call 848-932-3973 or e-mail us .
+
+ Rutgers University is an equal access/equal opportunity institution. If you have trouble accessing this page because of a disability, please contact us at 732.745.7378 or via email at OneSource@Rutgers.edu .
+
+ Rutgers University participates in the E-Verify program as required by law. Learn more about the E-Verify program .
+
+ For technical assistance with the applicant tracking system (login, filling out your application, resetting your password, etc.) please contact the ROCS Help Desk at 848-932-4444 or ROCS@hr.rutgers.edu .
+
+To learn more about Rutgers University’s commitment to diversity and inclusion on its campuses, click here .
+
+ Copyright © 2014 , Rutgers, The State University of New Jersey, an equal opportunity, affirmative action institution.
+
+ Contact RU-info at 732-445-info (4639) | Questions? Ask Colonel Henry or text us at 732-662-2664. 
+
+ To ensure the security of your data, you will be logged out due to inactivity in 3 minutes at
+
+ .
+
+ Any data not saved will be lost.
+
+ Click 'OK' to keep your session active.
+
+ -
