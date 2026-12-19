@@ -1,0 +1,46 @@
+{
+ "company": "Anduril",
+ "role": "Financial Analyst II, Production",
+ "variant": "finance-core",
+ "job_url": "https://boards.greenhouse.io/andurilindustries/jobs/5330726007?gh_jid=5330726007",
+ "edits": [
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Benchmarked historical marketing-channel budget allocations against peers, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets, not diligence."
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed financial reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Accuracy fix: this was reconciliation, not diligence."
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Designed AI powered analytical dashboards integrating real-time metrics, turning operational data into clear reporting for leadership",
+   "why": "Posting: turn operational data into clear financial guidance for programs and leadership."
+  },
+  {
+   "old": "Conducted variance and sensitivity analyses on budget reallocation strategies to optimize resource deployment, enhance operating leverage, and strengthen financial planning",
+   "new": "Conducted variance and sensitivity analyses on budget reallocation strategies, presenting findings to cross-functional leaders",
+   "why": "Posting: comfortable communicating broadly with a lot of eyes on your work."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Anduril Manufacturing Finance Team,",
+  "paragraphs": [
+   "I'm applying for the Financial Analyst II role on the Manufacturing Finance team. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before school I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. I'm interested in this role because it owns the financials for a product portfolio and turns production data into decisions, which is the kind of hands-on finance work I want.",
+   "At Lenovo I built forecast models and scenario analyses that improved capital efficiency by 15%, ran variance and sensitivity analyses on budget reallocation, and designed dashboards that turned real-time metrics into reporting for leadership. At Thomson Reuters I worked in order management, handling cash flow analysis across 80%+ of inflows and supporting monthly P&L forecasting and close for the ANZ region.",
+   "I haven't worked in manufacturing finance yet, but I'm used to sitting close to operations, asking how a number was produced and explaining it clearly to the people who act on it. I'd welcome the chance to talk about the role."
+  ]
+ }
+}

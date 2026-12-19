@@ -1,0 +1,46 @@
+{
+ "company": "ClickHouse",
+ "role": "Commercial Operations Analyst",
+ "variant": "data-analytics",
+ "job_url": "https://jobs.ashbyhq.com/clickhouse/685848f9-336f-4331-bfab-31b6acaf2a9f",
+ "edits": [
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  },
+  {
+   "old": "Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "new": "Executed order and revenue reconciliation, achieving 85%+ accuracy in revenue recognition and reporting",
+   "why": "Accuracy fix (reconciliation, not diligence); posting: reconcile bookings into billing and revenue."
+  },
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Benchmarked historical marketing-channel budget allocations against peers, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets."
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, automating data extraction and quantifying ROI",
+   "why": "Accuracy fix: marketing-channel budgets, not portfolio investing."
+  },
+  {
+   "old": "Defined audience segmentation strategies and documented business requirements for campaign initiatives, translating stakeholder needs into dashboards that improved campaign ROI by 20%",
+   "new": "Documented business requirements for campaign initiatives, translating stakeholder needs into dashboards that improved campaign ROI by 20%",
+   "why": "Posting: document the process and contribute to requirements and testing."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear ClickHouse Revenue Operations Team,",
+  "paragraphs": [
+   "I'm applying for the Commercial Operations Analyst role. I'm an MBA Finance (STEM) candidate at Fordham Gabelli in New York, and before school I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. I'm interested in ClickHouse because usage-based pricing makes the path from quote to booking to revenue harder to get right, and I like work where getting the details right matters that much.",
+   "At Thomson Reuters I spent two and a half years as an Order Management Associate. I handled cash flow analysis covering 80%+ of inflows, worked on order-to-cash, where automation helped cut the cash conversion cycle by 20%, and handled reconciliation with 85%+ accuracy in revenue recognition and reporting. At Lenovo I documented business requirements for stakeholders and turned them into dashboards that improved campaign ROI by 20%.",
+   "That background fits the quote-to-order work here: processing orders accurately through quarter-end, catching problems before they reach billing, working closely with Accounting, and reporting on cycle time and exceptions. I've used Salesforce and SAP and I'm comfortable in spreadsheets. I'd welcome the chance to talk."
+  ]
+ }
+}
