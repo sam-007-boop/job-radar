@@ -1,0 +1,46 @@
+{
+ "company": "IBM",
+ "role": "AI-First Transformation - Strategy Consultant Intern",
+ "variant": "data-analytics",
+ "job_url": "https://jobs.managementconsulted.com/jobs/647381805/apply",
+ "edits": [
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  },
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Benchmarked historical marketing-channel budget allocations against peers, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets."
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, automating data extraction and quantifying ROI",
+   "why": "Accuracy fix: marketing-channel budgets, not portfolio investing; posting asks for ROI and value models."
+  },
+  {
+   "old": "Synthesized large datasets into executive-level reporting and dashboards, translating complex data into actionable insights for senior leadership on capital allocation and strategic planning",
+   "new": "Synthesized large datasets into executive-level reporting and dashboards, turning complex data into clear insights for senior leadership on marketing budget allocation and planning",
+   "why": "Accuracy fix (marketing budgets); posting asks for executive-level materials."
+  },
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to weigh budget allocation, improving capital efficiency by 15%",
+   "why": "Posting: build value and ROI models and multi-quarter plans."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear IBM AI-First Transformation Team,",
+  "paragraphs": [
+   "I'm applying for the AI-First Transformation Strategy Consultant Intern role in New York. I'm an MBA (STEM) candidate at Fordham Gabelli with full-time experience at JPMorgan Asset Management, Lenovo and Thomson Reuters before school. What draws me to this team is that it works on IBM's own workflows in Finance, Operations and Sales, so the ROI case for AI has to hold up inside the company, not only in a pitch.",
+   "At JPMorgan I built financial models to evaluate $10M+ in marketing-channel budget scenarios and quantify ROI, and I turned large datasets into executive-level reporting for senior leadership. At Lenovo I built forecasts and scenario analyses for budget allocation that improved capital efficiency by 15%, and I designed AI-powered dashboards that saved the team 4+ hours a week on reporting. Before that, at Thomson Reuters, I worked in order-to-cash and cash flow analysis, so I know what a finance workflow looks like from the inside.",
+   "That maps to the work described here: building value and ROI models for AI use cases, helping shape transformation roadmaps, and putting together clear materials for leadership. I'm comfortable in Excel, Tableau and SQL and I use AI tools every day. I'd welcome the chance to talk about the role."
+  ]
+ }
+}

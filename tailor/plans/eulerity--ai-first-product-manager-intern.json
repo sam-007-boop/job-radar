@@ -1,0 +1,46 @@
+{
+ "company": "Eulerity",
+ "role": "AI-First Product Manager Intern",
+ "variant": "data-analytics",
+ "job_url": "https://job-boards.greenhouse.io/eulerity/jobs/4737530006",
+ "edits": [
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  },
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Benchmarked historical marketing-channel budget allocations against peers, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets."
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, automating data extraction and quantifying ROI",
+   "why": "Accuracy fix: marketing-channel budgets, not portfolio investing; posting asks for ROI and value models."
+  },
+  {
+   "old": "Designed and deployed AI-powered analytical dashboards integrating real-time metrics, automating reporting workflows and saving 4+ hours/week",
+   "new": "Designed and shipped AI-powered dashboards with real-time metrics used by stakeholders, automating reporting and saving 4+ hours/week",
+   "why": "Posting: 'you've shipped something real' and 'genuinely AI-native'."
+  },
+  {
+   "old": "Defined audience segmentation strategies and documented business requirements for campaign initiatives, translating stakeholder needs into dashboards that improved campaign ROI by 20%",
+   "new": "Documented business requirements for campaign initiatives, translating stakeholder needs into dashboards that improved campaign ROI by 20%",
+   "why": "Posting: translate discussions into clear requirements, then measure what shipped."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Eulerity Product Team,",
+  "paragraphs": [
+   "I'm applying for the AI-First Product Manager Intern role starting in January. I'm an MBA (STEM) candidate at Fordham Gabelli in New York, and before school I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. Eulerity caught my attention because it puts AI marketing tools in the hands of franchise and local business owners, and most of my work so far has been about making campaign spend and results easier to understand.",
+   "At Lenovo I was a Senior Business Analyst. I documented business requirements for campaign initiatives and turned stakeholder needs into dashboards that improved campaign ROI by 20%, and I designed AI-powered analytical dashboards with real-time metrics that saved the team 4+ hours a week on reporting. At JPMorgan I built campaign analytics frameworks to track KPIs, which helped deliver a 135% increase in engagement while cutting media spend by up to 83%.",
+   "I haven't held a product manager title, so I'm not going to pretend otherwise. What I can bring is the habit of starting from the user's problem, writing it down clearly for the people building, and then checking the numbers after launch. I use AI tools every day and I'm comfortable working with data in SQL and Tableau. I'm in New York and can work in person in Midtown, and I'd welcome the chance to take part in the January hackathon."
+  ]
+ }
+}
