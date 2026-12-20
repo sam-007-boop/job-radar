@@ -30,7 +30,10 @@ BROWSER = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/
            "Accept-Language": "en-US,en;q=0.9"}
 TIMEOUT = 25
 
-# A title must name a finance area (or a business-operations area, Sam's fallback track). Generic words ("Analyst", "Associate", "Consultant", "Intern") never pass on their own.
+# Two buckets (Dec 19 2026, from Bishal's review): Finance, and Strategy & Technology (consulting, corporate/enterprise
+# strategy, product strategy, business-oriented PM, GTM/deployment strategy, BizOps only when planning-heavy).
+# A title must name one of these areas. Generic words ("Analyst", "Associate", "Consultant", "Intern") never pass on their own.
+# Plain data-analyst roles were dropped (deprioritized); business-ops titles still pass and are judged on the JD.
 INCLUDE = re.compile(
     r"financ|fp&a|fp & a|capital markets|capital solutions|corporate development|corp dev|strateg|invest|"
     r"m&a|mergers|acquisitions|treasury|valuation|private equity|private credit|credit (analyst|research|risk)|"
@@ -38,7 +41,9 @@ INCLUDE = re.compile(
     r"infrastructure (invest|finance|equity|debt|fund|banking|group)|digital infrastructure|"
     r"project finance|tax equity|structured finance|sustainab|\besg\b|impact invest|climate (finance|invest)|"
     r"energy transition|power markets|budget|endowment|banking|summer associate|\bmba\b|"
-    r"analytics|data analyst|bizops|business operations|economist|pricing|"
+    r"bizops|business operations|economist|pricing|"
+    r"management consult|strategy consult|consulting (analyst|associate)|transformation|"
+    r"product manag|go[- ]to[- ]market|\bgtm\b|commerciali[sz]ation|deployment|"
     r"biz ops|business ops|strategy (&|and) operations|strategy & ops|operations strategy|"
     r"operations (analyst|associate|manager)|business analyst|revenue operations|finance operations|"
     r"order[- ]to[- ]cash|opportunity[- ]to[- ]cash|planning (&|and) operations|operations planning",
@@ -54,7 +59,8 @@ EXCLUDE = re.compile(
     r"banker|teller|branch|processing|dispute|loan (iq|documentation|servicing|closing)|collections|"
     r"\bkyc\b|\baml\b|fraud|accounts payable|accounts receivable|billing|payroll|bookkeep|"
     r"\btest|\bqa\b|quality|media|geolog|air quality|permitting|social consultant|"
-    r"events?\b|private client|financial advisor|wealth advisor|project manager|program manager",
+    r"events?\b|private client|financial advisor|wealth advisor|project manager|program manager|"
+    r"technical product|product manager,? (technical|platform|infrastructure|api|ml|ai platform)|deployment (engineer|specialist|technician)",
     re.I)
 US_STATES = ("alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|"
              "illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|"

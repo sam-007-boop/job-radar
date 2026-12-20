@@ -167,6 +167,19 @@ probe:
   - {name: Sacred Heart University, track: University (cap-exempt), first_seen: true, try: ["links:https://jobs.shu.edu/postings/search"]}
   - {name: UIDP job board, track: University (cap-exempt), first_seen: true, aggregator: true, try: ["links:https://uidp.careerwebsite.com/jobs/"]}
 
+  # --- Dec 19 2026 (Bishal's review): bulge-bracket banks, consulting firms, Forbes 2026 AI 50 names not yet covered ---
+  # Goldman Sachs and McKinsey use their own career sites that can't be read here; they come in through job-alert emails.
+  - {name: Morgan Stanley, track: IB, try: ["workday:ms|wd5|External", "workday:morganstanley|wd5|External"]}
+  - {name: Bank of America, track: IB, try: ["workday:ghr|wd1|Lateral-US", "workday:ghr|wd1|Campus"]}
+  - {name: Barclays, track: IB, try: ["workday:barclays|wd3|External_Career_Site_Barclays"]}
+  - {name: Deutsche Bank, track: IB, try: ["workday:db|wd3|DBWebsite"]}
+  - {name: UBS, track: IB, try: ["workday:ubs|wd3|UBS_Experienced_Professionals", "workday:ubs|wd3|UBS_Graduates"]}
+  - {name: Boston Consulting Group, track: Strategy & Tech, extra_titles: "^(senior )?consultant$|^(senior )?associate$|^consultant|^associate", try: ["workday:bcg|wd1|External", "workday:bcg|wd1|BCG"]}
+  - {name: Bain & Company, track: Strategy & Tech, extra_titles: "^(senior )?consultant|^associate consultant", try: ["workday:bain|wd1|External", "greenhouse:bain"]}
+  - {name: Cursor (Anysphere), track: AI x finance, try: ["ashby:cursor", "ashby:anysphere"]}
+  - {name: Surge AI, track: AI x finance, try: ["ashby:surge", "greenhouse:surgeai", "lever:surgeai"]}
+  - {name: SambaNova, track: AI x finance, try: ["greenhouse:sambanovasystems", "lever:sambanova", "ashby:sambanova"]}
+  - {name: Midjourney, track: AI x finance, try: ["greenhouse:midjourney", "ashby:midjourney"]}
   # --- guesses for target firms (2026-11-02); the source report shows which resolve ---
   - {name: JPMorgan Chase, track: IB, try: ["oracle:jpmc.fa.oraclecloud.com|CX_1001"]}
   - {name: SMBC, track: IB, try: ["workday:smbcgroup|wd1|SMBC_Careers", "workday:smbc|wd1|SMBC"]}
