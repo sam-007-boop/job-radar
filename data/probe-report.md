@@ -1,11 +1,11 @@
-# Source check — 2026-12-19 10:39 ET
+# Source check — 2026-12-20 07:18 ET
 
 - OK  CoreWeave -> greenhouse:coreweave (329 listings, 329 with a posting date)
-- OK  Anthropic -> greenhouse:anthropic (726 listings, 726 with a posting date)
+- OK  Anthropic -> greenhouse:anthropic (725 listings, 725 with a posting date)
 - OK  Together AI -> greenhouse:togetherai (81 listings, 81 with a posting date)
-- OK  Crusoe -> ashby:Crusoe (246 listings, 246 with a posting date)
+- OK  Crusoe -> ashby:Crusoe (245 listings, 245 with a posting date)
 - OK  Lambda -> ashby:Lambda (116 listings, 116 with a posting date)
-- OK  OpenAI -> ashby:openai (907 listings, 907 with a posting date)
+- OK  OpenAI -> ashby:openai (904 listings, 904 with a posting date)
 - --  Vantage Data Centers: no source resolved
 - OK  Intersect Power -> lever:intersect (25 listings, 25 with a posting date)
 - --  Blackstone: no source resolved
@@ -21,12 +21,12 @@
 - --  Guggenheim Securities: no source resolved
 - --  Guggenheim (campus): no source resolved
 - OK  Core Scientific -> workday:corescientific|wd108|corescientificcareers (28 listings, 28 with a posting date)
-- OK  STACK Infrastructure -> workday:stackinfra|wd108|STACK_AMER (45 listings, 45 with a posting date)
+- OK  STACK Infrastructure -> workday:stackinfra|wd108|STACK_AMER (44 listings, 44 with a posting date)
 - OK  Galaxy Digital (data centers) -> greenhouse:galaxydigitalservices (61 listings, 61 with a posting date)
 - OK  I Squared Capital -> greenhouse:handshakeisq (0 listings, 0 with a posting date)
 - OK  I Squared Capital (MBA) -> greenhouse:isqmba (0 listings, 0 with a posting date)
-- --  PJT Partners: no source resolved
-- --  PJT Partners (students): no source resolved
+- OK  PJT Partners -> workday:pjtpartners|wd1|Careers (44 listings, 0 with a posting date)
+- OK  PJT Partners (students) -> workday:pjtpartners|wd1|Students (17 listings, 0 with a posting date)
 - --  Moelis: no source resolved
 - OK  Lazard (professional) -> oracle:icbpjb.fa.ocs.oraclecloud.com|LazardProfessionalCareers (75 listings, 75 with a posting date)
 - OK  Lazard (students) -> oracle:icbpjb.fa.ocs.oraclecloud.com|LazardStudentCareers (75 listings, 75 with a posting date)
@@ -35,7 +35,7 @@
 - OK  Ramp -> ashby:ramp (183 listings, 183 with a posting date)
 - OK  Databricks -> greenhouse:databricks (745 listings, 745 with a posting date)
 - OK  Stripe -> greenhouse:stripe (741 listings, 741 with a posting date)
-- OK  Waymo -> greenhouse:waymo (313 listings, 313 with a posting date)
+- OK  Waymo -> greenhouse:waymo (312 listings, 312 with a posting date)
 - OK  Cognition -> ashby:cognition (181 listings, 181 with a posting date)
 - OK  Fireworks -> ashby:fireworks (102 listings, 102 with a posting date)
 - OK  Baseten -> ashby:baseten (111 listings, 111 with a posting date)
@@ -44,7 +44,7 @@
 - OK  Sierra -> ashby:sierra (192 listings, 192 with a posting date)
 - OK  ClickHouse -> ashby:clickhouse (227 listings, 227 with a posting date)
 - OK  Modal -> ashby:modal (70 listings, 70 with a posting date)
-- OK  Thinking Machines Lab -> ashby:thinkingmachines (54 listings, 54 with a posting date)
+- OK  Thinking Machines Lab -> ashby:thinkingmachines (53 listings, 53 with a posting date)
 - OK  Physical Intelligence -> ashby:physicalintelligence (40 listings, 40 with a posting date)
 - OK  Reflection -> ashby:reflectionai (40 listings, 40 with a posting date)
 - OK  Lovable -> ashby:lovable (78 listings, 78 with a posting date)
@@ -72,13 +72,13 @@
 - OK  Decagon -> ashby:decagon (87 listings, 87 with a posting date)
 - OK  Turbopuffer -> ashby:turbopuffer (8 listings, 8 with a posting date)
 - OK  Suno -> ashby:suno (44 listings, 44 with a posting date)
-- OK  Exa -> ashby:exa (73 listings, 73 with a posting date)
+- OK  Exa -> ashby:exa (70 listings, 70 with a posting date)
 - --  Cribl: no source resolved
 - OK  Fractile -> ashby:fractile (20 listings, 20 with a posting date)
 - OK  EliseAI -> ashby:eliseai (122 listings, 122 with a posting date)
 - OK  Runway AI -> ashby:runway (3 listings, 3 with a posting date)
 - OK  MatX -> ashby:matx (54 listings, 54 with a posting date)
-- OK  Wonderful -> ashby:wonderful (140 listings, 140 with a posting date)
+- OK  Wonderful -> ashby:wonderful (139 listings, 139 with a posting date)
 - OK  Factory -> ashby:factory (81 listings, 81 with a posting date)
 - OK  DensityAI -> greenhouse:densityai (32 listings, 32 with a posting date)
 - OK  Glean -> greenhouse:gleanwork (112 listings, 112 with a posting date)
@@ -103,15 +103,15 @@
 - OK  Bedrock Robotics -> ashby:bedrock-robotics (65 listings, 65 with a posting date)
 - OK  Simile -> ashby:simile (18 listings, 18 with a posting date)
 
-- OK  Built In NYC -> links:https://www.builtinnyc.com/jobs/finance;https://www.builtinnyc.com/job (155 listings, 0 with a posting date)
-- OK  Hacker News Who's Hiring -> hn:current (229 listings, 0 with a posting date)
-- OK  Remotive -> remotive:finance-legal (13 listings, 13 with a posting date)
+- OK  Built In NYC -> links:https://www.builtinnyc.com/jobs/finance;https://www.builtinnyc.com/job (155 listings, 1 with a posting date)
+- OK  Hacker News Who's Hiring -> hn:current (229 listings, 2 with a posting date)
+- OK  Remotive -> remotive:finance-legal (14 listings, 14 with a posting date)
 - --  Mizuho Americas: no source resolved
 - --  MUFG: no source resolved
 - --  Citi: no source resolved
 - --  CIBC (campus): no source resolved
 - --  Rothschild & Co: no source resolved
-- --  Piper Sandler: no source resolved
+- OK  Piper Sandler -> workday:pipersandler|wd501|Piper_Sandler_Careers (55 listings, 55 with a posting date)
 - --  Perella Weinberg: no source resolved
 - --  Neuberger Berman: no source resolved
 - OK  TPG (incl. TPG Rise) -> greenhouse:tpgcareers (10 listings, 10 with a posting date)
@@ -130,7 +130,7 @@
 - --  Guidehouse: no source resolved
 - --  Wood Mackenzie: no source resolved
 - OK  AlphaSights -> greenhouse:alphasights (66 listings, 66 with a posting date)
-- OK  Amazon (incl. AWS data-center finance) -> amazon:financial analyst;FP&A;corporate development;data center finance;energ (252 listings, 252 with a posting date)
+- OK  Amazon (incl. AWS data-center finance) -> amazon:financial analyst;FP&A;corporate development;data center finance;energ (251 listings, 251 with a posting date)
 - OK  Microsoft (incl. datacenter finance) -> microsoft:finance (10 listings, 10 with a posting date)
 - OK  Perplexity -> ashby:perplexity (152 listings, 152 with a posting date)
 - OK  ElevenLabs -> ashby:elevenlabs (87 listings, 87 with a posting date)
@@ -141,7 +141,7 @@
 - OK  Securitize -> greenhouse:securitize (9 listings, 9 with a posting date)
 - OK  Axial -> greenhouse:axial (1 listings, 1 with a posting date)
 - OK  Chime -> greenhouse:chime (76 listings, 76 with a posting date)
-- OK  Affirm -> greenhouse:affirm (219 listings, 219 with a posting date)
+- OK  Affirm -> greenhouse:affirm (218 listings, 218 with a posting date)
 - OK  Coinbase -> greenhouse:coinbase (221 listings, 221 with a posting date)
 - OK  Gusto -> greenhouse:gusto (82 listings, 82 with a posting date)
 - OK  Justworks -> greenhouse:justworks (89 listings, 89 with a posting date)
@@ -149,11 +149,11 @@
 - OK  Datadog -> greenhouse:datadog (392 listings, 392 with a posting date)
 - OK  Squarespace -> greenhouse:squarespace (20 listings, 20 with a posting date)
 - OK  Peloton -> greenhouse:peloton (50 listings, 50 with a posting date)
-- OK  Notion -> ashby:notion (173 listings, 173 with a posting date)
+- OK  Notion -> ashby:notion (172 listings, 172 with a posting date)
 - OK  Figma -> greenhouse:figma (152 listings, 152 with a posting date)
 - OK  Reddit -> greenhouse:reddit (175 listings, 175 with a posting date)
-- OK  Airbnb -> greenhouse:airbnb (189 listings, 189 with a posting date)
-- OK  DoorDash -> greenhouse:doordashusa (389 listings, 389 with a posting date)
+- OK  Airbnb -> greenhouse:airbnb (190 listings, 190 with a posting date)
+- OK  DoorDash -> greenhouse:doordashusa (388 listings, 388 with a posting date)
 - OK  Instacart -> greenhouse:instacart (82 listings, 82 with a posting date)
 - --  Adobe: no source resolved
 - --  Cornell University: no source resolved
@@ -164,9 +164,9 @@
 - --  Montefiore / Einstein: no source resolved
 - --  Rockefeller University: no source resolved
 - OK  NJ Innovation Institute -> smartrecruiters:NewJerseyInnovationInstitute (1 listings, 1 with a posting date)
-- OK  Columbia University -> sitemap:https://opportunities.columbia.edu/sitemap.xml (695 listings, 0 with a posting date)
+- OK  Columbia University -> sitemap:https://opportunities.columbia.edu/sitemap.xml (698 listings, 6 with a posting date)
 
-- OK  Anduril -> greenhouse:andurilindustries (2643 listings, 2643 with a posting date)
+- OK  Anduril -> greenhouse:andurilindustries (2644 listings, 2644 with a posting date)
 - OK  Canva -> smartrecruiters:Canva (39 listings, 39 with a posting date)
 - --  Applied Intuition: no source resolved
 - OK  Fal -> ashby:fal-ai (56 listings, 56 with a posting date)
@@ -180,7 +180,7 @@
 - --  VAST Data: no source resolved
 - --  Cyera: no source resolved
 - --  Rippling: no source resolved
-- OK  Grafana -> greenhouse:grafanalabs (110 listings, 110 with a posting date)
+- OK  Grafana -> greenhouse:grafanalabs (104 listings, 104 with a posting date)
 - --  Positron AI: no source resolved
 - --  Flapping Airplanes: no source resolved
 - --  DriveNets: no source resolved
@@ -189,13 +189,13 @@
 - --  Applied Compute: no source resolved
 - OK  DigitalBridge -> greenhouse:digitalbridge (6 listings, 6 with a posting date)
 - --  Carlyle: no source resolved
-- OK  Nebius -> greenhouse:nebius (319 listings, 319 with a posting date)
+- OK  Nebius -> greenhouse:nebius (318 listings, 318 with a posting date)
 - OK  Scale AI -> greenhouse:scaleai (152 listings, 152 with a posting date)
 - --  xAI: no source resolved
 - --  S&P Global: no source resolved
 - OK  Brex -> greenhouse:brex (283 listings, 283 with a posting date)
 - OK  Plaid -> ashby:plaid (129 listings, 129 with a posting date)
-- OK  Mercury -> greenhouse:mercury (61 listings, 61 with a posting date)
+- OK  Mercury -> greenhouse:mercury (60 listings, 60 with a posting date)
 - --  Moelis (campus): no source resolved
 - --  Princeton University: no source resolved
 - OK  Fordham University -> links:https://careers.fordham.edu/postings/search (31 listings, 0 with a posting date)
@@ -206,6 +206,17 @@
 - --  Rowan University: no source resolved
 - --  Sacred Heart University: no source resolved
 - --  UIDP job board: no source resolved
+- --  Morgan Stanley: no source resolved
+- --  Bank of America: no source resolved
+- --  Barclays: no source resolved
+- --  Deutsche Bank: no source resolved
+- --  UBS: no source resolved
+- --  Boston Consulting Group: no source resolved
+- --  Bain & Company: no source resolved
+- --  Cursor (Anysphere): no source resolved
+- --  Surge AI: no source resolved
+- OK  SambaNova -> greenhouse:sambanovasystems (97 listings, 97 with a posting date)
+- OK  Midjourney -> ashby:midjourney (10 listings, 10 with a posting date)
 - OK  JPMorgan Chase -> oracle:jpmc.fa.oraclecloud.com|CX_1001 (200 listings, 200 with a posting date)
 - --  SMBC: no source resolved
 - --  Nomura: no source resolved
@@ -225,7 +236,7 @@
 - --  Climatebase (NYC finance): no source resolved
 - OK  Vantage (vantage.sh) -> ashby:vantage (4 listings, 4 with a posting date)
 - --  Tropic: no source resolved
-- OK  PointFive -> ashby:pointfive (9 listings, 9 with a posting date)
+- OK  PointFive -> ashby:pointfive (8 listings, 8 with a posting date)
 - OK  OpenRouter -> ashby:openrouter (29 listings, 29 with a posting date)
 - OK  Finout -> ashby:finout (14 listings, 14 with a posting date)
 - OK  CloudZero -> ashby:cloudzero (12 listings, 12 with a posting date)
@@ -255,8 +266,6 @@
 - Houlihan Lokey (campus) (workday:hl|wd1|Campus): HTTPError 429 Client Error: Too Many Requests for url: https://hl.wd1.myworkdayjobs.com/wday/cxs/hl/Campus/jobs
 - Guggenheim Securities (workday:guggenheim|wd1|Guggenheim_Careers): HTTPError 429 Client Error: Too Many Requests for url: https://guggenheim.wd1.myworkdayjobs.com/wday/cxs/guggenheim/Guggenheim_Car
 - Guggenheim (campus) (workday:guggenheim|wd1|Guggenheim_Careers_Campus): HTTPError 429 Client Error: Too Many Requests for url: https://guggenheim.wd1.myworkdayjobs.com/wday/cxs/guggenheim/Guggenheim_Car
-- PJT Partners (workday:pjtpartners|wd1|Careers): HTTPError 429 Client Error: Too Many Requests for url: https://pjtpartners.wd1.myworkdayjobs.com/wday/cxs/pjtpartners/Careers/jobs
-- PJT Partners (students) (workday:pjtpartners|wd1|Students): HTTPError 429 Client Error: Too Many Requests for url: https://pjtpartners.wd1.myworkdayjobs.com/wday/cxs/pjtpartners/Students/job
 - Moelis (workday:moelis|wd1|Experienced-Hires): HTTPError 429 Client Error: Too Many Requests for url: https://moelis.wd1.myworkdayjobs.com/wday/cxs/moelis/Experienced-Hires/jobs
 - Prometheus (ashby:prometheus): HTTPError 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/prometheus
 - Abnormal AI (greenhouse:abnormalsecurity): HTTPError 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs
@@ -266,7 +275,6 @@
 - Citi (workday:citi|wd5|2): HTTPError 429 Client Error: Too Many Requests for url: https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs
 - CIBC (campus) (workday:cibc|wd3|campus): HTTPError 429 Client Error: Too Many Requests for url: https://cibc.wd3.myworkdayjobs.com/wday/cxs/cibc/campus/jobs
 - Rothschild & Co (workday:rothschildandco|wd3|RothschildAndCo_Lateral): HTTPError 429 Client Error: Too Many Requests for url: https://rothschildandco.wd3.myworkdayjobs.com/wday/cxs/rothschildandco/Roth
-- Piper Sandler (workday:pipersandler|wd501|Piper_Sandler_Careers): HTTPError 429 Client Error: Too Many Requests for url: https://pipersandler.wd501.myworkdayjobs.com/wday/cxs/pipersandler/Piper_Sa
 - Perella Weinberg (workday:pwp|wd1|PWP_Experienced_Opportunities): HTTPError 429 Client Error: Too Many Requests for url: https://pwp.wd1.myworkdayjobs.com/wday/cxs/pwp/PWP_Experienced_Opportunitie
 - Neuberger Berman (workday:nb|wd1|NBCareers): HTTPError 429 Client Error: Too Many Requests for url: https://nb.wd1.myworkdayjobs.com/wday/cxs/nb/NBCareers/jobs
 - Ardian (workday:ardian|wd103|ArdianCareers): HTTPError 429 Client Error: Too Many Requests for url: https://ardian.wd103.myworkdayjobs.com/wday/cxs/ardian/ArdianCareers/jobs
