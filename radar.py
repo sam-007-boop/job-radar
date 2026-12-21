@@ -60,7 +60,8 @@ EXCLUDE = re.compile(
     r"\bkyc\b|\baml\b|fraud|accounts payable|accounts receivable|billing|payroll|bookkeep|"
     r"\btest|\bqa\b|quality|media|geolog|air quality|permitting|social consultant|"
     r"events?\b|private client|financial advisor|wealth advisor|project manager|program manager|"
-    r"technical product|product manager,? (technical|platform|infrastructure|api|ml|ai platform)|deployment (engineer|specialist|technician)",
+    r"technical product|product manager,? (technical|platform|infrastructure|api|ml|ai platform|data)|"
+    r"data product|platform product|infrastructure product|deployment (engineer|specialist|technician)",
     re.I)
 US_STATES = ("alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|"
              "illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|"
