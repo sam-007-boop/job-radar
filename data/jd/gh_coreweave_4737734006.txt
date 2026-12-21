@@ -1,0 +1,62 @@
+CoreWeave — Manager, Water (Sustainability)
+https://coreweave.com/careers/job?4737734006&board=coreweave&gh_jid=4737734006
+
+CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines superior infrastructure performance with deep technical expertise to accelerate breakthroughs and turn compute into capability. Founded in 2017, CoreWeave became a publicly traded company (Nasdaq: CRWV) in March 2025. Learn more at  www.coreweave.com . 
+
+ What You’ll Do: 
+ The Sustainability team at CoreWeave is responsible for developing, implementing, and continuously improving the  sustainability strategy, and reporting practices across global operations. The team partners closely with data centre operations, engineering, procurement, finance, legal and leadership to ensure environmental performance, compliance, and transparency are embedded into how the business scales. 
+ About the role: 
+ As Water Manager, Sustainability, you’ll report to the Sustainability Director and lead the development and delivery of CoreWeave’s water accounting and stewardship programme across our global data centre portfolio. This is a hands-on role with responsibility for setting programme priorities and delivering them. You’ll build an auditable view of water use across our operations and value chain, then use it to recommend targets and guide decision-making. 
+ Key responsibilities 
+
+ Own the water stewardship roadmap. Set priorities, agree milestones and responsibilities with partner teams, and escalate issues that put delivery or reporting at risk. 
+ Set the water accounting methodology and data controls. Define reporting boundaries, metrics and estimation methods. Lead data collection and validation with site teams and suppliers, resolve material gaps, and maintain the documentation and evidence needed for assurance. 
+ Turn portfolio data into operational decisions. Track water withdrawal and consumption, water use effectiveness (WUE) where applicable, and how cooling technology affects water demand. Work with Engineering and Operations to evaluate trade-offs and prioritise site-level efficiency measures, taking local water risk into account. 
+ Recommend targets and lead implementation. Establish baselines, propose measurable water stewardship targets, and work with site and functional leads to agree delivery plans. Use dashboards to track progress, flag deviations and recommend corrective action to leadership. 
+ Drive reporting and supplier engagement. Partner with Procurement to clarify supplier water data and evidence requirements and improve coverage and quality. Lead preparation of water disclosures and coordinate assurance activities as needed. Assess how evolving reporting requirements and stewardship frameworks apply to CoreWeave. 
+
+ What you’ll bring 
+
+ Around five or more years of relevant experience in water stewardship, water accounting, environmental management or sustainability reporting, including responsibility for delivering a multi-stakeholder programme or substantial workstream from design through implementation. 
+ Experience designing or improving environmental data collection and reporting processes, including validating complex operational datasets, documenting assumptions and resolving data-quality issues. 
+ Working knowledge of water accounting and stewardship approaches, such as GRI 303, CDP Water Security, the Alliance for Water Stewardship Standard or emerging approaches to water accounting across operations and the value chain, such as WRI’s Water Scopes 1–3. 
+ A track record of getting technical teams, business stakeholders and external partners to agree on priorities and deliver against commitments, including when you don’t have direct authority. 
+ Ability to explain technical findings, quantify trade-offs and make clear recommendations to senior and non-technical audiences. 
+ A bachelor’s degree in environmental science, sustainability, engineering or a related discipline, or equivalent practical experience. 
+
+ Preferred qualifications 
+
+ Experience with water management in data centres, technology infrastructure or other industrial operations, including familiarity with cooling systems or facility water balances. 
+ Experience assessing site or basin water risk, evaluating water stewardship projects, and applying water accounting methods such as WRI’s Volumetric Water Benefit Accounting (VWBA). 
+ Experience preparing environmental disclosures for external assurance or managing the evidence and follow-up actions from an assurance engagement. 
+ Experience building performance dashboards in visualisation tools. 
+
+ The base salary range for this role is $157,000 to $210,000. The starting salary will be determined based on job-related knowledge, skills, experience, and market location. We strive for both market alignment and internal equity when determining compensation. In addition to base salary, our total rewards package includes a discretionary bonus, equity awards, and a comprehensive benefits program (all based on eligibility). 
+   What We Offer 
+ In addition to a competitive salary, we offer a variety of benefits to support your needs. The benefits below reflect our US-based offerings for full-time employees; for roles in other locations, benefits vary and are shared during the hiring process. These include: 
+
+ Medical, dental, and vision insurance - 100% paid for by CoreWeave 
+ Company-paid Life Insurance  
+ Voluntary supplemental life insurance  
+ Short and long-term disability insurance  
+ Flexible Spending Account 
+ Health Savings Account 
+ Tuition Reimbursement  
+ Ability to Participate in Employee Stock Purchase Program (ESPP) 
+ Mental Wellness Benefits through Spring Health  
+ Family-Forming support provided by Carrot 
+ Paid Parental Leave  
+ Flexible, full-service childcare support with Kinside 
+ 401(k) with a generous employer match 
+ Flexible PTO 
+ Catered lunch each day in our office and data center locations 
+ A casual work environment 
+ A work culture focused on innovative disruption 
+
+ California Applicants 
+ California Consumer Privacy Act  
+ Equal Opportunity & Accommodations 
+ CoreWeave is an equal opportunity employer, committed to fostering an inclusive and supportive workplace. All qualified applicants and candidates will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information. 
+ As part of this commitment and consistent with the Americans with Disabilities Act (ADA) , CoreWeave will ensure that qualified applicants and candidates with disabilities are provided reasonable accommodations for the hiring process, unless such accommodation would cause an undue hardship. If reasonable accommodation is needed, please contact: careers@coreweave.com . 
+ Export Control Compliance 
+ This position requires access to technology and/or source code subject to U.S. export control laws. Any such access will be provided only in compliance with applicable U.S. export control requirements. As part of the recruitment process, CoreWeave may request limited information reasonably necessary to assess applicable export-control requirements.
