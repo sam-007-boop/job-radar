@@ -1,0 +1,46 @@
+{
+ "company": "Melotech",
+ "role": "Founders Associate (Intern)",
+ "variant": "data-analytics",
+ "job_url": "https://www.linkedin.com/jobs/view/4480706275/",
+ "edits": [
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  },
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Benchmarked historical marketing-channel budget allocations against peers, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets. Posting: market and competitor research."
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, automating data extraction and quantifying ROI",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets."
+  },
+  {
+   "old": "Synthesized large datasets into executive-level reporting and dashboards, translating complex data into actionable insights for senior leadership on capital allocation and strategic planning",
+   "new": "Synthesized large datasets into executive-level reporting and dashboards, turning complex data into clear insights for senior leadership on marketing budget allocation and planning",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets. Posting: presentations, reports and KPI tracking."
+  },
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to weigh budget allocation, improving capital efficiency by 15%",
+   "why": "Posting: support the founder in prioritizing projects."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Melotech Team,",
+  "paragraphs": [
+   "I'm applying for the Founders Associate internship in New York. I'm an MBA (STEM) candidate at Fordham Gabelli, and before school I worked full time at JPMorgan Asset Management, Lenovo and Thomson Reuters. Media and music is where I'd like to put that experience to use. I negotiated and managed an INR 2.5M music sponsorship deal end to end, including the execution and how the money was used.",
+   "My background is mostly analytical. At JPMorgan I built models to evaluate $10M+ in marketing-channel budget scenarios and quantify ROI, tracked campaign KPIs across platforms, and turned large datasets into reporting for senior leadership. At Lenovo I built AI-powered dashboards that saved 4+ hours a week, and turned stakeholder needs into documented requirements that helped improve campaign ROI by 20%.",
+   "For a founder, that means someone who can take a loose question, do the market and competitor research, build the numbers and put it into a clear deck or brief. I haven't worked on a venture raise, but my MBA valuation work and my reporting background would help with pitch materials and investor questions. I'd welcome a conversation about what you need most right now."
+  ]
+ }
+}

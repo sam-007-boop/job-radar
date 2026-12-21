@@ -1,0 +1,56 @@
+{
+ "company": "Twitch",
+ "role": "Senior Financial Analyst, AI Transformation",
+ "variant": "finance-core",
+ "job_url": "https://job-boards.greenhouse.io/twitch/jobs/8931194002",
+ "edits": [
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios and quantify ROI",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets. Posting: financial models that evaluate usage and return."
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Benchmarked historical marketing-channel budget allocations against peers, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets."
+  },
+  {
+   "old": "Analyzed underperforming initiatives to reallocate funding toward higher-yield opportunities, improving overall capital productivity and driving a 1.5x increase in performance metrics",
+   "new": "Analyzed underperforming marketing channels to reallocate budget toward higher-yield ones, driving a 1.5x increase in performance metrics",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets."
+  },
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis, sector trends and performance data to support senior leadership on marketing budget allocation and planning",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets. Posting: clear materials for senior leadership."
+  },
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to weigh budget allocation, improving capital efficiency by 15%",
+   "why": "Posting: driver-based forecasting and annual planning."
+  },
+  {
+   "old": "Created data-driven pitch materials and AI powered analytical dashboards integrating predictive metrics and financial projections to support investment and funding decisions",
+   "new": "Built AI-powered analytical dashboards and data-driven materials integrating predictive metrics and financial projections to support funding decisions",
+   "why": "Posting: use AI tools to modernize FP&A reporting."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Twitch FP&A Team,",
+  "paragraphs": [
+   "I'm applying for the Senior Financial Analyst, AI Transformation role in New York. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, graduating in spring 2027, with full-time experience at JPMorgan Asset Management, Lenovo and Thomson Reuters before school. The part of this role that stands out to me is that it sits between FP&A and the AI tools, and also has to show whether spending on AI licenses and enterprise software is paying off.",
+   "At Lenovo I built forecasts, models and scenario analyses for budget allocation that improved capital efficiency by 15%, and built AI-powered dashboards that brought predictive metrics and financial projections into one place. At JPMorgan I built financial models to evaluate $10M in marketing-channel budget scenarios and quantify ROI, and prepared executive-level briefs for senior leadership. Earlier, at Thomson Reuters, I supported monthly P&L forecasting, variance analysis and closing for the ANZ region, so I have done the manual version of the work this team wants to modernize.",
+   "That gives me a practical base for the forecasting, variance and ROI work described here, and for working with technical teams on what an automated workflow needs to get right. I'm a finance person first, comfortable in Excel, Tableau and Python, and I use AI tools every day. I'd welcome the chance to talk about the role."
+  ]
+ }
+}

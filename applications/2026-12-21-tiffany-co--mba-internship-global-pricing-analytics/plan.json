@@ -1,0 +1,46 @@
+{
+ "company": "Tiffany & Co.",
+ "role": "MBA Internship - Global Pricing & Product Reporting Analytics",
+ "variant": "data-analytics",
+ "job_url": "https://hiringcafe.com/job/mba-internship-global-pricing-and-product-reporting-analytics-tiffany-7xahhiruu9adgbo5",
+ "edits": [
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  },
+  {
+   "old": "Conducted data-driven performance analysis and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment decisions",
+   "new": "Benchmarked historical marketing-channel budget allocations against peers, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets. Posting: competitive analysis."
+  },
+  {
+   "old": "Built financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI across portfolio scenarios",
+   "new": "Built financial models to evaluate $10M+ in marketing-channel budget scenarios, automating data extraction and quantifying ROI",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets. Posting: improve data collection and tools."
+  },
+  {
+   "old": "Synthesized large datasets into executive-level reporting and dashboards, translating complex data into actionable insights for senior leadership on capital allocation and strategic planning",
+   "new": "Synthesized large datasets into executive-level reporting and dashboards, turning complex data into clear insights for senior leadership on marketing budget allocation and planning",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets. Posting: KPI visuals and presenting findings."
+  },
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to weigh budget allocation, improving capital efficiency by 15%",
+   "why": "Posting: strong analytical skills, stated plainly."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Tiffany & Co. Global Pricing Team,",
+  "paragraphs": [
+   "I'm applying for the MBA Internship in Global Pricing & Product Reporting Analytics in New York. I'm an MBA (STEM) candidate at Fordham Gabelli with full-time experience at JPMorgan Asset Management, Lenovo and Thomson Reuters. The luxury side is not new to me. As an undergraduate I co-authored a published paper on how students in India decide to buy luxury goods, so I like that this role puts pricing and product data together.",
+   "Reporting and analysis have been a steady part of my work. At Lenovo I designed AI-powered dashboards with real-time metrics that automated reporting and saved 4+ hours a week, and I turned stakeholder needs into dashboards that improved campaign ROI by 20%. At JPMorgan I benchmarked marketing-channel budgets against peers, found 30% efficiency gains, and turned large datasets into executive-level reporting for senior leadership.",
+   "That is close to what the team describes: building reports and KPI visuals, running competitive analysis with category and zone leaders, and finding faster ways to handle the data. My main BI tool is Tableau, where I hold a certification, and I work in Excel, SQL and Python as well, so I expect to pick up your Power BI setup quickly. I graduate in spring 2027 and would be glad to talk through the program dates and how my timing fits."
+  ]
+ }
+}

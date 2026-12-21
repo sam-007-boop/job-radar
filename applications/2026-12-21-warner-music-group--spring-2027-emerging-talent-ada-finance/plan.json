@@ -1,0 +1,51 @@
+{
+ "company": "Warner Music Group",
+ "role": "Spring 2027 WMG Emerging Talent Associate Program (ADA), Finance placement",
+ "variant": "finance-core",
+ "job_url": "https://wmg.wd1.myworkdayjobs.com/wmgus/job/USA---New-York---1633-Broadway/Spring-2027-WMG-Emerging-Talent-Associate-Program--ADA-_R-028726",
+ "edits": [
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, researched sample size: 1000+ students, February 2019, Volume 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, February 2019, Volume 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  },
+  {
+   "old": "Built financial models to evaluate $10M in capital deployment strategies, quantifying ROI and optimizing returns",
+   "new": "Built financial models to evaluate $10M in marketing-channel budget scenarios and quantify ROI",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets."
+  },
+  {
+   "old": "Performed due diligence and peer benchmarking on historical capital allocations, identifying 30% efficiency gains to guide reinvestment and portfolio optimization decisions",
+   "new": "Benchmarked historical marketing-channel budget allocations against peers, identifying 30% efficiency gains to guide reinvestment decisions",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets."
+  },
+  {
+   "old": "Analyzed underperforming initiatives to reallocate funding toward higher-yield opportunities, improving overall capital productivity and driving a 1.5x increase in performance metrics",
+   "new": "Analyzed underperforming marketing channels to reallocate budget toward higher-yield ones, driving a 1.5x increase in performance metrics",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets."
+  },
+  {
+   "old": "Prepared executive-level investment briefs integrating financial analysis, sector trends, and performance data to support senior leadership in capital allocation and strategic planning",
+   "new": "Prepared executive-level briefs combining financial analysis, sector trends and performance data to support senior leadership on marketing budget allocation and planning",
+   "why": "Accuracy fix: JPMorgan was marketing-channel budgets. Posting: takes part in strategic meetings and business problems."
+  },
+  {
+   "old": "Forecast and developed models and scenario analyses to evaluate capital allocation, improved capital efficiency by 15%",
+   "new": "Built forecasts, models and scenario analyses to weigh budget allocation, improving capital efficiency by 15%",
+   "why": "Finance placement: forecasting and budget work stated plainly."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Warner Music Group Emerging Talent Team,",
+  "paragraphs": [
+   "I'm applying for the Spring 2027 Emerging Talent Associate Program at ADA, and my first choice is the Finance placement in New York. I'm an MBA Finance (STEM) candidate at Fordham Gabelli, and before school I worked full time at JPMorgan Asset Management, Lenovo and Thomson Reuters. I also have a real interest in the business side of music: I negotiated and managed an INR 2.5M music sponsorship deal from start to finish, including how the money was spent.",
+   "On the finance side, at Thomson Reuters I managed cash flow analysis covering 80%+ of total inflows and supported monthly P&L forecasting, variance analysis and closing for the ANZ region. At Lenovo I built forecasts and scenario analyses for budget allocation that improved capital efficiency by 15%. At JPMorgan I built models to evaluate $10M in marketing-channel budget scenarios and quantify ROI, which is close to a question any label services business has to answer about where marketing money works.",
+   "I'd bring that to the day-to-day work of the finance team and to the capstone project, and I'd like to learn how the numbers work behind independent artists and labels. I'm based in New York, so the hybrid setup at the Broadway office suits me. Thank you for considering me."
+  ]
+ }
+}
