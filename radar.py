@@ -42,7 +42,8 @@ INCLUDE = re.compile(
     r"project finance|tax equity|structured finance|sustainab|\besg\b|impact invest|climate (finance|invest)|"
     r"energy transition|power markets|budget|endowment|banking|summer associate|\bmba\b|"
     r"bizops|business operations|economist|pricing|"
-    r"management consult|strategy consult|consulting (analyst|associate)|transformation|"
+    r"management consult|strategy consult|consulting (analyst|associate)|transformation|prodmktg|"
+    r"(technology|tech|ai|gen ?ai|data (&|and) ai) (strategy )?consult|consulting,? (senior )?(analyst|associate|consultant)|"
     r"product manag|go[- ]to[- ]market|\bgtm\b|commerciali[sz]ation|deployment|"
     r"biz ops|business ops|strategy (&|and) operations|strategy & ops|operations strategy|"
     r"operations (analyst|associate|manager)|business analyst|revenue operations|finance operations|"
@@ -112,6 +113,8 @@ def extra_title_ok(title: str, pattern: str | None) -> bool:
 
 
 def title_ok(title: str) -> bool:
+    # Product marketing manager roles are kept (Dec 21 2026) even though other marketing titles are dropped.
+    title = re.sub(r"product marketing", "ProdMktg", title, flags=re.I)
     if not INCLUDE.search(title):
         return False
     return not EXCLUDE.search(title.replace("Associate Director", "AssocDir").replace("associate director", "AssocDir"))
