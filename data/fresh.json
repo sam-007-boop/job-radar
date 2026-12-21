@@ -1,4 +1,35 @@
 {
- "run": "2026-12-20 10:52 ET",
- "roles": []
+ "run": "2026-12-21 07:19 ET",
+ "roles": [
+  {
+   "jd": "data/jd/ab_openai_f50a8575_731e_4ce2_94c8_e28fb82adfb0.txt",
+   "company": "OpenAI",
+   "track": "AI x finance",
+   "via": "",
+   "title": "Technical Threat Investigator (Violent Activities)",
+   "location": "New York City",
+   "postedDate": "2026-12-20",
+   "postedLabel": "published",
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/openai/f50a8575-731e-4ce2-94c8-e28fb82adfb0",
+   "id": "ab:openai:f50a8575-731e-4ce2-94c8-e28fb82adfb0",
+   "list": "",
+   "adjacentRole": false
+  },
+  {
+   "jd": "data/jd/lnk_https_wellfound_com_jobs_5283884_account_executive_pricinghub.txt",
+   "company": "TensorZero",
+   "track": "AI x finance",
+   "via": "",
+   "title": "Account Executive (PricingHub)",
+   "location": "",
+   "postedDate": "2026-12-21",
+   "postedLabel": "new on board since last run",
+   "source": "links",
+   "url": "https://wellfound.com/jobs/5283884-account-executive-pricinghub",
+   "id": "lnk:https://wellfound.com/jobs/5283884-account-executive-pricinghub",
+   "list": "AI cost & spend",
+   "adjacentRole": true
+  }
+ ]
 }
