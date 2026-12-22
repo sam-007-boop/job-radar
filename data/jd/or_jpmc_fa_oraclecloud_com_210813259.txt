@@ -1,0 +1,34 @@
+JPMorgan Chase — Senior Product Delivery Associate- Client Onboarding Service Product & Transformation
+https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813259
+
+Be at the heart of transforming visions into market-ready products, while you navigate through and solve complex challenges. In this dynamic environment, you ensure smooth product delivery and support change initiatives, marking a significant step in your career growth and innovation journey. 
+  As a Senior Product Delivery Associate in Client Onboarding Service Product & Transformation you are trusted with enabling the delivery of products in a stable and scalable way. Work with cross-function teams, build key relationships, and enable the product to continuously deliver value. Y ou will drive the delivery of COS Product & Transformation priorities, with a specific focus on Navigator, translating strategic objectives into coordinated execution and measurable outcomes. You will independently manage assigned delivery workstreams across demand intake, planning, roadmap governance, testing, release management, operational readiness, and continuous improvement. 
+  Job responsibilities - Collaborates with the Product Delivery Manager to execute on key delivery tasks and identify ways to boost efficiencies
+- Supports the completion of change management activities across functional partners and monitors adherence to the firm’s risk, controls, compliance, and regulatory requirements
+- Raises blockers and other impediments to the Product Delivery Manager to manage dependencies and ensure adequate resources
+- Coordinate Navigator demand intake, ensuring feature requests and user feedback are complete, relevant, aligned with approved business cases, and ready for triage and prioritization.
+- Analyze intake data for recurring themes and insights; maintain accurate tracking of initiatives, JIRA deliverables, milestones, dependencies, owners, risks, and delivery status.
+- Support JIRA and PI milestone hygiene by applying standards, resolving incomplete or unmapped records, and escalating recurring data-quality issues.
+- Maintain roadmap views and support governance of changes to deliverables, scope, or target dates, including leadership review and approval.
+- Facilitate lead calls, process-alignment sessions, Council forums, and other governance meetings; document decisions and actions, and drive timely follow-up.
+- Coordinate release scope, schedules, testing and defect readiness, go/no-go preparation, implementation planning, operational handoffs, and weekend readiness; prepare decision-ready updates on risks, impacts, incidents, and outcomes.
+- Communicate delivery content, timing, dependencies, risks, trade-offs, and downstream impacts; maintain accurate, accessible Product Delivery resources in SharePoint and Confluence.
+- Promote consistent roles, JIRA standards, delivery controls, and operating practices; develop guidance and training, and improve delivery processes using data and feedback, including the controlled use of approved automation and AI tools with validation and human oversight.
+   Required qualifications, capabilities, and skills - 3+ years of experience or equivalent expertise in product management or a relevant domain area
+- Demonstrated performance in either product management or relevant domain area
+- Experience executing operational management and change readiness activities
+- Experience in product deployment processes 
+- Demonstrated experience or equivalent expertise in product delivery, product management, project execution, operations, change delivery, or a related discipline.
+- Proven ability to independently manage workstreams and coordinate delivery across multiple teams and stakeholders.
+- Strong organizational, analytical, problem-solving, and prioritization skills, including the ability to manage competing priorities and influence outcomes without direct authority.
+- Effective written and verbal communication skills, with the ability to present delivery progress, risks, trade-offs, and recommendations clearly.
+- Working knowledge of product delivery lifecycles, operational processes, change readiness, implementation activities, and delivery controls.
+- Ability to assess dependencies and readiness across interconnected processes, systems, teams, and business areas.
+- Proficiency in spreadsheets, presentations, reporting, and collaboration tools to manage delivery plans, analyze status and trends, and produce decision-ready reporting; applies sound judgement to resolve routine issues and escalate matters beyond assigned authority.
+   Preferred qualifications, capabilities, and skills - Developed knowledge of the product development life cycle  
+- Hands-on experience coordinating product releases, testing, implementation readiness, deployments, and operational handoffs. 
+- Experience partnering across Product, Technology, Operations, Risk, Controls, and other teams, with an understanding of operating models, workflows, governance, controls, and dependencies. 
+- Proven ability to improve workflows and processes, reducing manual effort, increasing efficiency, and strengthening reporting and documentation. 
+- Experience using approved automation or AI-enabled tools with appropriate controls, validation, monitoring, and human oversight. 
+- Ability to use delivery data and stakeholder feedback to measure outcomes and drive continuous improvement. 
+- Working knowledge of the COS P&T business, Navigator desktop application, and tools such as Pi, JIRA, SharePoint, and Confluence; experience supporting demand and roadmap governance, Council forums, release readiness and go/no-go decisions, and post-release reporting.

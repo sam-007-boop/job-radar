@@ -1,0 +1,72 @@
+CoreWeave — Staff Product Manager - Data Center Hardware Platforms
+https://coreweave.com/careers/job?4730293006&board=coreweave&gh_jid=4730293006
+
+CoreWeave is The Essential Cloud for AI™. Built for pioneers by pioneers, CoreWeave delivers a platform of technology, tools, and teams that enables innovators to build and scale AI with confidence. Trusted by leading AI labs, startups, and global enterprises, CoreWeave combines superior infrastructure performance with deep technical expertise to accelerate breakthroughs and turn compute into capability. Founded in 2017, CoreWeave became a publicly traded company (Nasdaq: CRWV) in March 2025. Learn more at  www.coreweave.com . 
+
+ About the Team 
+ You’ll own product strategy for the data center infrastructure behind CoreWeave’s AI cloud, from deciding which customer problems to solve to bringing new capabilities to market. Your choices about custom hardware and power management software will shape how quickly customers can start training and how reliably their jobs run. 
+ As an individual contributor on the Compute Hardware Product team, you’ll own a portfolio spanning rack-scale systems, power distribution, cooling, hardware telemetry and controls. At a site with no power to spare, for example, you’ll decide whether customers would get more compute from a new rack design or better software on existing racks. 
+ Key Responsibilities 
+
+ Set the platform strategy. Own the roadmap for rack-scale infrastructure. Work with CPU and GPU product teams to anticipate how future workloads will change power distribution, cooling and control requirements. 
+ Identify unmet customer needs. Combine customer interviews, operator feedback and fleet data with competitive analysis to decide where CoreWeave can improve workload performance or reliability. 
+ Lead CoreWeave’s custom hardware portfolio. Work with engineering and suppliers to decide what to build, buy or standardize. Make the business case based on time to capacity, serviceability and total cost of ownership. 
+ Own the power management software roadmap. Prioritize features that let customers run more workloads within each site’s power budget while meeting performance targets. 
+ Lead go-to-market strategy. Define target customers and positioning with Product Marketing and Sales. Turn workload benchmarks and fleet data into live demos, technical blog posts and conference talks with engineers and technology partners. 
+ Measure product impact. Track adoption, fleet availability and cost per unit of usable compute. Use the results to decide which products to expand, improve or retire. Mentor other PMs through those decisions. 
+
+ Qualifications 
+
+ 5+ years in product management, including ownership of a data center, hardware or cloud infrastructure product. 
+ You’ve taken a physical product or infrastructure platform into production and can show how it improved reliability, capacity or cost. 
+ You can reason through a rack design with engineers and explain how power, cooling and control systems affect customer workloads. 
+ You’ve uncovered a customer need that changed your roadmap. You can explain what you prioritized, what you deferred and how you measured the result. 
+ You can make a build-or-buy recommendation and bring engineering, operations and business leaders to a decision when they disagree on cost or risk. 
+ You can explain a complex infrastructure product to customers and use benchmarks or production data to show how it affects their workloads. 
+ A degree in Engineering, Computer Science, or a related technical field, or equivalent practical experience. 
+
+ Preferred Skills 
+
+ Experience with rack power distribution, backup power, liquid cooling or dynamic power management in a data center. 
+ Experience integrating hardware and firmware with fleet management software, including telemetry and control interfaces such as Redfish. 
+ Experience bringing infrastructure products to market with hardware manufacturers or other technology partners. 
+ Familiarity with measuring GPU workload performance under power or thermal constraints. 
+ If you’ve owned infrastructure products and want to work closely with the people who run them, we’d like to hear from you, even if your experience covers only part of this portfolio. 
+
+ At CoreWeave, we work hard, have fun, and move fast! We’re in an exciting stage of hyper-growth that you will not want to miss out on. We’re not afraid of a little chaos, and we’re constantly learning. Our team cares deeply about how we build our product and how we work together, which is represented through our core values: 
+
+ Be Curious at Your Core 
+ Act Like an Owner 
+ Empower Employees 
+ Deliver Best-in-Class Client Experiences 
+ Achieve More Together 
+
+ We support and encourage an entrepreneurial outlook and independent thinking. We foster an environment that encourages collaboration and provides the opportunity to develop innovative solutions to complex problems. As we get set for take off, the growth opportunities within the organization are constantly expanding. You will be surrounded by some of the best talent in the industry, who will want to learn from you, too. Come join us! 
+ The base salary range for this role is $188,000 to $275,000. The starting salary will be determined based on job-related knowledge, skills, experience, and market location. We strive for both market alignment and internal equity when determining compensation. In addition to base salary, our total rewards package includes a discretionary bonus, equity awards, and a comprehensive benefits program (all based on eligibility). What We Offer 
+ In addition to a competitive salary, we offer a variety of benefits to support your needs. The benefits below reflect our US-based offerings for full-time employees; for roles in other locations, benefits vary and are shared during the hiring process. These include: 
+
+ Medical, dental, and vision insurance - 100% paid for by CoreWeave 
+ Company-paid Life Insurance  
+ Voluntary supplemental life insurance  
+ Short and long-term disability insurance  
+ Flexible Spending Account 
+ Health Savings Account 
+ Tuition Reimbursement  
+ Ability to Participate in Employee Stock Purchase Program (ESPP) 
+ Mental Wellness Benefits through Spring Health  
+ Family-Forming support provided by Carrot 
+ Paid Parental Leave  
+ Flexible, full-service childcare support with Kinside 
+ 401(k) with a generous employer match 
+ Flexible PTO 
+ Catered lunch each day in our office and data center locations 
+ A casual work environment 
+ A work culture focused on innovative disruption 
+
+ California Applicants 
+ California Consumer Privacy Act  
+ Equal Opportunity & Accommodations 
+ CoreWeave is an equal opportunity employer, committed to fostering an inclusive and supportive workplace. All qualified applicants and candidates will receive consideration for employment without regard to race, color, religion, sex, disability, age, sexual orientation, gender identity, national origin, veteran status, or genetic information. 
+ As part of this commitment and consistent with the Americans with Disabilities Act (ADA) , CoreWeave will ensure that qualified applicants and candidates with disabilities are provided reasonable accommodations for the hiring process, unless such accommodation would cause an undue hardship. If reasonable accommodation is needed, please contact: careers@coreweave.com . 
+ Export Control Compliance 
+ This position requires access to technology and/or source code subject to U.S. export control laws. Any such access will be provided only in compliance with applicable U.S. export control requirements. As part of the recruitment process, CoreWeave may request limited information reasonably necessary to assess applicable export-control requirements.
