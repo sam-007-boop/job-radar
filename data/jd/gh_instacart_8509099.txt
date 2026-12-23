@@ -1,0 +1,44 @@
+Instacart — Senior Product Manager - Agentic Commerce
+https://instacart.careers/job/?gh_jid=8509099
+
+We're transforming the grocery industry 
+ At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work to deliver an essential service that customers rely on to get their groceries and household goods, while also offering safe and flexible earnings opportunities to Instacart Personal Shoppers. 
+ Instacart has become a lifeline for millions of people, and we’re building the team to help push our shopping cart forward. If you’re ready to do the best work of your life, come join our table. 
+ Instacart is a Flex First team 
+ There’s no one-size fits all approach to how we do our best work. Our employees have the flexibility to choose where they do their best work—whether it’s from home, an office, or your favorite coffee shop—while staying connected and building community through regular in-person events. Learn more about our flexible approach to where we work. Overview 
+ The Agentic Commerce team is building the future of shopping at Instacart. We are responsible for consumer-facing AI products and partner integrations that bring Instacart’s grocery marketplace and e-commerce suite into the agentic era. That includes first-party AI shopping experiences purpose-built for grocery, and third-party agentic integrations, partnerships with leading consumer agents like ChatGPT, Claude, and Muse, that let customers start their shop from even more places every day. These products serve millions of consumers and help our retailer partners differentiate and win in the AI era. 
+ We get to define what commerce looks like in the AI era, and we’re searching for a Senior Product Manager who is just as excited about that as we are. Reporting to the Director of Product, Agentic Commerce, who you can get to know here , this is a high-visibility role where you will help shape the strategy for agentic commerce products, bring new solutions to market that delight consumers, and drive results for retailers. You will partner closely with engineering, ML, design, and business development teams to deliver novel, safe, and delightful AI experiences at scale. If you love consumer or retail, and you’re looking for an opportunity to create industry-defining experiences, this is it. 
+
+ About the Job 
+
+ Craft the strategy and roadmap for novel agentic shopping experiences, from first-party AI products to third-party agent integrations. 
+ Deeply understand customer needs and behavior, with the help of data science and UX research. 
+ Partner with engineers, designers, merchants, data scientists, and marketers on system design and tradeoffs, experiments, experience optimization, and go-to-market moments. 
+ Drive adoption and retention, monitor the success of your products, and actively make investment recommendations that increase our odds of success. 
+ Work with business development and partner teams to shape how Instacart shows up in the consumer agents where our customers already spend their time. 
+ Align senior stakeholders on high-stakes decisions, communicate tradeoffs clearly, and present to senior leadership. 
+ Push yourself and your peers to bring AI into more of your own routines. 
+
+ A year from now, you’ll have... 
+
+ Developed multiple novel agentic shopping experiences and integrated them natively into the core shopping journey. 
+ Honed those experiences rigorously to drive results and clear-eyed investment decisions. 
+ Raised the average when it comes to AI awareness and AI adoption across the PM org. 
+
+ About You 
+ Minimum Qualifications 
+
+ You have 6+ years experience in product or product-adjacent roles. 
+ You’re comfortable with data-driven decision making, including defining metrics and designing and interpreting experiments. 
+ You have a record of defining and influencing strategy, shaping clear and compelling roadmaps, and working with cross-functional partners to deliver on them. 
+ You’re an AI adopter: you orchestrate AI to elevate how you work, and perhaps others have even borrowed your tools for themselves. 
+
+ Preferred Qualifications 
+
+ You especially enjoy consumer and retail products. 
+ You’re known as the one who’s always on the leading edge, aware of the latest tech and quick to try the new thing. 
+ You’re an idea factory, with the discipline to pressure-test your ideas and filter them down to the ones worth pursuing. 
+ You’re a metrics geek: you watch yours closely and enjoy digging into the “why” behind them. 
+
+ #LI-Remote Instacart provides highly market-competitive compensation and benefits in each location where our employees work. This role is remote and the base pay range for a successful candidate is dependent on their permanent work location. Please review our Flex First remote work policy here . 
+ Offers may vary based on many factors, such as candidate experience and skills required for the role. Additionally, this role is eligible for a new hire equity grant as well as annual refresh grants. Please rea d more about our benefits offerings here . For US based candidates, the base pay ranges for a successful candidate are listed below. CA, NY, CT, NJ $221,000 — $233,000 USD WA $212,000 — $223,500 USD OR, DE, ME, MA, MD, NH, RI, VT, DC, PA, VA, CO, TX, IL, HI $203,000 — $214,000 USD All other states $184,000 — $194,000 USD

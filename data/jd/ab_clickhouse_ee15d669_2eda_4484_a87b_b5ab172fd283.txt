@@ -1,0 +1,88 @@
+ClickHouse — Staff Product Manager, Compliance
+https://jobs.ashbyhq.com/clickhouse/ee15d669-2eda-4484-a87b-b5ab172fd283
+
+We’re on a mission to transform how companies use data. Come be a part of our journey! This role sits at the intersection of product management, security engineering, compliance, legal, and cloud infrastructure. You will drive hands-on execution and technical delivery for regulated cloud offerings, certifications, sovereign cloud deployments, and specialized regional offerings that enable customers to operate ClickHouse in highly restricted environments.
+
+Requirement: US Person nationality required, Citizen preferred, due to government compliance and security constraints.
+
+YOU WILL:
+
+ - Execute the technical requirements and delivery for achieving ClickHouse for Government certifications (FedRAMP, DoD IL, StateRAMP, CJIS, etc.).
+
+ - Partner closely with Security, Engineering, Compliance, Legal, GTM, and Operations teams to ensure ClickHouse Cloud meets requirements of frameworks including SOC 2, ISO 27001/27701, HIPAA, PCI DSS, and government-specific standards (FIPS, Common Criteria / Protection Profile, NIST SP 800-171, CMMC, Sec 508/VPAT, DISA STIG).
+
+ - Translate complex regulatory and security requirements into detailed, actionable product capabilities across identity and access management (IAM), encryption, key management, audit logging, access controls, and operational security.
+
+ - Drive hands-on product requirements for FIPS-compliant cryptographic modules and government-specific deployment and licensing models.
+
+ - Implement enterprise security capabilities that support regulated industries worldwide.
+
+ - Execute the technical requirements for sovereign cloud offerings, including the European Sovereign Cloud (ESC), Kingdom of Saudi Arabia (KSA), and future sovereign cloud regions.
+
+ - Deliver technical capabilities for Five-Eyes Sovereign Cloud Deployments.
+
+ - Define and deliver product features addressing data residency, personnel access controls, customer-managed encryption, and operational sovereignty requirements.
+
+ - Work with cloud providers and strategic partners to enable technical deployments in restricted environments (e.g., Assured Workloads).
+
+ - Partner with legal, compliance, and regional stakeholders to navigate evolving global regulations and regional market technical requirements.
+
+YOU BRING:
+
+ - 8+ years of technical product management experience, including hands-on experience building cloud infrastructure, platform, security, or enterprise SaaS products.
+
+ - Deep understanding of FedRAMP certification requirements and the technical challenges of operating compliant multi-tenant cloud services.
+
+ - Strong technical understanding of modern cloud architectures across AWS, Azure, and GCP.
+
+ - Direct hands-on experience with security domains including IAM, network isolation, private connectivity, encryption, key management systems (KMS/BYOK), audit logging, and access controls.
+
+ - Familiarity with global data residency and sovereignty requirements, including GDPR and emerging regional regulatory frameworks.
+
+ - Demonstrated success delivering complex technical initiatives in close collaboration with engineering, security, compliance, legal, and GTM teams.
+
+ - Strong written and verbal communication skills, with the ability to articulate technical details effectively to engineering and stakeholders.
+
+PREFERRED
+
+ - Experience with US Government Security and Risk Frameworks (FedRAMP, DoD IL, RMF, etc.).
+
+ - Experience with sovereign clouds, government cloud regions, and regulated industry offerings.
+
+ - Background in databases, data platforms, analytics, or infrastructure software.
+
+ - Experience commercializing open-source technologies for enterprise and government customers.
+
+ - Familiarity with FIPS 140-2/140-3 validation requirements and government procurement processes.
+
+BONUS
+
+ - Experience working directly with federal, defense, intelligence, or public-sector customers.
+
+ - Existing security clearance or ability to obtain one.
+
+PERKS
+
+ - Flexible work environment - ClickHouse is a globally distributed company and remote-friendly. We currently operate in over 25 countries.
+
+ - Healthcare - Employer contributions towards your healthcare.
+
+ - Equity in the company - Every new eligible team member who joins our company receives equity.
+
+ - Time off - Flexible time off in the US, generous entitlement in other countries.
+
+ - A USD$500 Home office setup if you’re a remote employee.
+
+ - Global Gatherings – We believe in the power of in-person connection and offer opportunities to engage with colleagues at company-wide offsites.
+
+CULTURE - WE ALL SHAPE IT
+
+As part of a rapidly scaling start-up, you will be instrumental in shaping our culture.
+
+Are you interested in finding out more about our culture? Learn more about our values here https://clickhouse.com/company/careers. Check out our blog posts https://clickhouse.com/blog or follow us on LinkedIn https://www.linkedin.com/company/clickhouseinc/life/0c1ee7f4-2129-488d-b413-e7f6270659fd/?viewAsMember=true to find out more about what’s happening at ClickHouse.
+
+EQUAL OPPORTUNITY & PRIVACY
+
+ClickHouse provides equal employment opportunities to all employees and applicants and prohibits discrimination and harassment of any type based on factors such as race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws.
+
+Please see here https://clickhouse.com/legal/applicant-privacy-notice for our Privacy Statement.
