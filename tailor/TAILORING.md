@@ -8,20 +8,22 @@ Used by the "Morning fresh roles" scheduled task and by Claude in chat. The engi
 | **Default.** FP&A, senior financial analyst, IB, PE, corp dev, asset management, strategy / AI-adjacent finance, consulting | `finance-core` |
 | Project finance, sustainability / climate / impact finance, infra, energy, data-center finance | `project-finance-solar` |
 | Business operations (BizOps, strategy & operations, operations analyst, revenue/finance ops, order-to-cash), cross-functional ops, or pure data / business analytics roles (fallback track) | `data-analytics` |
+| Product roles (Dec 25 2026): Product strategy, Business-oriented PM (business/P&L, growth/consumer, AI PM, product marketing manager), Deployment / Agent / GTM Strategist and other Deployment strategy & GTM roles | `product` |
 | Marketing roles only | `finance-marketing` |
 
 (This follows Sam's own rule: the finance/valuation resume is his default.)
 
 **Business operations is a fallback track (added 2026-12-01).** Honest bridge: Thomson Reuters order-to-cash and cash-flow execution, Lenovo forecasting/dashboards and requirements work, JPMorgan KPI tracking and reporting. Score `track` = "y" only when the role leans on forecasting, analytics, budgeting, planning or capital allocation; generic ops (logistics, supply chain floor ops, program management, customer support) stays off-target.
 
-**Every draft must fix two base-resume lines** (all four base files still carry them): the paper line must not say "1000+" (use "~466 students" or drop the number), and the Interests line must say he negotiated and managed the sponsorship deal, not that he founded a record label. `tailor.py` refuses to build a resume that still contains either.
+**Every draft must fix two base-resume lines** (all base files still carry them, including `product`, where the paper line reads "1000+ students sampled"): the paper line must not say "1000+" (use "~466 students" or drop the number), and the Interests line must say he negotiated and managed the sponsorship deal, not that he founded a record label. `tailor.py` refuses to build a resume that still contains either.
 
 Run `python3 tailor.py --list <variant>` and copy "old" lines exactly from that output.
 
 ## Accuracy guardrails (Sam's standing rules — these override the posting's vocabulary)
 - **JPMorgan:** the work was marketing-channel budget allocation, not securities investing or deal diligence. Never call it investing, deal work or "investment memos"; keep "investment briefs" only as he wrote it. In cover letters, describe it as budget/capital allocation across marketing channels.
 - **Lenovo automation:** he owned the mapping, QA and problem identification, not the coding or bot build.
-- **Thomson Reuters:** an operational execution role. Don't turn it into a process-improvement or transformation story beyond his own bullets.
+- **Thomson Reuters:** an operational execution role. Don't turn it into a process-improvement or transformation story beyond his own bullets. Exception (Sam confirmed Dec 25 2026): the `product` resume's line that he identified order-to-cash pain points and led automation of the OTC workflow with engineers and process owners, from requirements through UAT and rollout, is his and can be used as written. Don't stretch it further.
+- **Product resume claims (confirmed by Sam Dec 25 2026):** the Lenovo product roadmap, JIRA backlog, user research and A/B-tested releases, and the JPMorgan A/B tests, stakeholder interviews and prioritized roadmap are his and can be used as written in `product` drafts and cover letters. He still has no product manager title: never call him a product manager or claim years of product management.
 - **Music sponsorship:** he negotiated and managed a sponsorship deal end to end. He did not found a record label.
 - **Research paper:** the sample was about 466 (convenience sample) and the findings are associations, not causation. Never write "1,000+".
 - **No deal experience:** SJM and Nautilus Solar are MBA coursework/projects. Never imply live deals, closed transactions or a deal team.

@@ -183,3 +183,47 @@ Technical: Excel, Tableau, Salesforce, Datorama, CRM Systems, SAP, PowerPoint, C
 Finance: Financial Modeling, Due Diligence, Market Analysis, Investment Research, Understanding of Financial Products, Valuation Analysis, Data Presentation, Project Finance, Financial Analysis, Renewable Energy Finance, Bloomberg, S&P Capital IQ
 Certifications: SAP, Datorama Admin, Tableau Data Analytics & Visualization, Six Sigma Yellow Belt
 Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment
+## base/product.docx
+SAM DASGUPTA
+New York, NY | 201-705-9910 | samudra.dasgupta@fordham.edu | www.linkedin.com/in/samudradasg/
+EDUCATION
+FORDHAM UNIVERSITY GABELLI SCHOOL OF BUSINESS	New York, NY
+MBA (STEM Designation)	2025 - 2027
+Relevant Coursework: Strategy, Data Analytics, Competitive Strategy, Corporate Finance, Accounting
+CHRIST UNIVERSITY	Bangalore, IN
+B.Com, International Finance	2016 - 2019
+Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, 1000+ students sampled, Feb 2019, Vol. 6, Issue 2
+Internship: Decision Scientist - improved data quality & automated extraction, resulting in saving 10 hours/week on diagnosis
+EXPERIENCE
+JPMORGAN ASSET MANAGEMENT
+Consultant	6/24 – 6/25
+Owned measurement strategy for cross-platform campaigns, defining KPI framework and success metrics, running A/B tests on channel and creative mix, driving a 135% increase in engagements while cutting media spend up to 83% at 0.47% CTR
+Turned peer benchmarking of historical capital allocations into reinvestment recommendations, identifying 30% efficiency gains
+Built business cases and financial models to evaluate $10M+ in capital deployment strategies, automating data extraction and quantifying ROI to help leadership prioritize investments across portfolio scenarios
+Conducted stakeholder interviews to understand user needs, then turned complex datasets into executive dashboards and a prioritized roadmap that informed capital allocation and strategic planning for senior leadership
+LENOVO
+Senior Business Analyst	5/22 – 5/24
+Led user research with business stakeholders to define customer audience segmentation strategy and documented product requirements for campaign initiatives, translating needs into dashboards that improved campaign ROI by 20%
+Partnered with engineers and data architects across SDLC, to deliver AI-powered analytics dashboards with real-time metrics, automating reporting workflows and saving users 4+ hours/week
+Built and maintained product roadmap and JIRA backlog for analytics enhancements, prioritizing features by business impact and engineering effort and tracking adoption through A/B-tested releases
+Built forecasting models, scenario analyses to evaluate capital allocation trade-offs, improving capital efficiency 15%
+Ran variance, sensitivity, and trend analyses on budget reallocation strategies, turning findings into clear recommendations that aligned cross-functional stakeholders on priorities
+THOMSON REUTERS
+Order Management Associate	10/19 – 04/22
+Identified process pain points in order-to-cash and led automation of the OTC workflow with engineers and process owners, from requirements through UAT and rollout, reducing the cash conversion cycle by 20% and strengthening liquidity management
+Owned cash flow analysis and financial operations covering 80%+ of total inflows, improving working capital efficiency
+Executed financial due diligence and reconciliation, achieving 85%+ accuracy in revenue recognition and reporting
+Partnered cross-functionally with finance teams on monthly P&L forecasting, variance analysis, close activities for ANZ region
+PROJECTS
+FINANCIAL ACCOUNTING & REPORTING DATA ANALYSIS
+Analyzed financial statements and disclosures to assess performance and earnings quality across firms and peers
+Prepared core financial statements from underlying transactions and assessed impacts on profitability, cash flow, and key ratios
+Performed ratio and accounting analysis using firm and industry-level metrics to support investment decision-making
+MODERN FINANCIAL ANALYSIS
+Valued J.M. Smucker using equity and enterprise value bridges, normalizing EBITDA & deriving trading multiples using comps
+Built an SJM DCF model incorporating WACC, terminal value work, and sensitivity analysis matched against a sell-side model
+Constructed LBO model for SJM, analyzed packaged food M&A using Capital IQ assessing multiples, activity, returns metrics
+ADDITIONAL
+Technical:  Excel, Tableau, Salesforce, Datorama, Python, SQL, ETL, SAP, PowerPoint, CRM, Financial Modeling, JIRA, Due Diligence, Market Analysis, Investment Research, Financial Products, Financial Analysis, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ, Product Roadmapping, A/B Testing, User Research, SDLC, Agile, Product Requirements
+Certifications: SAP, Datorama Admin, Tableau Data Analytics & Visualization, Six Sigma Yellow Belt
+Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment

@@ -39,6 +39,7 @@ BASE = {
     "project-finance-solar": ROOT / "base/project-finance-solar.docx",
     "data-analytics": ROOT / "base/data-analytics.docx",
     "finance-marketing": ROOT / "base/finance-marketing.docx",
+    "product": ROOT / "base/product.docx",
 }
 FACTS = (ROOT / "facts.txt").read_text()
 BASE_PATH_FOR_LETTER: list = []
@@ -119,13 +120,20 @@ def text_runs(p):
 def set_text_keep_format(p, new):
     runs = text_runs(p)
     # keep a leading bold label like "Technical:" if the new text starts with it
-    label = ""
-    if runs and runs[0].bold and runs[0].text.strip().endswith(":") and new.startswith(runs[0].text.strip()):
-        label = runs[0].text
-        body_runs = runs[1:]
-        new = new[len(runs[0].text.strip()):]
-        if not new.startswith(" ") and label.endswith(":"):
-            new = " " + new.lstrip()
+    # the label may be split over several bold runs ("Published", " ", "Paper:", " ")
+    label, n = "", 0
+    while n < len(runs) and runs[n].bold:
+        label += runs[n].text
+        n += 1
+        if label.strip().endswith(":"):
+            break
+    if n and label.strip().endswith(":") and new.startswith(label.strip()):
+        while n < len(runs) and runs[n].bold and not runs[n].text.strip():  # trailing bold spaces
+            label += runs[n].text
+            n += 1
+        body_runs = runs[n:]
+        new = new[len(label.strip()):]
+        new = " " + new.lstrip() if not label.endswith(" ") else new.lstrip()
     else:
         body_runs = runs
     if not body_runs:

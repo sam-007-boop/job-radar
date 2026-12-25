@@ -1,0 +1,42 @@
+{
+ "company": "Conveo",
+ "role": "Deployment Strategist - New York (via Archer)",
+ "variant": "product",
+ "job_url": "https://www.linkedin.com/jobs/view/4504639994/",
+ "edits": [
+  {
+   "old": "Built and maintained product roadmap and JIRA backlog for analytics enhancements, prioritizing features by business impact and engineering effort and tracking adoption through A/B-tested releases",
+   "new": "Built and maintained product roadmap and JIRA backlog, turning user needs into specs engineers built from, prioritizing by business impact and effort and tracking adoption via A/B-tested releases",
+   "why": "Posting: 'Turn client needs into clear specifications that engineers can build from' and set the pod's priorities."
+  },
+  {
+   "old": "Conducted stakeholder interviews to understand user needs, then turned complex datasets into executive dashboards and a prioritized roadmap that informed capital allocation and strategic planning for senior leadership",
+   "new": "Ran stakeholder interviews to agree on user needs and the outcomes that mattered, then turned complex datasets into executive dashboards and a prioritized roadmap for senior leadership",
+   "why": "Posting: 'Agree with the sponsor which outcomes the deployment must achieve, and how both sides will measure them'."
+  },
+  {
+   "old": "Technical: Excel, Tableau, Salesforce, Datorama, Python, SQL, ETL, SAP, PowerPoint, CRM, Financial Modeling, JIRA, Due Diligence, Market Analysis, Investment Research, Financial Products, Financial Analysis, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ, Product Roadmapping, A/B Testing, User Research, SDLC, Agile, Product Requirements",
+   "new": "Technical: Product Requirements, Product Roadmapping, User Research, A/B Testing, Agile, SDLC, JIRA, Excel, SQL, Python, Tableau, Salesforce, Datorama, ETL, SAP, PowerPoint, CRM, Financial Modeling, Data Presentation, Market Analysis, Financial Analysis, Corporate Finance, Due Diligence, Investment Research, Financial Products, Bloomberg, S&P Capital IQ",
+   "why": "Leads with the product skills the role leans on; same items, reordered."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, 1000+ students sampled, Feb 2019, Vol. 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, Feb 2019, Vol. 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear Conveo Team,",
+  "paragraphs": [
+   "I'm applying for the Deployment Strategist role in New York that Archer is recruiting for. I'm an MBA (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. Conveo caught my attention because I've worked on the marketing side it serves: at JPMorgan I set the KPI framework and A/B tests for campaigns, and at Lenovo I led user research to define customer segments. A role that sits between teams like those and the engineers building for them is the work I want to do.",
+   "At Lenovo I led user research with business stakeholders, documented product requirements, and kept the product roadmap and JIRA backlog, prioritizing by business impact and engineering effort and tracking adoption through A/B-tested releases. At Thomson Reuters I led automation of the order-to-cash workflow with engineers and process owners, from requirements through UAT and rollout, which cut the cash conversion cycle by 20%. At JPMorgan I owned the measurement strategy for cross-platform campaigns, defining success metrics and running A/B tests that drove a 135% increase in engagements while cutting media spend.",
+   "I know the posting is aimed at people who have led senior client work for years, and I'd be earlier in my career than that. What I'd bring is the habit of agreeing on outcomes first, turning needs into specs engineers can build from, and checking that people actually use what gets built. I'd welcome the chance to talk."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA (STEM) candidate at Fordham Gabelli and saw the Deployment Strategist role for Conveo. At Lenovo I kept the product roadmap and backlog and turned user needs into requirements for engineers, and at JPMorgan I set the KPI framework and ran A/B tests for marketing campaigns, the kind of team Conveo serves. Would you have 15 minutes to talk about the role?"
+}

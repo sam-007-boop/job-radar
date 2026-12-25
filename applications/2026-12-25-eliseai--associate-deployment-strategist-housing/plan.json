@@ -1,0 +1,42 @@
+{
+ "company": "EliseAI",
+ "role": "Associate Deployment Strategist, Future Platforms | Housing",
+ "variant": "product",
+ "job_url": "https://www.linkedin.com/jobs/view/4493913186/",
+ "edits": [
+  {
+   "old": "Conducted stakeholder interviews to understand user needs, then turned complex datasets into executive dashboards and a prioritized roadmap that informed capital allocation and strategic planning for senior leadership",
+   "new": "Ran stakeholder interviews to turn fuzzy user needs into clear requirements, executive dashboards and a prioritized roadmap that informed capital allocation and planning for senior leadership",
+   "why": "Posting: 'Translate fuzzy goals into crisp requirements, workflows, success metrics, and rollout plans' and align complex stakeholder groups."
+  },
+  {
+   "old": "Partnered with engineers and data architects across SDLC, to deliver AI-powered analytics dashboards with real-time metrics, automating reporting workflows and saving users 4+ hours/week",
+   "new": "Partnered with engineers and data architects across SDLC, turning user needs into requirements for AI-powered dashboards that automated reporting and saved users 4+ hours/week",
+   "why": "Posting: coordinate with Product and Engineering 'to translate real-world needs into clear requirements and shipped improvements'."
+  },
+  {
+   "old": "Technical: Excel, Tableau, Salesforce, Datorama, Python, SQL, ETL, SAP, PowerPoint, CRM, Financial Modeling, JIRA, Due Diligence, Market Analysis, Investment Research, Financial Products, Financial Analysis, Data Presentation, Corporate Finance, Bloomberg, S&P Capital IQ, Product Roadmapping, A/B Testing, User Research, SDLC, Agile, Product Requirements",
+   "new": "Technical: Product Requirements, Product Roadmapping, User Research, A/B Testing, Agile, SDLC, JIRA, Excel, SQL, Python, Tableau, Salesforce, Datorama, ETL, SAP, PowerPoint, CRM, Financial Modeling, Data Presentation, Market Analysis, Financial Analysis, Corporate Finance, Due Diligence, Investment Research, Financial Products, Bloomberg, S&P Capital IQ",
+   "why": "Leads with the product skills the role leans on; same items, reordered."
+  },
+  {
+   "old": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, 1000+ students sampled, Feb 2019, Vol. 6, Issue 2",
+   "new": "Published Paper: Co-Author - Journal of Emerging Technologies and Innovative Research, Buying decision of luxury goods in India: A study on undergraduate students, Feb 2019, Vol. 6, Issue 2",
+   "why": "Accuracy fix: the sample was about 466, so the 1000+ figure comes out."
+  },
+  {
+   "old": "Interests: Founded & negotiated INR 2.5M sponsorship deal for record label, led execution lifecycle & capital deployment",
+   "new": "Interests: Negotiated & managed INR 2.5M music sponsorship deal end to end, led execution & capital deployment",
+   "why": "Accuracy fix: a sponsorship deal, not a record label."
+  }
+ ],
+ "cover_letter": {
+  "greeting": "Dear EliseAI Future Platforms Team,",
+  "paragraphs": [
+   "I'm applying for the Associate Deployment Strategist role on Future Platforms | Housing. I'm an MBA (STEM) candidate at Fordham Gabelli, and before that I worked at JPMorgan Asset Management, Lenovo and Thomson Reuters. What drew me to this team is the brief itself: take a new AI product from early customer promise to something live and actually used, and write the playbook while doing it. I also noticed the posting welcomes people from asset management, which is where I last worked.",
+   "At Thomson Reuters I led automation of the order-to-cash workflow with engineers and process owners, from requirements through UAT and rollout, which cut the cash conversion cycle by 20%. At Lenovo I led user research with business stakeholders, documented product requirements, kept the product roadmap and JIRA backlog, and partnered with engineers on AI-powered dashboards that saved users 4+ hours a week. At JPMorgan I set the KPI framework for cross-platform campaigns and ran A/B tests that drove a 135% increase in engagements while cutting media spend.",
+   "That is close to the job here: scope with the customer, turn what they need into requirements the product team can build, run the rollout, and measure whether it stuck. I'd welcome the chance to talk about how the team runs its housing deployments."
+  ]
+ },
+ "outreach": "Hi [Name], I'm an MBA (STEM) candidate at Fordham Gabelli applying for the Associate Deployment Strategist role on Future Platforms. At Thomson Reuters I led automation of our order-to-cash workflow from requirements through UAT and rollout, and at Lenovo I kept the roadmap and backlog for AI-powered dashboards. I'd love to hear how your team runs housing deployments. Would you have 15 minutes for a quick chat?"
+}
