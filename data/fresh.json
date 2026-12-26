@@ -1,20 +1,50 @@
 {
- "run": "2026-12-25 12:26 ET",
+ "run": "2026-12-26 11:41 ET",
  "roles": [
   {
-   "jd": "data/jd/gh_brex_8999765002.txt",
-   "company": "Brex",
-   "track": "Analytics",
+   "jd": "data/jd/ab_legora_00820aef_2db0_4bc6_82ce_44b9d2bdf677.txt",
+   "company": "Legora",
+   "track": "AI x finance",
    "via": "",
-   "title": "Senior Product Marketing Manager",
-   "location": "San Francisco, California, United States",
-   "postedDate": "2026-12-24",
-   "postedLabel": "first published",
-   "source": "greenhouse",
-   "url": "https://www.brex.com/careers/8999765002?gh_jid=8999765002",
-   "id": "gh:brex:8999765002",
+   "title": "Revenue Operations Manager, Field Operations",
+   "location": "New York City",
+   "postedDate": "2026-12-25",
+   "postedLabel": "published",
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/legora/00820aef-2db0-4bc6-82ce-44b9d2bdf677",
+   "id": "ab:legora:00820aef-2db0-4bc6-82ce-44b9d2bdf677",
    "list": "",
    "adjacentRole": false
+  },
+  {
+   "jd": "data/jd/ab_legora_2d594de7_188f_4072_8915_fba1a89e2e19.txt",
+   "company": "Legora",
+   "track": "AI x finance",
+   "via": "",
+   "title": "Revenue Operations Manager, Field Operations - SMB",
+   "location": "New York City",
+   "postedDate": "2026-12-25",
+   "postedLabel": "published",
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/legora/2d594de7-188f-4072-8915-fba1a89e2e19",
+   "id": "ab:legora:2d594de7-188f-4072-8915-fba1a89e2e19",
+   "list": "",
+   "adjacentRole": false
+  },
+  {
+   "jd": "data/jd/lnk_https_wellfound_com_jobs_5138579_senior_platform_product_manager_finops.txt",
+   "company": "TensorZero",
+   "track": "AI x finance",
+   "via": "",
+   "title": "Senior Platform Product Manager, FinOps",
+   "location": "",
+   "postedDate": "2026-12-26",
+   "postedLabel": "new on board since last run",
+   "source": "links",
+   "url": "https://wellfound.com/jobs/5138579-senior-platform-product-manager-finops",
+   "id": "lnk:https://wellfound.com/jobs/5138579-senior-platform-product-manager-finops",
+   "list": "AI cost & spend",
+   "adjacentRole": true
   }
  ]
 }
